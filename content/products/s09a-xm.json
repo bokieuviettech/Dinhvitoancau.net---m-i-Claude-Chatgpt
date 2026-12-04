@@ -1,0 +1,36 @@
+{
+  "id": "s09a-xm",
+  "slug": "thiet-bi-dinh-vi-xe-may-s09a-pro-chip-4g-moi-nhat",
+  "name": "Định vị xe máy S09A Pro chip 4G",
+  "model": "S09A Pro (xe máy)",
+  "cats": [
+    "xemay"
+  ],
+  "price": 1390000,
+  "old": 1560000,
+  "kind": "box",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "4G",
+    "Có dây",
+    "Xe máy"
+  ],
+  "conn": "4G",
+  "power": "Đấu nguồn xe",
+  "use": "Xe máy",
+  "gsht": false,
+  "gift": true,
+  "lead": "Phiên bản S09A Pro tối ưu cho xe máy, nhỏ gọn, dễ lắp giấu trong thân xe.",
+  "feat": [
+    "Chip 4G mới",
+    "Nhỏ gọn, lắp giấu trong xe",
+    "Xem vị trí và lịch sử trên điện thoại",
+    "Chống trộm hiệu quả"
+  ],
+  "order": 60,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

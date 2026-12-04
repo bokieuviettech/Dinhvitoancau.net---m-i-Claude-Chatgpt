@@ -117,7 +117,7 @@ if(qb){const Q=[
     else if(ans.xe==='tai'||ans.lap==='pin')ids=ans.ns==='3'?['at4','vt03d']:['a9-mini','vt03d'];
     else if(ans.lap==='obd'&&ans.xe!=='xemay')ids=['r56l','vt02s-pro'];
     else if(ans.xe==='xemay')ids=ans.ns==='2'||ans.ns==='3'?['s09a-xm','vt02s-pro']:['vt02s-pro','r12l'];
-    else ids=ans.ns==='2'||ans.ns==='3'?['s09a-pro','r56l']:['vt02s-pro','r12l'];return ids.map(byId).filter(Boolean)};
+    else ids=ans.ns==='2'||ans.ns==='3'?['s09a-pro','r56l']:['vt02s-pro','r12l'];const r=ids.map(byId).filter(Boolean);return r.length?r:(window.VT_PRODUCTS||[]).slice(0,2)};
   const why=p=>p.kind==='obd'?'Cắm cổng OBD, tự lắp trong 1 phút, không đấu điện xe.':p.kind==='puck'?'Dùng pin, giấu kín, khó bị phát hiện.':p.gsht?'Hợp chuẩn giám sát hành trình, dùng để làm phù hiệu.':'Đấu nguồn xe, chạy liên tục, giá tốt.';
   const render=()=>{$('#qBar').style.width=((step+1)/(Q.length+1)*100)+'%';
     if(step<Q.length){const s=Q[step];qb.innerHTML='<div class="q-step"><small>Câu '+(step+1)+'/'+Q.length+'</small><h2 style="margin-top:6px">'+s.t+'</h2><div class="opts">'+s.o.map(o=>'<button type="button" class="opt'+(ans[s.k]===o[0]?' sel':'')+'" data-v="'+o[0]+'"><span>'+o[1]+'<small>'+o[2]+'</small></span></button>').join('')+'</div><div class="q-nav">'+(step?'<button class="btn btn-line btn-sm" data-back>← Quay lại</button>':'<span></span>')+'<span style="color:var(--mute);font-size:14px;align-self:center">Chọn 1 đáp án để tiếp tục</span></div></div>'}

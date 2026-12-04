@@ -3,7 +3,7 @@
    python3 build.py            -> dist/     (bản chạy thật, link dạng /slug, đưa lên Cloudflare Pages)
    python3 build.py preview    -> preview/  (bản xem trước, link dạng slug.html, mở trực tiếp file)
 """
-import json, os, shutil, sys, html
+import json, os, re, shutil, sys, html
 from data import SITE, CATS, P, FAQ, POSTS, GIFT
 from art import ic, logo_mark, device, hero_scene, mini_map, app_phone, scene
 
@@ -33,6 +33,64 @@ def pct(p):
 
 def tel():
     return f"tel:{S['tel']}"
+
+def U(path):
+    """Đường dẫn ảnh tải lên từ admin (/uploads/...)."""
+    if not path:
+        return ""
+    if path.startswith("http"):
+        return path
+    path = "/" + path.lstrip("/")
+    return path.lstrip("/") if MODE == "preview" else path
+
+def pic(p, label=True):
+    if p.get("image"):
+        return f'<img src="{E(U(p["image"]))}" alt="{E(p["name"])}" loading="lazy" style="width:100%;height:100%;object-fit:contain">'
+    return device(p["kind"], p["model"].split(" (")[0] if label else "")
+
+def catl(cid):
+    return L(CAT[cid]["slug"]) if cid in CAT else L("san-pham")
+
+def have(ids):
+    return [i for i in ids if i in PROD]
+
+def minp(pred, default=0):
+    xs = [p["price"] for p in P if pred(p) and p["price"] > 0]
+    return min(xs) if xs else default
+
+def md(t):
+    """Markdown đơn giản: ## tiêu đề, - danh sách, **đậm**, [chữ](link)."""
+    out, lst = [], False
+    for block in re.split(r"\n\s*\n", (t or "").strip()):
+        lines = block.strip().splitlines()
+        if not lines:
+            continue
+        def inl(x):
+            x = E(x)
+            x = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", x)
+            x = re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', x)
+            return x
+        if lines[0].startswith("## "):
+            out.append(("h2", lines[0][3:].strip()))
+            rest = lines[1:]
+            if rest:
+                out.append(("p", " ".join(rest)))
+        elif lines[0].startswith("### "):
+            out.append(("h3", lines[0][4:].strip()))
+        elif all(l.lstrip().startswith(("- ", "* ")) for l in lines):
+            out.append(("ul", [inl(l.lstrip()[2:]) for l in lines]))
+            continue
+        else:
+            out.append(("p", " ".join(lines)))
+    res = []
+    for k, v in out:
+        if k == "ul":
+            res.append((k, v))
+        elif k == "p":
+            res.append((k, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', E(v)))))
+        else:
+            res.append((k, E(v)))
+    return res
 
 # ---------------- layout ----------------
 def head(title, desc, slug, schema=None, noindex=False):
@@ -68,7 +126,7 @@ def header(active=""):
     drawer = "".join(f'<a class="dl" href="{L(c["slug"])}"><span class="ic">{ic(c["icon"])}</span>{c["name"]}</a>' for c in CATS)
     drawer2 = "".join(f'<a class="dl" href="{L(s)}">{n}</a>' for s, n in [("giai-phap", "Giải pháp theo ngành"), ("bang-gia", "Bảng giá & gói dịch vụ"), ("so-sanh", "So sánh thiết bị"), ("chon-thiet-bi", "Tư vấn chọn thiết bị (quiz)"), ("hoi-dap", "Câu hỏi thường gặp"), ("tin-tuc", "Tin tức"), ("dai-ly", "Đại lý & hợp tác"), ("gioi-thieu-viettech", "Giới thiệu"), ("lien-he", "Liên hệ")])
     return f'''<body><a href="#main" style="position:absolute;left:-9999px">Bỏ qua menu</a>
-<div class="topbar"><div class="wrap"><div class="tb-left"><span>Lắp đặt miễn phí tại Hà Nội &amp; TP.HCM</span><span>Tặng SIM 4G 12 tháng</span><span>Giao hàng toàn quốc</span></div><div>Hotline: <a href="{tel()}" data-ev="click_call"><b>{S['hotline']}</b></a></div></div></div>
+<div class="topbar"><div class="wrap"><div class="tb-left">{"".join(f"<span>{E(t)}</span>" for t in (S.get("topbar") or []))}</div><div>Hotline: <a href="{tel()}" data-ev="click_call"><b>{S['hotline']}</b></a></div></div></div>
 <header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="{L('')}" aria-label="{S['brand']} – Trang chủ">{logo_mark()}<span><b>ĐỊNH VỊ TOÀN CẦU</b><small>VIETTECH · GPS 4G</small></span></a>
 <nav aria-label="Menu chính"><ul class="nav">{nav}</ul></nav>
 <div class="hdr-cta"><a class="cart-btn" href="{L('gio-hang')}" aria-label="Giỏ hàng">{ic('cart')}<em data-cart-count></em></a><a class="btn btn-hot btn-sm" href="{tel()}" data-ev="click_call">{ic('phone')} {S['hotline']}</a><button class="burger" aria-label="Mở menu" data-open-drawer>{ic('menu')}</button></div></div></header>
@@ -133,7 +191,7 @@ def card(p):
     old = f'<s>{vnd(p["old"])}</s>' if p.get("old") else ""
     chips = "".join(f"<li>{c}</li>" for c in p["chips"])
     attrs = f'data-cats="{" ".join(p["cats"])}" data-price="{p["price"]}" data-power="{"pin" if "Pin" in p["power"] or "pin" in p["power"] else ("obd" if "OBD" in p["power"] else "day")}" data-gsht="{1 if p["gsht"] else 0}" data-name="{E(p["name"].lower() + " " + p["model"].lower())}" data-order="{P.index(p)}"'
-    return f'''<article class="card reveal" {attrs}>{b}<a class="img" href="{L(p["slug"])}" aria-label="{E(p["name"])}">{device(p["kind"], p["model"].split(" (")[0])}</a>
+    return f'''<article class="card reveal" {attrs}>{b}<a class="img" href="{L(p["slug"])}" aria-label="{E(p["name"])}">{pic(p)}</a>
 <div class="body"><h3><a href="{L(p["slug"])}">{E(p["name"])}</a></h3><ul class="specs">{chips}</ul><div class="price"><b class="num">{vnd(p["price"])}</b>{old}</div>
 <div class="acts"><button class="btn btn-hot btn-sm" data-add="{p["id"]}" data-go="1">Mua ngay</button><button class="icon-btn" data-cmp="{p["id"]}" aria-label="Thêm vào so sánh" title="So sánh">{ic('compare')}</button><a class="icon-btn" href="{S['zalo']}" target="_blank" rel="noopener" aria-label="Hỏi qua Zalo" data-ev="click_zalo" style="font:800 11px Inter;color:#0068FF">Zalo</a></div></div></article>'''
 
@@ -170,10 +228,10 @@ ORG_LD = {"@context": "https://schema.org", "@type": "Organization", "name": S["
           "department": [{"@type": "LocalBusiness", "name": "Viettech Hà Nội", "telephone": "+84" + S["tel"][1:], "address": {"@type": "PostalAddress", "streetAddress": "KĐT Trung Văn Vinaconex3, Trung Văn", "addressLocality": "Nam Từ Liêm, Hà Nội", "addressCountry": "VN"}},
                          {"@type": "LocalBusiness", "name": "Viettech TP.HCM", "telephone": "+84" + S["tel"][1:], "address": {"@type": "PostalAddress", "streetAddress": "90/18 An Nhơn, Phường 17", "addressLocality": "Gò Vấp, TP. Hồ Chí Minh", "addressCountry": "VN"}}]}
 
-CMP4 = ["vt02s-pro", "r56l", "a9-mini", "dv4g"]
+CMP4 = have(["vt02s-pro", "r56l", "a9-mini", "dv4g"]) or [p["id"] for p in P[:4]]
 
 def cmp_table(ids):
-    ps = [PROD[i] for i in ids]
+    ps = [PROD[i] for i in ids if i in PROD]
     rows = [("Dùng cho", lambda p: p["use"]), ("Kết nối", lambda p: p["conn"]), ("Nguồn điện", lambda p: p["power"]),
             ("Cách lắp", lambda p: "Cắm cổng OBD, tự lắp" if p["kind"] == "obd" else ("Đặt/giấu bất kỳ đâu" if p["kind"] == "puck" else "Kỹ thuật viên lắp")),
             ("Hợp chuẩn GSHT (làm phù hiệu)", lambda p: '<span class="yes">✓</span>' if p["gsht"] else '<span class="no">—</span>'),
@@ -189,13 +247,14 @@ def home():
     needs = [("xemay", "Xe máy", "Chống trộm, nhỏ gọn, lắp giấu kín"), ("oto", "Ô tô cá nhân", "Định vị, lịch sử hành trình, cảnh báo"),
              ("khongday", "Không dây, giấu kín", "Dùng pin, không đấu điện xe"), ("gsht", "Xe kinh doanh vận tải", "Hợp chuẩn, làm phù hiệu"),
              ("camera", "Camera hành trình", "Ghi hình, cảnh báo giao thông"), ("phukien", "Phụ kiện ô tô", "Màn hình, cảm biến, đồ chơi xe")]
-    def minp(cid):
+    def cat_from(cid):
         ps = [p["price"] for p in P if cid in p["cats"] and (cid != "gsht" or p["gsht"])]
         return f'Từ {vnd(min(ps))}' if ps else "Liên hệ báo giá"
-    need_html = "".join(f'<a class="need reveal" href="{L(CAT[c]["slug"])}"><span class="ic">{ic(CAT[c]["icon"])}</span><span><h3>{t}</h3><p>{d}</p><span class="from">{minp(c)}</span></span></a>' for c, t, d in needs)
+    needs = [n for n in needs if n[0] in CAT]
+    need_html = "".join(f'<a class="need reveal" href="{L(CAT[c]["slug"])}"><span class="ic">{ic(CAT[c]["icon"])}</span><span><h3>{t}</h3><p>{d}</p><span class="from">{cat_from(c)}</span></span></a>' for c, t, d in needs)
     tabs = [("best", "Bán chạy"), ("oto", "Ô tô"), ("xemay", "Xe máy"), ("khongday", "Không dây"), ("gsht", "Giám sát hành trình"), ("camera", "Camera")]
     tab_btn = "".join(f'<button role="tab" aria-selected="{"true" if i == 0 else "false"}" data-tab="{k}">{n}</button>' for i, (k, n) in enumerate(tabs))
-    best = ["vt02s-pro", "r12l", "r56l", "a9-mini", "dv4g", "s09a-pro", "vt03d", "kc01pro"]
+    best = [p["id"] for p in P if p.get("best")][:8] or [p["id"] for p in P[:8]]
     cards = "".join(card(p).replace('class="card reveal"', f'class="card reveal" data-best="{1 if p["id"] in best else 0}"', 1) for p in P)
     why = f'''<div class="bento">
 <div class="bx big reveal"><div><span class="ic">{ic('pin')}</span></div><div><h3>Biết xe ở đâu, mọi lúc</h3><p>Vị trí cập nhật liên tục qua mạng 4G, xem trên điện thoại hoặc máy tính. Mở app là thấy xe trên bản đồ.</p></div><div class="mini-map">{mini_map()}</div></div>
@@ -218,8 +277,8 @@ def home():
     posts = "".join(post_card(p) for p in POSTS)
     body = f'''
 <section class="hero"><div class="wrap"><div><span class="tag"><i></i> Định vị 4G thế hệ mới</span>
-<h1>Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc.</h1>
-<p class="lead">Thiết bị định vị, giám sát hành trình hợp chuẩn và camera hành trình. Xem vị trí, hành trình và nhận cảnh báo ngay trên điện thoại, chỉ từ <b class="num" style="color:var(--orange)">1.190.000đ</b>.</p>
+<h1>{E(S.get("hero_title","Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc."))}</h1>
+<p class="lead">{E(S.get("hero_lead","").rstrip(". "))}, chỉ từ <b class="num" style="color:var(--orange)">{vnd(minp(lambda p: not p["gsht"] and p["kind"] in ("box","obd","puck"), 1190000))}</b>.</p>
 <div class="ctas"><a class="btn btn-hot" href="#tu-van">Nhận tư vấn miễn phí</a><a class="btn btn-line" href="{L('san-pham')}">Xem sản phẩm</a></div>
 <ul class="chips"><li>{ic('sim')} Tặng SIM 4G 12 tháng</li><li>{ic('wrench')} Lắp đặt miễn phí HN &amp; HCM</li><li>{ic('headset')} Hỗ trợ kỹ thuật tận tình</li></ul></div>
 <div class="scene">{hero_scene()}<div class="float-card fc1"><span class="d" style="background:#E8FAF5;color:#0F766E">{ic('car')}</span><span><b>Xe 30A · Đang di chuyển</b>42 km/h · Nam Từ Liêm</span></div>
@@ -241,14 +300,14 @@ def home():
 <section class="band"><div class="wrap"><div class="sec-head"><div><h2>Giải pháp theo nhu cầu</h2></div><p>Mỗi nhóm khách có cách dùng định vị khác nhau. Viettech cấu hình theo đúng nhu cầu.</p></div><div class="sols">{sols}</div></div></section>
 <section class="band" style="padding-top:0"><div class="wrap"><div class="legal reveal"><div><h2>Giám sát hành trình hợp chuẩn cho xe kinh doanh vận tải</h2>
 <ul><li>{ic('checkc')} Thiết bị hợp chuẩn, dùng để làm phù hiệu xe</li><li>{ic('checkc')} Truyền dữ liệu hành trình theo quy định về hệ thống của cơ quan quản lý</li><li>{ic('checkc')} Hỗ trợ khai báo, thủ tục phù hiệu cho doanh nghiệp</li><li>{ic('checkc')} Báo giá theo số lượng xe, lắp đặt tại bãi xe</li></ul>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-hot" href="{L('lien-he')}#form">Nhận báo giá cho đội xe</a><a class="btn btn-ghost" href="{L(CAT['gsht']['slug'])}">Xem thiết bị GSHT</a></div></div>
-<div class="box"><span>Thiết bị GSHT hợp chuẩn chỉ từ</span><b class="num">1.450.000đ</b><span>Dòng DV4G kết nối 4G. Có giá riêng khi lắp cho nhiều xe.</span></div></div></div></section>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-hot" href="{L('lien-he')}#form">Nhận báo giá cho đội xe</a><a class="btn btn-ghost" href="{catl('gsht')}">Xem thiết bị GSHT</a></div></div>
+<div class="box"><span>Thiết bị GSHT hợp chuẩn chỉ từ</span><b class="num">{vnd(minp(lambda p: p["gsht"], 1450000))}</b><span>Có giá riêng khi lắp cho nhiều xe.</span></div></div></div></section>
 {lead_band()}
 <section class="band"><div class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><p>Chưa thấy câu trả lời? Gọi <a href="{tel()}" data-ev="click_call"><b>{S['hotline']}</b></a> hoặc nhắn Zalo.</p><a class="btn btn-line btn-sm" href="{L('hoi-dap')}">Xem tất cả câu hỏi</a></div><div>{faq_html(FAQ[:6])}</div></div></section>
 <section class="band ice"><div class="wrap"><div class="sec-head"><div><h2>Kiến thức &amp; kinh nghiệm</h2></div><a class="btn btn-line btn-sm" href="{L('tin-tuc')}">Xem tất cả bài viết →</a></div><div class="news">{posts}</div></div></section>'''
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": S["brand"], "url": S["domain"], "potentialAction": {"@type": "SearchAction", "target": S["domain"] + "/san-pham?q={search_term_string}", "query-input": "required name=search_term_string"}}
-    page("", "Thiết bị định vị ô tô, xe máy 4G chính hãng | Viettech",
-         "Định vị ô tô, xe máy 4G, không dây, giám sát hành trình hợp chuẩn. Tặng SIM 12 tháng, lắp đặt miễn phí HN & HCM. Gọi 0983 82 3535.", body,
+    page("", S.get("home_title") or "Thiết bị định vị ô tô, xe máy 4G chính hãng | Viettech",
+         S.get("home_desc") or "Định vị ô tô, xe máy 4G, không dây, giám sát hành trình hợp chuẩn.", body,
          schema=[ORG_LD, site_ld, faq_ld(FAQ[:6])])
 
 def filters_html(cat_id=None):
@@ -283,7 +342,7 @@ def category(c):
         cmp = ""
     seo = f'<section class="band"><div class="wrap seo-text"><h2>{c["name"]} tại Viettech</h2><p>{c["seo"]}</p><p>Mua tại Viettech, anh/chị được tư vấn đúng nhu cầu, lắp đặt tận nơi tại Hà Nội và TP.HCM, hướng dẫn cài ứng dụng và hỗ trợ kỹ thuật trong suốt quá trình sử dụng. Gọi <a href="{tel()}">{S["hotline"]}</a> hoặc nhắn Zalo để được báo giá nhanh.</p></div></section>' if ps else ""
     body = phead(items, c["name"], c["desc"]) + f'<section class="band" style="padding-top:24px"><div class="wrap">{main}</div></section>' + cmp + seo + (lead_band() if ps else "")
-    page(c["slug"], f'{c["name"]} chính hãng, giá tốt | Viettech', c["desc"][:155], body, "san-pham", [crumb_ld(items)])
+    page(c["slug"], c.get("seo_title") or f'{c["name"]} chính hãng, giá tốt | Viettech', (c.get("seo_desc") or c["desc"])[:155], body, "san-pham", [crumb_ld(items)])
 
 def product(p):
     c0 = CAT[p["cats"][0]]
@@ -304,9 +363,9 @@ def product(p):
     fit_html = "".join(f"<div><b>{a}</b>{b}</div>" for a, b in fit)
     pfaq = FAQ[:4] if p["gift"] else [FAQ[5], FAQ[6], FAQ[7]]
     body = f'''<section class="phead" style="padding-bottom:0"><div class="wrap">{crumb(items)}</div></section>
-<section style="padding-block:12px 0"><div class="wrap pd"><div class="gallery"><div class="main">{device(p["kind"], p["model"].split(" (")[0])}</div>
-<div class="thumbs"><div>{device(p["kind"], "")}</div><div>{ic("wrench")}<br>Lắp đặt</div><div>{ic("phone")}<br>Ứng dụng</div><div>{ic("gift")}<br>Quà tặng</div></div>
-<p style="font-size:13px;color:var(--mute);margin-top:8px">Hình minh họa. Ảnh thật sản phẩm sẽ được cập nhật.</p></div>
+<section style="padding-block:12px 0"><div class="wrap pd"><div class="gallery"><div class="main">{pic(p)}</div>
+<div class="thumbs"><div>{pic(p, False)}</div><div>{ic("wrench")}<br>Lắp đặt</div><div>{ic("phone")}<br>Ứng dụng</div><div>{ic("gift")}<br>Quà tặng</div></div>
+{"" if p.get("image") else '<p style="font-size:13px;color:var(--mute);margin-top:8px">Hình minh họa. Ảnh thật sản phẩm sẽ được cập nhật.</p>'}</div>
 <div class="pd-info"><h1>{E(p["name"])}</h1><div class="pd-meta"><span>Mã: <b>{p["model"]}</b></span><span>Tình trạng: <b style="color:var(--ok)">Còn hàng</b></span></div>
 <p>{p["lead"]}</p><div class="pd-price"><b class="num">{vnd(p["price"])}</b>{old}</div>{gift}
 <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><span style="font-weight:600;color:var(--navy)">Số lượng</span><div class="qty"><button type="button" data-qty="-1" aria-label="Giảm">−</button><input id="qty" value="1" inputmode="numeric" aria-label="Số lượng"><button type="button" data-qty="1" aria-label="Tăng">+</button></div></div>
@@ -324,10 +383,14 @@ def product(p):
 <div class="buybar"><div><small style="color:var(--mute)">{p["model"]}</small><br><b class="num">{vnd(p["price"])}</b></div><button class="btn btn-hot" data-add="{p["id"]}" data-go="1">Mua ngay</button></div>'''
     offer = {"@type": "Offer", "price": p["price"], "priceCurrency": "VND", "availability": "https://schema.org/InStock", "url": S["domain"] + "/" + p["slug"], "seller": {"@type": "Organization", "name": S["brand"]}}
     ld = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "sku": p["model"], "description": p["lead"], "image": S["domain"] + "/assets/og.png", "brand": {"@type": "Brand", "name": p["model"].split(" ")[0] if p["kind"] in ("cam", "mirror") else "Viettech"}, "offers": offer}
-    page(p["slug"], f'{p["name"]} | Giá {vnd(p["price"])} | Viettech', (p["lead"] + " Gọi 0983 82 3535.")[:158], body, "san-pham", [ld, crumb_ld(items)], extra_body_class="has-buybar")
+    page(p["slug"], p.get("seo_title") or f'{p["name"]} | Giá {vnd(p["price"])} | Viettech', (p.get("seo_desc") or (p["lead"] + " Gọi " + S["hotline"] + "."))[:158], body, "san-pham", [ld, crumb_ld(items)], extra_body_class="has-buybar")
 
 def post_card(p):
-    return f'<a class="post reveal" href="{L("tin-tuc/" + p["slug"] if False else p["slug"])}"><div class="art">{scene(p["art"])}</div><div class="t"><span class="cat">{p["cat"]}</span><h3>{p["title"]}</h3><p>{p["ex"]}</p><span class="meta">{p["read"]} phút đọc</span></div></a>'
+    if p.get("image"):
+        art = f'<img src="{E(U(p["image"]))}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">'
+    else:
+        art = scene(p.get("art", "compare"))
+    return f'<a class="post reveal" href="{L(p["slug"])}"><div class="art">{art}</div><div class="t"><span class="cat">{E(p.get("cat",""))}</span><h3>{E(p["title"])}</h3><p>{E(p.get("ex",""))}</p><span class="meta">{p["read"]} phút đọc</span></div></a>'
 
 def news():
     body = phead([(None, "Tin tức")], "Tin tức &amp; kiến thức", "Kiến thức chọn thiết bị, hướng dẫn sử dụng, quy định giám sát hành trình và kinh nghiệm thực tế.") + \
@@ -336,19 +399,33 @@ def news():
 
 def article(p):
     items = [("tin-tuc", "Tin tức"), (None, p["title"])]
-    toc = "".join(f'<li><a href="#m{i}">{h}</a></li>' for i, (h, _) in enumerate(p["body"]))
-    secs = ""
-    for i, (h, paras) in enumerate(p["body"]):
-        secs += f'<h2 id="m{i}">{h}</h2>' + "".join(f"<p>{x}</p>" for x in paras)
-        if i == 0:
-            q = PROD[p["prod"]]
-            secs += f'<div class="prod-box">{device(q["kind"], q["model"])}<div><b style="color:var(--navy)">{q["name"]}</b><div class="price"><b class="num">{vnd(q["price"])}</b></div><a href="{L(q["slug"])}">Xem chi tiết →</a></div></div>'
-    body = f'''<section class="phead"><div class="wrap article">{crumb(items)}<span class="tag">{p["cat"]}</span><h1>{p["title"]}</h1><p>{p["ex"]}</p><p style="font-size:14px;color:var(--mute);margin-top:12px">Viettech · {p["read"]} phút đọc</p></div></section>
-<section class="band" style="padding-top:16px"><div class="wrap"><article class="article"><nav class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></nav>{secs}
+    blocks = md(p.get("body", ""))
+    heads = [v for k, v in blocks if k == "h2"]
+    toc = "".join(f'<li><a href="#m{i}">{h}</a></li>' for i, h in enumerate(heads))
+    secs, hi, boxed = "", 0, False
+    q = PROD.get(p.get("prod") or "")
+    box = f'<div class="prod-box">{pic(q)}<div><b style="color:var(--navy)">{E(q["name"])}</b><div class="price"><b class="num">{vnd(q["price"])}</b></div><a href="{L(q["slug"])}">Xem chi tiết →</a></div></div>' if q else ""
+    for k, v in blocks:
+        if k == "h2":
+            if hi == 1 and not boxed:
+                secs += box; boxed = True
+            secs += f'<h2 id="m{hi}">{v}</h2>'; hi += 1
+        elif k == "h3":
+            secs += f"<h3>{v}</h3>"
+        elif k == "ul":
+            secs += "<ul>" + "".join(f"<li>{x}</li>" for x in v) + "</ul>"
+        else:
+            secs += f"<p>{v}</p>"
+    if not boxed:
+        secs += box
+    cover = f'<img src="{E(U(p["image"]))}" alt="{E(p["title"])}" style="width:100%;border-radius:20px;margin-bottom:20px">' if p.get("image") else ""
+    tocb = f'<nav class="toc"><b>Nội dung bài viết</b><ol>{toc}</ol></nav>' if len(heads) > 1 else ""
+    body = f'''<section class="phead"><div class="wrap article">{crumb(items)}<span class="tag">{E(p.get("cat",""))}</span><h1>{E(p["title"])}</h1><p>{E(p.get("ex",""))}</p><p style="font-size:14px;color:var(--mute);margin-top:12px">Viettech · {p["read"]} phút đọc</p></div></section>
+<section class="band" style="padding-top:16px"><div class="wrap"><article class="article">{cover}{tocb}{secs}
 <div class="cta-end"><h3>Cần tư vấn thiết bị phù hợp?</h3><p>Gọi {S["hotline"]} hoặc nhắn Zalo, kỹ thuật viên Viettech tư vấn miễn phí.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-hot" href="{tel()}" data-ev="click_call">Gọi {S["hotline"]}</a><a class="btn btn-ghost" href="{S["zalo"]}" target="_blank" rel="noopener" data-ev="click_zalo">Chat Zalo</a></div></div></article>
 <h2 style="margin-top:56px">Bài viết liên quan</h2><div class="news">{"".join(post_card(x) for x in POSTS if x is not p)}</div></div></section>'''
-    ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["ex"], "author": {"@type": "Organization", "name": S["brand"]}, "publisher": {"@type": "Organization", "name": S["brand"]}, "datePublished": "2026-12-04"}
-    page(p["slug"], f'{p["title"]} | Viettech', p["ex"][:155], body, "tin-tuc", [ld, crumb_ld(items)])
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p.get("ex", ""), "author": {"@type": "Organization", "name": S["brand"]}, "publisher": {"@type": "Organization", "name": S["brand"]}, "datePublished": str(p.get("date", ""))[:10]}
+    page(p["slug"], p.get("seo_title") or f'{p["title"]} | Viettech', (p.get("seo_desc") or p.get("ex", ""))[:158], body, "tin-tuc", [ld, crumb_ld(items)])
 
 def pricing():
     rows = ""
@@ -356,12 +433,15 @@ def pricing():
         ps = [p for p in P if p["cats"][0] == c["id"]]
         for p in ps:
             rows += f'<tr><td>{c["name"]}</td><td><a href="{L(p["slug"])}">{p["model"]}</a></td><td>{p["power"]}</td><td>{"✓" if p["gift"] else "—"}</td><td class="pr">{vnd(p["price"])}</td><td><button class="btn btn-hot btn-sm" data-add="{p["id"]}" data-go="1">Mua</button></td></tr>'
+    rent = [PROD[i] for i in have(["vt02s-pro", "a9-mini"])]
+    rent_total = sum(p["price"] for p in rent)
+    rent_names = " + ".join(f'{p["model"]} ({vnd(p["price"])})' for p in rent) or "thiết bị có dây + không dây"
     li = lambda ok, t: f'<li class="{"" if ok else "off"}">{ic("check")}<span>{t}</span></li>'
     plans = f'''<div class="plans">
-<div class="plan reveal"><h3>Cá nhân</h3><p style="margin:0;color:var(--mute)">Xe máy, ô tô gia đình</p><div class="p">1.190.000đ <small>/ thiết bị</small></div><ul>{li(1,"Thiết bị định vị 4G có dây")}{li(1,"Tặng SIM 4G 12 tháng")}{li(1,"Ứng dụng theo dõi 1 năm")}{li(1,"Lắp đặt miễn phí HN, HCM")}{li(0,"Quản lý nhiều xe, báo cáo")}{li(0,"Hợp chuẩn làm phù hiệu")}</ul><a class="btn btn-line" href="{L(CAT['oto']['slug'])}">Chọn thiết bị</a></div>
-<div class="plan best reveal"><span class="rib">Khuyên dùng</span><h3>Cho thuê xe</h3><p style="margin:0;color:var(--mute)">Bộ đôi có dây + không dây</p><div class="p">2.880.000đ <small>/ xe</small></div><ul>{li(1,"VT02S Pro (có dây) + A9 Mini (không dây)")}{li(1,"Tặng SIM 4G 12 tháng cho cả 2")}{li(1,"Ứng dụng quản lý nhiều xe")}{li(1,"Cảnh báo ra khỏi khu vực")}{li(1,"Lắp giấu kín, tư vấn vị trí")}{li(0,"Hợp chuẩn làm phù hiệu")}</ul><a class="btn btn-hot" href="#bao-gia">Nhận báo giá theo số xe</a></div>
-<div class="plan reveal"><h3>Doanh nghiệp vận tải</h3><p style="margin:0;color:var(--mute)">Xe kinh doanh, làm phù hiệu</p><div class="p">1.450.000đ <small>/ xe</small></div><ul>{li(1,"Thiết bị GSHT hợp chuẩn DV4G")}{li(1,"Truyền dữ liệu theo quy định")}{li(1,"Quản lý đội xe, báo cáo")}{li(1,"Hỗ trợ thủ tục phù hiệu")}{li(1,"Lắp tại bãi xe")}{li(1,"Chiết khấu theo số lượng")}</ul><a class="btn btn-line" href="#bao-gia">Nhận báo giá</a></div></div>
-<p style="color:var(--mute);font-size:14px;margin-top:14px">Gói "Cho thuê xe" tính bằng tổng giá lẻ VT02S Pro (1.190.000đ) + A9 Mini (1.690.000đ). Giá đã gồm quà tặng nêu trên; chưa gồm phí lắp đặt tại tỉnh xa.</p>'''
+<div class="plan reveal"><h3>Cá nhân</h3><p style="margin:0;color:var(--mute)">Xe máy, ô tô gia đình</p><div class="p">{vnd(minp(lambda p: p["kind"] in ("box","obd","puck") and not p["gsht"], 1190000))} <small>/ thiết bị</small></div><ul>{li(1,"Thiết bị định vị 4G có dây")}{li(1,"Tặng SIM 4G 12 tháng")}{li(1,"Ứng dụng theo dõi 1 năm")}{li(1,"Lắp đặt miễn phí HN, HCM")}{li(0,"Quản lý nhiều xe, báo cáo")}{li(0,"Hợp chuẩn làm phù hiệu")}</ul><a class="btn btn-line" href="{catl('oto')}">Chọn thiết bị</a></div>
+<div class="plan best reveal"><span class="rib">Khuyên dùng</span><h3>Cho thuê xe</h3><p style="margin:0;color:var(--mute)">Bộ đôi có dây + không dây</p><div class="p">{vnd(rent_total) if rent_total else "Liên hệ"} <small>/ xe</small></div><ul>{li(1, rent_names)}{li(1,"Tặng SIM 4G 12 tháng cho cả 2")}{li(1,"Ứng dụng quản lý nhiều xe")}{li(1,"Cảnh báo ra khỏi khu vực")}{li(1,"Lắp giấu kín, tư vấn vị trí")}{li(0,"Hợp chuẩn làm phù hiệu")}</ul><a class="btn btn-hot" href="#bao-gia">Nhận báo giá theo số xe</a></div>
+<div class="plan reveal"><h3>Doanh nghiệp vận tải</h3><p style="margin:0;color:var(--mute)">Xe kinh doanh, làm phù hiệu</p><div class="p">{vnd(minp(lambda p: p["gsht"], 1450000))} <small>/ xe</small></div><ul>{li(1,"Thiết bị GSHT hợp chuẩn")}{li(1,"Truyền dữ liệu theo quy định")}{li(1,"Quản lý đội xe, báo cáo")}{li(1,"Hỗ trợ thủ tục phù hiệu")}{li(1,"Lắp tại bãi xe")}{li(1,"Chiết khấu theo số lượng")}</ul><a class="btn btn-line" href="#bao-gia">Nhận báo giá</a></div></div>
+<p style="color:var(--mute);font-size:14px;margin-top:14px">Gói "Cho thuê xe" tính bằng tổng giá lẻ {rent_names}. Giá đã gồm quà tặng nêu trên; chưa gồm phí lắp đặt tại tỉnh xa.</p>'''
     renew = '''<div class="tbl-wrap"><table class="tb" style="min-width:560px"><thead><tr><th>Hạng mục sau năm đầu</th><th>Định vị cá nhân</th><th>Giám sát hành trình hợp chuẩn</th></tr></thead><tbody>
 <tr><th>Data SIM 4G</th><td>Gia hạn theo năm</td><td>Gia hạn theo năm</td></tr><tr><th>Phần mềm / máy chủ</th><td>Gia hạn theo năm</td><td>Gia hạn theo năm, gồm truyền dữ liệu</td></tr>
 <tr><th>Mức phí</th><td colspan="2">Báo cụ thể theo từng dòng thiết bị khi tư vấn. Gọi 0983 82 3535.</td></tr></tbody></table></div>'''
@@ -400,7 +480,7 @@ def solutions():
     for i, (a, k, t, pains, ids) in enumerate(secs):
         cls = "band ice" if i % 2 else "band"
         pp = "".join(f'<li>{ic("bell")}<span>{x}</span></li>' for x in pains)
-        prods = f'<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-top:24px">{"".join(card(PROD[x]) for x in ids)}</div>' if ids else f'<a class="btn btn-hot" href="{L("dai-ly")}" style="margin-top:20px">Xem chính sách đại lý</a>'
+        prods = f'<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-top:24px">{"".join(card(PROD[x]) for x in have(ids))}</div>' if ids else f'<a class="btn btn-hot" href="{L("dai-ly")}" style="margin-top:20px">Xem chính sách đại lý</a>'
         html_ += f'''<section class="{cls}" id="{a}" style="scroll-margin-top:80px"><div class="wrap"><div class="app-demo" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)"><div><h2>{t}</h2><p style="color:var(--mute)">Những vấn đề thường gặp:</p><ul class="ticks" style="grid-template-columns:1fr">{pp}</ul></div><div style="border-radius:24px;overflow:hidden;aspect-ratio:2/1">{scene(k)}</div></div>{prods}</div></section>'''
     body = phead([(None, "Giải pháp")], "Giải pháp theo nhu cầu", "Mỗi nhóm khách hàng dùng định vị cho một mục đích khác nhau. Chọn nhóm của anh/chị để xem cấu hình phù hợp.") + html_ + lead_band()
     page("giai-phap", "Giải pháp định vị cho cá nhân, cho thuê xe, doanh nghiệp | Viettech", "Giải pháp định vị và giám sát hành trình cho gia đình, dịch vụ cho thuê xe tự lái, doanh nghiệp vận tải và đại lý.", body, "giai-phap")
@@ -473,12 +553,18 @@ def assets():
     os.makedirs(ad, exist_ok=True)
     for f in ("style.css", "app.js", "config.js"):
         shutil.copy(os.path.join(HERE, "assets", f), ad)
-    data = [{"id": p["id"], "name": p["name"], "model": p["model"], "price": p["price"], "url": L(p["slug"]), "cats": p["cats"], "kind": p["kind"], "use": p["use"], "conn": p["conn"], "power": p["power"], "gsht": p["gsht"], "gift": p["gift"], "img": device(p["kind"], p["model"].split(" (")[0])} for p in P]
+    data = [{"id": p["id"], "name": p["name"], "model": p["model"], "price": p["price"], "url": L(p["slug"]), "cats": p["cats"], "kind": p["kind"], "use": p["use"], "conn": p["conn"], "power": p["power"], "gsht": p["gsht"], "gift": p["gift"], "img": pic(p)} for p in P]
     links = {"cart": L("gio-hang"), "compare": L("so-sanh"), "zalo": S["zalo"], "tel": S["tel"], "hotline": S["hotline"]}
     with open(os.path.join(ad, "data.js"), "w", encoding="utf-8") as f:
         f.write("window.VT_PRODUCTS=" + json.dumps(data, ensure_ascii=False) + ";window.VT_LINKS=" + json.dumps(links, ensure_ascii=False) + ";")
     with open(os.path.join(ad, "favicon.svg"), "w", encoding="utf-8") as f:
         f.write('<svg xmlns="http://www.w3.org/2000/svg"' + logo_mark()[4:])
+    up = os.path.join(HERE, "content", "uploads")
+    if os.path.isdir(up):
+        shutil.copytree(up, os.path.join(OUT, "uploads"), dirs_exist_ok=True)
+    adm = os.path.join(HERE, "admin")
+    if os.path.isdir(adm) and MODE == "dist":
+        shutil.copytree(adm, os.path.join(OUT, "admin"), dirs_exist_ok=True)
     og = os.path.join(HERE, "assets", "og.png")
     if os.path.exists(og):
         shutil.copy(og, ad)
@@ -487,7 +573,7 @@ def seo_files():
     urls = [""] + ["san-pham", "giai-phap", "bang-gia", "so-sanh", "chon-thiet-bi", "tin-tuc", "hoi-dap", "gioi-thieu-viettech", "lien-he", "dai-ly", "chinh-sach"] + [c["slug"] for c in CATS] + [p["slug"] for p in P] + [p["slug"] for p in POSTS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{S['domain']}{'/' + u if u else '/'}</loc><lastmod>2026-12-04</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /gio-hang\nSitemap: {S['domain']}/sitemap.xml\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /gio-hang\nDisallow: /admin\nSitemap: {S['domain']}/sitemap.xml\n")
     red = """# Chuyển hướng 301 từ địa chỉ cũ (OpenCart/Zozo) sang trang mới
 /information/contact /lien-he 301
 /danh-muc-san-pham /san-pham 301
@@ -496,7 +582,7 @@ def seo_files():
 /tin-tuc/* /tin-tuc 301
 """
     open(os.path.join(OUT, "_redirects"), "w").write(red)
-    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
+    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/admin/*\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
 
 if __name__ == "__main__":
     if os.path.exists(OUT):

@@ -1,0 +1,37 @@
+{
+  "id": "dv4g",
+  "slug": "thiet-bi-giam-sat-hanh-trinh-hop-chuan-dv4g",
+  "name": "Giám sát hành trình hợp chuẩn DV4G cho xe kinh doanh",
+  "model": "DV4G",
+  "cats": [
+    "oto",
+    "gsht"
+  ],
+  "price": 1450000,
+  "old": 1800000,
+  "kind": "gsht",
+  "badge": "Doanh nghiệp",
+  "best": true,
+  "chips": [
+    "4G",
+    "Hợp chuẩn",
+    "Xe kinh doanh"
+  ],
+  "conn": "4G",
+  "power": "Đấu nguồn xe",
+  "use": "Xe kinh doanh vận tải",
+  "gsht": true,
+  "gift": false,
+  "lead": "Thiết bị giám sát hành trình hợp chuẩn dành cho xe kinh doanh vận tải, đáp ứng yêu cầu làm phù hiệu.",
+  "feat": [
+    "Hợp chuẩn, dùng để làm phù hiệu xe",
+    "Truyền dữ liệu hành trình theo quy định",
+    "Quản lý đội xe trên một màn hình",
+    "Báo cáo tốc độ, thời gian lái xe"
+  ],
+  "order": 40,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

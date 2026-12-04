@@ -1,0 +1,35 @@
+{
+  "id": "kc01pro",
+  "slug": "camera-hanh-trinh-kc01pro-vietmap-canh-bao-bang-giong-noi",
+  "name": "Camera hành trình Vietmap KC01 Pro cảnh báo giọng nói",
+  "model": "Vietmap KC01 Pro",
+  "cats": [
+    "camera"
+  ],
+  "price": 3890000,
+  "old": 4190000,
+  "kind": "cam",
+  "badge": "",
+  "best": true,
+  "chips": [
+    "Cảnh báo giọng nói",
+    "Vietmap"
+  ],
+  "conn": "—",
+  "power": "Nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": false,
+  "lead": "Camera hành trình cảnh báo bằng giọng nói tiếng Việt, giúp lái xe tập trung quan sát.",
+  "feat": [
+    "Ghi hình hành trình",
+    "Cảnh báo bằng giọng nói",
+    "Hàng chính hãng Vietmap",
+    "Lắp đặt gọn gàng"
+  ],
+  "order": 140,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

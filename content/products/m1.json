@@ -1,0 +1,35 @@
+{
+  "id": "m1",
+  "slug": "camera-hanh-trinh-vietmap-m1-canh-bao-toc-do-giao-thong-hot-nhat",
+  "name": "Camera hành trình Vietmap M1 cảnh báo tốc độ",
+  "model": "Vietmap M1",
+  "cats": [
+    "camera"
+  ],
+  "price": 4690000,
+  "old": 0,
+  "kind": "cam",
+  "badge": "Hot",
+  "best": false,
+  "chips": [
+    "Cảnh báo tốc độ",
+    "Vietmap"
+  ],
+  "conn": "—",
+  "power": "Nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": false,
+  "lead": "Camera hành trình Vietmap M1 ghi hình hành trình và cảnh báo tốc độ, biển báo giao thông.",
+  "feat": [
+    "Ghi hình hành trình",
+    "Cảnh báo tốc độ giới hạn",
+    "Cảnh báo giao thông",
+    "Hàng chính hãng Vietmap"
+  ],
+  "order": 130,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

@@ -1,0 +1,35 @@
+{
+  "id": "nasia-v5",
+  "slug": "thiet-bi-giam-sat-hanh-trinh-nasia-v5",
+  "name": "Giám sát hành trình Nasia V5",
+  "model": "Nasia V5",
+  "cats": [
+    "gsht"
+  ],
+  "price": 1600000,
+  "old": 1800000,
+  "kind": "gsht",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "Hợp chuẩn",
+    "Xe kinh doanh"
+  ],
+  "conn": "Di động",
+  "power": "Đấu nguồn xe",
+  "use": "Xe kinh doanh vận tải",
+  "gsht": true,
+  "gift": false,
+  "lead": "Thiết bị giám sát hành trình Nasia V5 cho xe kinh doanh vận tải.",
+  "feat": [
+    "Hợp chuẩn giám sát hành trình",
+    "Dùng làm phù hiệu",
+    "Quản lý đội xe",
+    "Lắp đặt tận nơi"
+  ],
+  "order": 120,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

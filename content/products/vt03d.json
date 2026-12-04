@@ -1,0 +1,38 @@
+{
+  "id": "vt03d",
+  "slug": "thiet-vi-dinh-vi-khong-day-vt03d-pin-trau",
+  "name": "Định vị không dây VT03D 4G pin trâu",
+  "model": "VT03D 4G",
+  "cats": [
+    "oto",
+    "xemay",
+    "khongday"
+  ],
+  "price": 1790000,
+  "old": 1900000,
+  "kind": "puck",
+  "badge": "",
+  "best": true,
+  "chips": [
+    "4G",
+    "Pin trâu",
+    "Ô tô & xe máy"
+  ],
+  "conn": "4G",
+  "power": "Pin dung lượng lớn",
+  "use": "Ô tô, xe máy",
+  "gsht": false,
+  "gift": true,
+  "lead": "Định vị không dây pin trâu, dùng cho cả ô tô và xe máy.",
+  "feat": [
+    "Pin dung lượng lớn",
+    "Không đấu dây",
+    "Dùng cho ô tô và xe máy",
+    "Kết nối 4G"
+  ],
+  "order": 90,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

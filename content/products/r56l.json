@@ -1,0 +1,37 @@
+{
+  "id": "r56l",
+  "slug": "thiet-bi-dinh-vi-khong-day-cam-cong-obd-r56l",
+  "name": "Định vị cắm cổng OBD R56L 4G",
+  "model": "R56L OBD 4G",
+  "cats": [
+    "oto",
+    "khongday"
+  ],
+  "price": 1390000,
+  "old": 1990000,
+  "kind": "obd",
+  "badge": "",
+  "best": true,
+  "chips": [
+    "4G",
+    "Cắm OBD",
+    "Tự lắp 1 phút"
+  ],
+  "conn": "4G",
+  "power": "Cổng OBD của xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": true,
+  "lead": "Cắm thẳng vào cổng OBD dưới vô lăng, không cần đấu dây, không can thiệp điện xe. Tự lắp trong 1 phút.",
+  "feat": [
+    "Cắm cổng OBD, không cắt nối dây điện",
+    "Không ảnh hưởng bảo hành xe",
+    "Chuyển sang xe khác dễ dàng",
+    "Kết nối 4G"
+  ],
+  "order": 30,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

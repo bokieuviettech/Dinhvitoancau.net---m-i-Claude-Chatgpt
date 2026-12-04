@@ -1,0 +1,35 @@
+{
+  "id": "xt35",
+  "slug": "mua-thiet-bi-giam-sat-hanh-trinh-xt3-5-tai-viet-tech-nhan-nhieu-uu-dai",
+  "name": "Giám sát hành trình XT3.5 đạt chuẩn Bộ GTVT",
+  "model": "XT3.5",
+  "cats": [
+    "gsht"
+  ],
+  "price": 1500000,
+  "old": 0,
+  "kind": "gsht",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "Hợp chuẩn",
+    "Xe kinh doanh"
+  ],
+  "conn": "Di động",
+  "power": "Đấu nguồn xe",
+  "use": "Xe kinh doanh vận tải",
+  "gsht": true,
+  "gift": false,
+  "lead": "Thiết bị giám sát hành trình đạt chuẩn Bộ GTVT cho xe kinh doanh vận tải.",
+  "feat": [
+    "Đạt chuẩn Bộ GTVT",
+    "Dùng làm phù hiệu",
+    "Báo cáo hành trình",
+    "Lắp đặt tận nơi cho đội xe"
+  ],
+  "order": 110,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

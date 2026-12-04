@@ -1,0 +1,37 @@
+{
+  "id": "a9-plus",
+  "slug": "thiet-bi-dinh-vi-khong-day-a9-4g-nho-gon-pin-trau",
+  "name": "Định vị không dây A9+ 4G pin trâu",
+  "model": "A9+ 4G",
+  "cats": [
+    "oto",
+    "khongday"
+  ],
+  "price": 1790000,
+  "old": 0,
+  "kind": "puck",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "4G",
+    "Pin trâu",
+    "Không dây"
+  ],
+  "conn": "4G",
+  "power": "Pin dung lượng lớn",
+  "use": "Ô tô, tài sản",
+  "gsht": false,
+  "gift": true,
+  "lead": "Bản nâng cấp của A9 với pin dung lượng lớn hơn, thời gian dùng dài hơn giữa các lần sạc.",
+  "feat": [
+    "Pin dung lượng lớn",
+    "Không đấu dây",
+    "Gắn kín đáo",
+    "Kết nối 4G"
+  ],
+  "order": 80,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

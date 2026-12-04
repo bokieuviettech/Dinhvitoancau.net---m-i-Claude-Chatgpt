@@ -1,0 +1,36 @@
+{
+  "id": "g79",
+  "slug": "camera-hanh-trinh-guong-vietmap-g79-tich-hop-dan-duong",
+  "name": "Camera gương Vietmap G79 tích hợp dẫn đường",
+  "model": "Vietmap G79",
+  "cats": [
+    "camera",
+    "dandg"
+  ],
+  "price": 4890000,
+  "old": 5390000,
+  "kind": "mirror",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "Camera gương",
+    "Dẫn đường"
+  ],
+  "conn": "—",
+  "power": "Nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": false,
+  "lead": "Camera dạng gương chiếu hậu, màn hình lớn, tích hợp dẫn đường.",
+  "feat": [
+    "Thay gương chiếu hậu, gọn trong cabin",
+    "Màn hình lớn",
+    "Tích hợp dẫn đường",
+    "Hàng chính hãng Vietmap"
+  ],
+  "order": 170,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

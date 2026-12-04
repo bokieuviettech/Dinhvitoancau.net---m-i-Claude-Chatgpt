@@ -1,0 +1,38 @@
+{
+  "id": "vt02s-pro",
+  "slug": "vt02s-pro-dinh-vi-sieu-nho-danh-cho-o-to-xe-may",
+  "name": "Định vị VT02S Pro siêu nhỏ cho ô tô, xe máy",
+  "model": "VT02S Pro",
+  "cats": [
+    "oto",
+    "xemay",
+    "gsht"
+  ],
+  "price": 1190000,
+  "old": 1290000,
+  "kind": "box",
+  "badge": "Bán chạy",
+  "best": true,
+  "chips": [
+    "4G",
+    "Có dây",
+    "Siêu nhỏ"
+  ],
+  "conn": "4G",
+  "power": "Đấu nguồn xe",
+  "use": "Ô tô, xe máy",
+  "gsht": false,
+  "gift": true,
+  "lead": "Thiết bị định vị kích thước siêu nhỏ, dễ giấu kín, dùng chung cho cả ô tô và xe máy. Lựa chọn tiết kiệm và phổ biến nhất của Viettech.",
+  "feat": [
+    "Xem vị trí xe trực tuyến 24/24 trên điện thoại và máy tính",
+    "Xem lại lịch sử hành trình theo ngày",
+    "Kích thước siêu nhỏ, dễ lắp giấu",
+    "Dùng nguồn điện xe, không lo hết pin"
+  ],
+  "order": 10,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

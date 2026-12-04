@@ -1,0 +1,38 @@
+{
+  "id": "a9-mini",
+  "slug": "dinh-vi-khong-day-a9-mini-nho-gon",
+  "name": "Định vị không dây A9 Mini 4G nhỏ gọn",
+  "model": "A9 Mini 4G",
+  "cats": [
+    "oto",
+    "xemay",
+    "khongday"
+  ],
+  "price": 1690000,
+  "old": 1890000,
+  "kind": "puck",
+  "badge": "Giấu kín",
+  "best": true,
+  "chips": [
+    "4G",
+    "Dùng pin",
+    "Nhỏ gọn"
+  ],
+  "conn": "4G",
+  "power": "Pin sạc",
+  "use": "Ô tô, xe máy, tài sản",
+  "gsht": false,
+  "gift": true,
+  "lead": "Định vị không dây dùng pin, nhỏ gọn, đặt ở bất kỳ đâu trên xe mà không cần đấu điện.",
+  "feat": [
+    "Không đấu dây, đặt ở đâu cũng được",
+    "Khó bị phát hiện",
+    "Phù hợp xe cho thuê, tài sản di chuyển",
+    "Kết nối 4G"
+  ],
+  "order": 70,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

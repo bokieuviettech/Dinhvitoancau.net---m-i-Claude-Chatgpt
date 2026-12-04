@@ -1,0 +1,36 @@
+{
+  "id": "at4",
+  "slug": "thiet-bi-dinh-vi-khong-day-at4-4g-ll301-cao-cap-cong-nghe-moi",
+  "name": "Định vị không dây cao cấp AT4 4G LL301",
+  "model": "AT4 4G LL301",
+  "cats": [
+    "khongday"
+  ],
+  "price": 2490000,
+  "old": 2790000,
+  "kind": "puck",
+  "badge": "Cao cấp",
+  "best": false,
+  "chips": [
+    "4G",
+    "Pin",
+    "Cao cấp"
+  ],
+  "conn": "4G",
+  "power": "Pin sạc",
+  "use": "Ô tô, hàng hóa, container",
+  "gsht": false,
+  "gift": true,
+  "lead": "Dòng định vị không dây cao cấp, công nghệ mới, phù hợp xe giá trị cao và hàng hóa.",
+  "feat": [
+    "Công nghệ mới",
+    "Không đấu dây",
+    "Phù hợp xe giá trị cao, hàng hóa",
+    "Kết nối 4G"
+  ],
+  "order": 100,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

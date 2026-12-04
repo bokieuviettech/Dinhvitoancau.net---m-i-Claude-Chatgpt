@@ -1,0 +1,35 @@
+{
+  "id": "m500",
+  "slug": "camera-hanh-trinh-xiaomi-70mai-m500-thiet-ke-dep-sieu-sang",
+  "name": "Camera hành trình Xiaomi 70mai M500",
+  "model": "70mai M500",
+  "cats": [
+    "camera"
+  ],
+  "price": 2590000,
+  "old": 2790000,
+  "kind": "cam",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "Nhỏ gọn",
+    "70mai"
+  ],
+  "conn": "—",
+  "power": "Nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": false,
+  "lead": "Camera hành trình 70mai M500 thiết kế nhỏ gọn, sang trọng, gần như ẩn sau gương chiếu hậu.",
+  "feat": [
+    "Thiết kế nhỏ gọn, thẩm mỹ",
+    "Ghi hình hành trình",
+    "Kết nối điện thoại",
+    "Hàng chính hãng"
+  ],
+  "order": 150,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

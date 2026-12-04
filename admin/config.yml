@@ -1,0 +1,152 @@
+# Cấu hình trang quản trị (Decap CMS). Mọi thay đổi được lưu vào GitHub,
+# Cloudflare tự dựng lại website sau khoảng 1–2 phút.
+locale: vi
+backend:
+  name: github
+  repo: bokieuviettech/Dinhvitoancau.net---m-i-Claude-Chatgpt
+  branch: main
+  base_url: https://dinhvitoancau.pages.dev
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Thêm {{collection}} “{{slug}}” (admin)"
+    update: "Sửa {{collection}} “{{slug}}” (admin)"
+    delete: "Xoá {{collection}} “{{slug}}” (admin)"
+    uploadMedia: "Tải ảnh “{{path}}” (admin)"
+    deleteMedia: "Xoá ảnh “{{path}}” (admin)"
+site_url: https://dinhvitoancau.pages.dev
+display_url: https://dinhvitoancau.pages.dev
+media_folder: content/uploads
+public_folder: /uploads
+
+collections:
+  - name: products
+    label: Sản phẩm
+    label_singular: sản phẩm
+    description: "Thêm, sửa, ẩn hoặc xoá sản phẩm. Sau khi bấm Lưu (Publish), web cập nhật sau 1–2 phút."
+    folder: content/products
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: name
+    slug: "{{id}}"
+    summary: "{{model}} · {{price}}đ"
+    sortable_fields: [order, name, price]
+    view_filters:
+      - {label: "Đang ẩn", field: hidden, pattern: true}
+      - {label: "Bán chạy", field: best, pattern: true}
+    fields:
+      - {name: name, label: "Tên sản phẩm", widget: string}
+      - {name: model, label: "Mã / model ngắn", widget: string, hint: "Ví dụ: VT02S Pro. Hiện trên hình minh hoạ và nút mua."}
+      - {name: id, label: "Mã nội bộ (không dấu, không trùng)", widget: string, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường không dấu, số và dấu gạch ngang"], hint: "Ví dụ: vt05-pro. Đặt một lần, không đổi về sau."}
+      - {name: slug, label: "Đường dẫn trang (URL)", widget: string, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường không dấu, số và dấu gạch ngang"], hint: "Ví dụ: dinh-vi-o-to-vt05-pro. KHÔNG đổi URL của sản phẩm cũ để giữ thứ hạng Google."}
+      - {name: cats, label: "Danh mục", widget: select, multiple: true, min: 1, options: [{label: "Định vị ô tô", value: oto}, {label: "Định vị xe máy", value: xemay}, {label: "Định vị không dây", value: khongday}, {label: "Giám sát hành trình hợp chuẩn", value: gsht}, {label: "Camera hành trình", value: camera}, {label: "Dẫn đường ô tô", value: dandg}, {label: "Màn hình Android ô tô", value: android}, {label: "Phù hiệu ô tô", value: phuhieu}, {label: "Phụ kiện ô tô", value: phukien}]}
+      - {name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, hint: "Nhập số, không dấu chấm. Ví dụ 1190000"}
+      - {name: old, label: "Giá gốc để gạch (đồng)", widget: number, value_type: int, min: 0, required: false, default: 0, hint: "Để 0 nếu không giảm giá"}
+      - {name: image, label: "Ảnh sản phẩm", widget: image, required: false, hint: "Ảnh vuông nền trắng, dưới 300KB là đẹp nhất. Bỏ trống thì web dùng hình minh hoạ."}
+      - {name: kind, label: "Kiểu hình minh hoạ (khi chưa có ảnh)", widget: select, default: box, options: [{label: "Hộp định vị có dây", value: box}, {label: "Cắm cổng OBD", value: obd}, {label: "Không dây (pin)", value: puck}, {label: "Giám sát hành trình", value: gsht}, {label: "Camera", value: cam}, {label: "Camera gương", value: mirror}]}
+      - {name: badge, label: "Nhãn nổi bật", widget: string, required: false, hint: "Ví dụ: Bán chạy, Mới, Hot. Để trống nếu không cần."}
+      - {name: best, label: "Hiện ở tab Bán chạy (trang chủ)", widget: boolean, default: false, required: false}
+      - {name: chips, label: "Thẻ ngắn trên thẻ sản phẩm", widget: list, required: false, hint: "Ví dụ: 4G, Có dây, Siêu nhỏ"}
+      - {name: conn, label: "Kết nối", widget: string, default: "4G"}
+      - {name: power, label: "Nguồn điện", widget: string, required: false, hint: "Ví dụ: Đấu nguồn xe / Pin 10.000mAh"}
+      - {name: use, label: "Dùng cho", widget: string, required: false, hint: "Ví dụ: Ô tô, xe máy"}
+      - {name: gsht, label: "Hợp chuẩn giám sát hành trình (làm phù hiệu)", widget: boolean, default: false, required: false}
+      - {name: gift, label: "Có quà tặng (SIM 12 tháng, app, lắp miễn phí)", widget: boolean, default: true, required: false}
+      - {name: lead, label: "Mô tả ngắn", widget: text}
+      - {name: feat, label: "Tính năng chính", widget: list, required: false}
+      - {name: order, label: "Thứ tự hiển thị (số nhỏ đứng trước)", widget: number, value_type: int, default: 500}
+      - {name: hidden, label: "Ẩn sản phẩm khỏi website", widget: boolean, default: false, required: false, hint: "Bật để tạm ẩn thay vì xoá"}
+      - {name: seo_title, label: "SEO: tiêu đề Google (tuỳ chọn)", widget: string, required: false, hint: "Khoảng 50–60 ký tự. Để trống web tự tạo."}
+      - {name: seo_desc, label: "SEO: mô tả Google (tuỳ chọn)", widget: text, required: false, hint: "Khoảng 140–160 ký tự. Để trống web tự tạo."}
+
+  - name: posts
+    label: Tin tức
+    label_singular: bài viết
+    folder: content/posts
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: title
+    slug: "{{slug}}"
+    summary: "{{title}} · {{date}}"
+    sortable_fields: [date, title]
+    fields:
+      - {name: title, label: "Tiêu đề", widget: string}
+      - {name: slug, label: "Đường dẫn (URL)", widget: string, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường không dấu, số và dấu gạch ngang"], hint: "Ví dụ: cach-chon-dinh-vi-o-to"}
+      - {name: cat, label: "Chuyên mục", widget: string, default: "Kiến thức"}
+      - {name: date, label: "Ngày đăng", widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false}
+      - {name: ex, label: "Tóm tắt", widget: text}
+      - {name: read, label: "Số phút đọc", widget: number, value_type: int, default: 3, min: 1}
+      - {name: image, label: "Ảnh bìa", widget: image, required: false}
+      - {name: art, label: "Hình minh hoạ (khi chưa có ảnh bìa)", widget: select, default: compare, options: [{label: "So sánh", value: compare}, {label: "Xe máy", value: bike}, {label: "Cho thuê xe", value: rental}, {label: "Gia đình", value: family}, {label: "Đội xe", value: fleet}, {label: "Đại lý", value: dealer}]}
+      - {name: prod, label: "Sản phẩm gợi ý trong bài", widget: relation, collection: products, value_field: id, search_fields: [name, model], display_fields: [name], required: false}
+      - {name: body, label: "Nội dung", widget: markdown, buttons: [bold, link, heading-two, heading-three, bulleted-list], editor_components: [], hint: "Dùng Tiêu đề 2 cho từng mục để web tự tạo mục lục."}
+      - {name: hidden, label: "Ẩn bài viết", widget: boolean, default: false, required: false}
+      - {name: seo_title, label: "SEO: tiêu đề Google (tuỳ chọn)", widget: string, required: false}
+      - {name: seo_desc, label: "SEO: mô tả Google (tuỳ chọn)", widget: text, required: false}
+
+  - name: settings
+    label: Cài đặt chung
+    editor: {preview: false}
+    files:
+      - name: site
+        label: Thông tin công ty, trang chủ
+        file: content/site.json
+        format: json
+        fields:
+          - {name: brand, label: "Tên thương hiệu", widget: string}
+          - {name: short, label: "Tên ngắn", widget: string}
+          - {name: company, label: "Tên công ty đầy đủ", widget: string}
+          - {name: mst, label: "Mã số thuế", widget: string}
+          - {name: hotline, label: "Hotline hiển thị", widget: string}
+          - {name: tel, label: "Hotline để bấm gọi (liền, không cách)", widget: string}
+          - {name: zalo, label: "Link Zalo", widget: string}
+          - {name: messenger, label: "Link Messenger", widget: string}
+          - {name: facebook, label: "Link Facebook", widget: string}
+          - {name: addr_hn, label: "Địa chỉ Hà Nội 1", widget: string}
+          - {name: addr_hn2, label: "Địa chỉ Hà Nội 2", widget: string, required: false}
+          - {name: addr_hcm, label: "Địa chỉ TP.HCM", widget: string, required: false}
+          - {name: hours, label: "Giờ làm việc", widget: string}
+          - {name: gifts, label: "Quà tặng kèm", widget: list}
+          - {name: topbar, label: "Dòng chữ thanh trên cùng (3 dòng)", widget: list}
+          - {name: hero_title, label: "Trang chủ: tiêu đề lớn", widget: string}
+          - {name: hero_lead, label: "Trang chủ: đoạn giới thiệu", widget: text}
+          - {name: home_title, label: "SEO trang chủ: tiêu đề Google", widget: string}
+          - {name: home_desc, label: "SEO trang chủ: mô tả Google", widget: text}
+          - {name: domain, label: "Tên miền chính", widget: string, hint: "Không sửa nếu không cần"}
+          - {name: gtm, label: "Mã Google Tag Manager", widget: string, required: false}
+          - {name: pixel, label: "Mã Facebook Pixel", widget: string, required: false}
+      - name: categories
+        label: Danh mục sản phẩm
+        file: content/categories.json
+        format: json
+        fields:
+          - name: items
+            label: Danh mục
+            label_singular: danh mục
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - {name: name, label: "Tên danh mục", widget: string}
+              - {name: id, label: "Mã (không dấu, không đổi)", widget: string, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường không dấu"]}
+              - {name: slug, label: "Đường dẫn (URL)", widget: string, hint: "Không đổi URL danh mục cũ để giữ thứ hạng Google"}
+              - {name: icon, label: "Biểu tượng", widget: select, options: [car, bike, battery, truck, camera, nav, screen, doc, tool, shield, key, map, sim, signal, chart, star, gift, lock, bell]}
+              - {name: desc, label: "Mô tả ngắn", widget: text}
+              - {name: seo, label: "Đoạn giới thiệu SEO cuối trang", widget: text}
+              - {name: seo_title, label: "SEO: tiêu đề Google (tuỳ chọn)", widget: string, required: false}
+              - {name: hidden, label: "Ẩn danh mục", widget: boolean, default: false, required: false}
+      - name: faq
+        label: Câu hỏi thường gặp
+        file: content/faq.json
+        format: json
+        fields:
+          - name: items
+            label: Câu hỏi
+            label_singular: câu hỏi
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - {name: q, label: "Câu hỏi", widget: string}
+              - {name: a, label: "Trả lời", widget: text}

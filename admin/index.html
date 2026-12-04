@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quản trị website · Định Vị Toàn Cầu Viettech</title>
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
+</head>
+<body>
+<script>window.CMS_MANUAL_INIT = true;</script>
+<script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
+<script>
+(function () {
+  var CMS = window.CMS, h = window.h, createClass = window.createClass;
+  // Đăng nhập qua chính tên miền đang mở (pages.dev hoặc dinhvitoancau.net)
+  CMS.init({ config: { backend: { name: 'github', repo: 'bokieuviettech/Dinhvitoancau.net---m-i-Claude-Chatgpt', branch: 'main', base_url: window.location.origin, auth_endpoint: 'api/auth' } } });
+  CMS.registerPreviewStyle('/assets/style.css');
+  CMS.registerPreviewStyle('body{background:#F5F8FC;padding:24px;font-family:Inter,system-ui,sans-serif}.pv{max-width:340px}.pv-art{max-width:820px}.pv .img img{width:100%;height:100%;object-fit:contain}', { raw: true });
+  var vnd = function (n) { n = parseInt(n, 10) || 0; return n ? n.toLocaleString('vi-VN') + 'đ' : 'Liên hệ'; };
+  var asList = function (v) { return v && v.toJS ? v.toJS() : (v || []); };
+
+  // Xem trước thẻ sản phẩm giống ngoài trang danh sách
+  CMS.registerPreviewTemplate('products', createClass({
+    render: function () {
+      var e = this.props.entry, g = function (k) { return e.getIn(['data', k]); };
+      var img = g('image'), asset = img ? this.props.getAsset(img) : null;
+      var chips = asList(g('chips')), feat = asList(g('feat'));
+      return h('div', {},
+        h('p', { style: { color: '#64748B', margin: '0 0 12px' } }, 'Xem trước thẻ sản phẩm trên trang danh sách:'),
+        h('div', { className: 'pv' },
+          h('article', { className: 'card in' },
+            g('badge') ? h('span', { className: 'badge' }, g('badge')) : null,
+            h('div', { className: 'img', style: { display: 'grid', placeItems: 'center', minHeight: '180px', background: '#EEF3FA', borderRadius: '16px' } },
+              asset ? h('img', { src: asset.toString(), alt: '' }) : h('span', { style: { color: '#64748B' } }, 'Hình minh hoạ ' + (g('model') || ''))),
+            h('div', { className: 'chips' }, chips.map(function (c, i) { return h('span', { key: i, className: 'chip' }, c); })),
+            h('h3', {}, g('name') || 'Tên sản phẩm'),
+            h('div', { className: 'price' }, h('b', { className: 'num' }, vnd(g('price'))), parseInt(g('old'), 10) ? h('s', {}, ' ' + vnd(g('old'))) : null))),
+        h('h3', { style: { marginTop: '28px' } }, 'Mô tả ngắn'), h('p', {}, g('lead') || ''),
+        feat.length ? h('ul', {}, feat.map(function (f, i) { return h('li', { key: i }, f); })) : null,
+        h('p', { style: { color: '#64748B', fontSize: '14px' } }, 'Đường dẫn: /' + (g('slug') || '') + (g('hidden') ? ' · ĐANG ẨN' : '')));
+    }
+  }));
+
+  // Xem trước bài viết
+  CMS.registerPreviewTemplate('posts', createClass({
+    render: function () {
+      var e = this.props.entry;
+      return h('div', { className: 'pv-art article' },
+        h('small', { style: { color: '#0F766E', fontWeight: 700 } }, e.getIn(['data', 'cat']) || ''),
+        h('h1', {}, e.getIn(['data', 'title']) || 'Tiêu đề bài viết'),
+        h('p', { style: { color: '#64748B' } }, e.getIn(['data', 'ex']) || ''),
+        this.props.widgetFor('body'));
+    }
+  }));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "q": "Mua định vị có cần mua thêm SIM không?",
+      "a": "Không cần ngay. Các thiết bị định vị của Viettech được tặng kèm SIM 4G/data 12 tháng. Hết năm đầu, anh/chị chỉ cần gia hạn data, Viettech sẽ nhắc trước khi hết hạn."
+    },
+    {
+      "q": "Năm thứ hai phải trả phí gì?",
+      "a": "Chủ yếu là phí data SIM và phí duy trì phần mềm theo năm. Mức phí phụ thuộc từng dòng thiết bị, anh/chị gọi 0983 82 3535 để được báo chính xác."
+    },
+    {
+      "q": "Lắp định vị có ảnh hưởng bảo hành xe không?",
+      "a": "Dòng cắm cổng OBD (như R56L) và dòng không dây không can thiệp vào điện xe. Dòng có dây được kỹ thuật viên đấu gọn gàng, đúng kỹ thuật. Nếu xe còn bảo hành hãng, Viettech sẽ tư vấn dòng phù hợp."
+    },
+    {
+      "q": "Định vị không dây dùng pin được bao lâu?",
+      "a": "Tùy dòng máy và chế độ gửi vị trí (càng gửi dày càng tốn pin). Khi tư vấn, Viettech sẽ cài đặt chế độ cân bằng giữa độ chi tiết và thời gian dùng pin cho nhu cầu của anh/chị."
+    },
+    {
+      "q": "Xem vị trí xe bằng cách nào?",
+      "a": "Bằng ứng dụng trên điện thoại (Android, iPhone) hoặc trên trình duyệt máy tính. Kỹ thuật viên sẽ cài đặt và hướng dẫn ngay khi lắp."
+    },
+    {
+      "q": "Xe kinh doanh vận tải có bắt buộc lắp giám sát hành trình không?",
+      "a": "Có. Xe kinh doanh vận tải phải lắp thiết bị giám sát hành trình hợp chuẩn và truyền dữ liệu theo quy định để được cấp phù hiệu. Viettech cung cấp thiết bị hợp chuẩn và hỗ trợ thủ tục."
+    },
+    {
+      "q": "Ở tỉnh xa có mua và lắp được không?",
+      "a": "Được. Viettech giao hàng toàn quốc và hướng dẫn lắp qua video/điện thoại. Với dòng OBD và không dây, anh/chị có thể tự lắp trong vài phút."
+    },
+    {
+      "q": "Bảo hành thế nào?",
+      "a": "Thiết bị được bảo hành theo chính sách của từng sản phẩm. Viettech hỗ trợ kỹ thuật trọn đời sử dụng qua hotline và Zalo."
+    }
+  ]
+}

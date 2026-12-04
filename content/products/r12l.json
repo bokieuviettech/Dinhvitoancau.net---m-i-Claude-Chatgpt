@@ -1,0 +1,37 @@
+{
+  "id": "r12l",
+  "slug": "thiet-bi-dinh-vi-o-to-r12l-cong-nghe-4g-moi-gia-tot-nhat-tai-viettech",
+  "name": "Định vị R12L công nghệ 4G mới",
+  "model": "R12L 4G",
+  "cats": [
+    "oto",
+    "xemay"
+  ],
+  "price": 1190000,
+  "old": 1590000,
+  "kind": "box",
+  "badge": "Tiết kiệm",
+  "best": true,
+  "chips": [
+    "4G",
+    "Có dây",
+    "Ô tô & xe máy"
+  ],
+  "conn": "4G",
+  "power": "Đấu nguồn xe",
+  "use": "Ô tô, xe máy",
+  "gsht": false,
+  "gift": true,
+  "lead": "Định vị 4G thế hệ mới, giá tốt, kết nối ổn định khi mạng 2G dần bị tắt.",
+  "feat": [
+    "Kết nối 4G ổn định, sẵn sàng khi tắt sóng 2G",
+    "Theo dõi vị trí, tốc độ, lịch sử di chuyển",
+    "Cảnh báo về điện thoại",
+    "Dùng được cho ô tô và xe máy"
+  ],
+  "order": 20,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

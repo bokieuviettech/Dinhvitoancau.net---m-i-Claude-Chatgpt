@@ -1,0 +1,36 @@
+{
+  "id": "a50",
+  "slug": "thiet-bi-camera-hanh-trinh-a50-kiem-chi-duong-giong-noi",
+  "name": "Camera hành trình Vietmap A50 kiêm chỉ đường giọng nói",
+  "model": "Vietmap A50",
+  "cats": [
+    "camera",
+    "dandg"
+  ],
+  "price": 3690000,
+  "old": 0,
+  "kind": "cam",
+  "badge": "",
+  "best": false,
+  "chips": [
+    "Chỉ đường",
+    "Giọng nói"
+  ],
+  "conn": "—",
+  "power": "Nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": false,
+  "lead": "Vừa là camera hành trình, vừa chỉ đường bằng giọng nói tiếng Việt.",
+  "feat": [
+    "Camera hành trình",
+    "Chỉ đường bằng giọng nói",
+    "Cảnh báo giao thông",
+    "Hàng chính hãng Vietmap"
+  ],
+  "order": 160,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}

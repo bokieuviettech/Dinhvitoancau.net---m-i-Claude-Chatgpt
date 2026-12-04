@@ -1,0 +1,36 @@
+{
+  "id": "s09a-pro",
+  "slug": "bo-thiet-bi-dinh-vi-o-to-s09a-pro-chip-4g-cong-nghe-moi-nhat",
+  "name": "Bộ định vị ô tô S09A Pro chip 4G",
+  "model": "S09A Pro (ô tô)",
+  "cats": [
+    "oto"
+  ],
+  "price": 1690000,
+  "old": 1900000,
+  "kind": "box",
+  "badge": "Mới",
+  "best": true,
+  "chips": [
+    "4G",
+    "Có dây",
+    "Bộ đầy đủ"
+  ],
+  "conn": "4G",
+  "power": "Đấu nguồn xe",
+  "use": "Ô tô",
+  "gsht": false,
+  "gift": true,
+  "lead": "Bộ thiết bị định vị ô tô dùng chip 4G thế hệ mới, đầy đủ phụ kiện lắp đặt.",
+  "feat": [
+    "Chip 4G thế hệ mới",
+    "Định vị nhanh, chính xác",
+    "Lịch sử hành trình chi tiết",
+    "Bộ phụ kiện lắp đặt đầy đủ"
+  ],
+  "order": 50,
+  "image": "",
+  "seo_title": "",
+  "seo_desc": "",
+  "hidden": false
+}
