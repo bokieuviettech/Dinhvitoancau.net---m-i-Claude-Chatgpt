@@ -488,10 +488,9 @@ def seo_files():
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /gio-hang\nSitemap: {S['domain']}/sitemap.xml\n")
     red = """# Chuyển hướng 301 từ địa chỉ cũ (OpenCart/Zozo) sang trang mới
 /information/contact /lien-he 301
-/index.php?route=information/contact /lien-he 301
 /danh-muc-san-pham /san-pham 301
 /account/* /lien-he 301
-/index.php /  301
+/index.php / 301
 /tin-tuc/* /tin-tuc 301
 """
     open(os.path.join(OUT, "_redirects"), "w").write(red)
