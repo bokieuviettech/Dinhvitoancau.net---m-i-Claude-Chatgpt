@@ -20,8 +20,10 @@ def L(slug):
         return "trang-chu.html" if slug == "" else f"{slug}.html"
     return "/" if slug == "" else f"/{slug}"
 
+import hashlib, time
+VER = hashlib.md5(str(time.time()).encode()).hexdigest()[:8]
 def A(path):
-    return ("assets/" if MODE == "preview" else "/assets/") + path
+    return ("assets/" if MODE == "preview" else "/assets/") + path + ("?v=" + VER if path.endswith((".css", ".js")) else "")
 
 def vnd(n):
     return f"{n:,}".replace(",", ".") + "đ"
@@ -494,7 +496,7 @@ def seo_files():
 /tin-tuc/* /tin-tuc 301
 """
     open(os.path.join(OUT, "_redirects"), "w").write(red)
-    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
+    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
 
 if __name__ == "__main__":
     if os.path.exists(OUT):
