@@ -1,6 +1,0 @@
-# Chuyển hướng 301 từ địa chỉ cũ (OpenCart/Zozo) sang trang mới
-/information/contact /lien-he 301
-/danh-muc-san-pham /san-pham 301
-/account/* /lien-he 301
-/index.php / 301
-/tin-tuc/* /tin-tuc 301
