@@ -1,11 +1,13 @@
 # Hướng dẫn website dinhvitoancau.net (bản mới)
 
 ## Cấu trúc thư mục
-- `data.py`: toàn bộ thông tin công ty, danh mục, sản phẩm, giá, câu hỏi thường gặp, bài viết. **Sửa giá/sản phẩm ở đây.**
+- `content/`: toàn bộ nội dung (sản phẩm, tin tức, danh mục, hỏi đáp, thông tin công ty) dạng JSON. **Sửa qua trang /admin**, không cần sửa tay.
+- `data.py`: đọc nội dung từ `content/`.
+- `admin/`: trang quản trị (Decap CMS). `functions/api/`: đăng nhập GitHub cho trang quản trị.
 - `build.py`: chương trình sinh website. Chạy `python3 build.py` để tạo thư mục `dist/` (bản chạy thật) và `python3 build.py preview` để tạo bản xem trước.
 - `art.py`: icon và hình minh họa thiết bị (SVG). Khi có ảnh thật, thay dần ở đây.
 - `assets/`: giao diện (`style.css`), chức năng (`app.js`), cấu hình form (`config.js`).
-- `dist/`: **thư mục đưa lên hosting.**
+- `dist/`: bản web dựng ra. Cloudflare tự chạy `python3 build.py` mỗi khi có thay đổi trên GitHub, nên không cần đưa `dist` lên tay.
 
 ## Đưa lên Cloudflare Pages (miễn phí) và trỏ tên miền
 1. Tạo tài khoản tại dash.cloudflare.com.
@@ -39,3 +41,21 @@ function doPost(e) {
 - Email công ty, phí gia hạn năm thứ hai, thời hạn bảo hành, chính sách đổi trả cụ thể.
 - Đánh giá khách hàng thật, logo khách doanh nghiệp (khi được đồng ý).
 - Kiểm tra lại thông số từng thiết bị theo catalog hãng.
+
+## Trang quản trị /admin (miễn phí)
+Địa chỉ: https://dinhvitoancau.pages.dev/admin (sau khi gắn tên miền: https://dinhvitoancau.net/admin).
+Đăng nhập bằng **tài khoản GitHub** của anh (không có mật khẩu riêng). Muốn thêm người quản trị: mời họ vào repo GitHub (Settings → Collaborators).
+
+Trong admin:
+- **Sản phẩm**: thêm, sửa giá, ảnh, mô tả, nhãn Bán chạy, thứ tự, SEO; bật "Ẩn" để tạm ẩn; nút Xoá để xoá hẳn.
+- **Tin tức**: viết bài, ảnh bìa, chọn sản phẩm gợi ý.
+- **Cài đặt chung**: hotline, địa chỉ, quà tặng, chữ trang chủ, danh mục, câu hỏi thường gặp.
+Bấm **Publish → Publish now** để lưu; web cập nhật sau 1–2 phút. Khung bên phải là xem trước.
+
+Lưu ý: không đổi "Đường dẫn (URL)" của sản phẩm/danh mục cũ để giữ thứ hạng Google.
+
+### Cài đặt một lần (đã/đang làm)
+1. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App:
+   Homepage URL `https://dinhvitoancau.pages.dev`, Authorization callback URL `https://dinhvitoancau.pages.dev/api/callback`.
+2. Cloudflare → Workers & Pages → dinhvitoancau → Cài đặt → Biến và bí mật: thêm `GITHUB_CLIENT_ID` (văn bản) và `GITHUB_CLIENT_SECRET` (loại Bí mật), rồi triển khai lại.
+3. Khi gắn tên miền dinhvitoancau.net, sửa 2 URL trong OAuth App sang tên miền mới (hoặc tạo thêm 1 OAuth App).
