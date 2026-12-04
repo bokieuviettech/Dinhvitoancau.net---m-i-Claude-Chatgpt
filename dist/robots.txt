@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /gio-hang
+Sitemap: https://dinhvitoancau.net/sitemap.xml
