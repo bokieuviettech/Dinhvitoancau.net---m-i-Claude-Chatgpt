@@ -54,7 +54,7 @@ Bấm **Publish → Publish now** để lưu; web cập nhật sau 1–2 phút. 
 
 Lưu ý: không đổi "Đường dẫn (URL)" của sản phẩm/danh mục cũ để giữ thứ hạng Google.
 
-### Cài đặt một lần (đã/đang làm)
+### Cài đặt một lần (đã xong 04/12/2026)
 1. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App:
    Homepage URL `https://dinhvitoancau.pages.dev`, Authorization callback URL `https://dinhvitoancau.pages.dev/api/callback`.
 2. Cloudflare → Workers & Pages → dinhvitoancau → Cài đặt → Biến và bí mật: thêm `GITHUB_CLIENT_ID` (văn bản) và `GITHUB_CLIENT_SECRET` (loại Bí mật), rồi triển khai lại.
