@@ -30,7 +30,18 @@
     "Kết nối 4G"
   ],
   "order": 30,
-  "image": "",
+  "image": "/uploads/viettech/catalog/dinh-vi-r56l/r56l-4g-namngua-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/dinh-vi-r56l/dinh-vi-khong-day-r56l-obd-500x500.webp",
+    "/uploads/viettech/catalog/dinh-vi-r56l/r56l-trangsanpham-500x500.webp",
+    "/uploads/viettech/catalog/dinh-vi-r56l/zac-cam-r56l-500x500.webp",
+    "/uploads/viettech/catalog/dinh-vi-r56l/r56-trentay-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/dinh-vi-r56l/r56l-trangsanpham.webp",
+    "/uploads/viettech/catalog/2021/sanpham/0bd-vl04/dinhvigps.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/gps-tan-phu.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

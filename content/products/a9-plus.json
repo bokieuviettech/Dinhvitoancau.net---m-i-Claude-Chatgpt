@@ -30,7 +30,17 @@
     "Kết nối 4G"
   ],
   "order": 80,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2024/a9-mini/6-min-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2024/a9-mini/1-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/a9-mini/3-min-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/2021/sanpham/a9-/1.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a9-/tong-quan-dinh-vi-khong-day-a9.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a9-/3.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a9-/4.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

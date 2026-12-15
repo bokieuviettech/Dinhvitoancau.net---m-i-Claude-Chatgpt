@@ -29,7 +29,18 @@
     "Chống trộm hiệu quả"
   ],
   "order": 60,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2024/s09a/dinh-vi-1-min-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2024/s09a/31-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/s09a/33-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/s09a/37-min-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/2024/s09a/-31-min.webp",
+    "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
+    "/uploads/viettech/catalog/2024/s09a/-39-min.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

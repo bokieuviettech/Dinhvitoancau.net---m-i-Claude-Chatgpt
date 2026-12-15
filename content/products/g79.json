@@ -29,7 +29,14 @@
     "Hàng chính hãng Vietmap"
   ],
   "order": 170,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2018/04/vietmap-g79-500x500.webp",
+  "gallery": [],
+  "desc_images": [
+    "/uploads/viettech/catalog/2021/sanpham/g79/vietmap-g79.webp",
+    "/uploads/viettech/catalog/2021/sanpham/g79/vietmap-g79-vua-ghi-hinh-vua-dan-duong.webp",
+    "/uploads/viettech/catalog/2021/sanpham/g79/vietmap-g79-ghi-hinh-sac-net.webp",
+    "/uploads/viettech/catalog/2021/sanpham/g79/vietmap-g79-ho-tro-lai-xe-thong-minh.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

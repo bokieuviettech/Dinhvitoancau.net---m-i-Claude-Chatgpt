@@ -30,7 +30,14 @@
     "Dùng được cho ô tô và xe máy"
   ],
   "order": 20,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2021/10/r12l.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2021/sanpham/r12loto/r12l.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/phan-mem-gps/r12l-viettech-oto-hn.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/r12l-vt-hcm.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

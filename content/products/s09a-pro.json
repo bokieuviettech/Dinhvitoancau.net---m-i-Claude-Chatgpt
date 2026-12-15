@@ -29,7 +29,14 @@
     "Bộ phụ kiện lắp đặt đầy đủ"
   ],
   "order": 50,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2021/10/anh-dai-dien-s09a.webp",
+  "gallery": [],
+  "desc_images": [
+    "/uploads/viettech/catalog/2021/sanpham/s09a-oto/dinhvioto.webp",
+    "/uploads/viettech/catalog/2021/sanpham/s09a-oto/dinhvioto2.webp",
+    "/uploads/viettech/catalog/2021/sanpham/s09a-oto/canh-bao-thao-thiet-bi.webp",
+    "/uploads/viettech/catalog/2021/sanpham/s09a-oto/dinhvioto3.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

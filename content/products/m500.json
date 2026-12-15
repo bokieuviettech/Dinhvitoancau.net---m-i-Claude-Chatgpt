@@ -28,7 +28,17 @@
     "Hàng chính hãng"
   ],
   "order": 150,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2022/sp/m500/capture-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2022/sp/m500/70mai-m500-2022-1-5-500x500.webp",
+    "/uploads/viettech/catalog/2022/sp/m500/70mai-m500-2022-2-1536x1152-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/2022/sp/m500/3-880x800.webp",
+    "/uploads/viettech/catalog/2022/sp/m500/70mai-m700-ghi-hinh-goc-rong-170-do-881x800.webp",
+    "/uploads/viettech/catalog/2022/sp/m500/70mai-m500-wifi-toc-do-cao-869x800.webp",
+    "/uploads/viettech/catalog/2022/sp/m500/70mai-m500-he-thong-adas-776x800.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

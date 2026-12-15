@@ -31,7 +31,15 @@
     "Kết nối 4G"
   ],
   "order": 90,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2024/vt03d/5-min-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2024/vt03d/8-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/vt03d/9-min-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/2021/sanpham/a9-/tong-quan-dinh-vi-khong-day-a9.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/vt03d-lson.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

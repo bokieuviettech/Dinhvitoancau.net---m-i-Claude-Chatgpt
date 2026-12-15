@@ -8,7 +8,8 @@
       "desc": "Thiết bị định vị ô tô 4G: xem vị trí trực tuyến, lịch sử hành trình, cảnh báo qua điện thoại.",
       "seo": "Định vị ô tô giúp anh/chị biết chính xác xe đang ở đâu, đã đi những đâu và nhận cảnh báo ngay trên điện thoại. Viettech có cả dòng có dây đấu nguồn xe (ổn định, không lo hết pin), dòng cắm cổng OBD (lắp trong 1 phút) và dòng không dây dùng pin (giấu kín, khó phát hiện).",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp"
     },
     {
       "id": "xemay",
@@ -18,7 +19,8 @@
       "desc": "Định vị xe máy nhỏ gọn, chống trộm, xem vị trí 24/24 trên điện thoại.",
       "seo": "Định vị xe máy là cách rẻ và hiệu quả nhất để chống mất xe. Thiết bị nhỏ, được kỹ thuật lắp giấu trong thân xe, gửi vị trí liên tục qua mạng 4G về ứng dụng trên điện thoại.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2024/vt02s/1-min-500x500.webp"
     },
     {
       "id": "khongday",
@@ -28,7 +30,8 @@
       "desc": "Dùng pin, không đấu dây, giấu kín ở bất kỳ đâu trên xe hoặc hàng hóa.",
       "seo": "Định vị không dây hoạt động bằng pin nên không cần đấu vào điện xe. Phù hợp với xe cho thuê, xe cần giám sát kín đáo hoặc tài sản di chuyển như container, hàng hóa.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2024/a9-mini/5-min-500x500.webp"
     },
     {
       "id": "gsht",
@@ -38,7 +41,8 @@
       "desc": "Thiết bị GSHT hợp chuẩn cho xe kinh doanh vận tải, truyền dữ liệu theo quy định.",
       "seo": "Xe kinh doanh vận tải (taxi, xe hợp đồng, xe khách, xe tải, container) phải lắp thiết bị giám sát hành trình hợp chuẩn và truyền dữ liệu về hệ thống của cơ quan quản lý. Viettech cung cấp thiết bị, lắp đặt và hỗ trợ khai báo cho doanh nghiệp.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp"
     },
     {
       "id": "camera",
@@ -48,7 +52,8 @@
       "desc": "Camera hành trình chính hãng Vietmap, 70mai: ghi hình sắc nét, cảnh báo giao thông.",
       "seo": "Camera hành trình ghi lại toàn bộ chuyến đi, là bằng chứng quan trọng khi có va chạm. Các mẫu Viettech phân phối có cảnh báo tốc độ, cảnh báo bằng giọng nói và tích hợp dẫn đường.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.webp"
     },
     {
       "id": "dandg",
@@ -58,7 +63,8 @@
       "desc": "Thiết bị dẫn đường, camera kiêm chỉ đường bằng giọng nói tiếng Việt.",
       "seo": "Thiết bị dẫn đường giúp lái xe đi đúng tuyến, nhận cảnh báo tốc độ và biển báo bằng giọng nói tiếng Việt.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2018/04/vietmap-g79-500x500.webp"
     },
     {
       "id": "android",
@@ -68,7 +74,8 @@
       "desc": "Màn hình Android thay DVD zin: bản đồ, camera lùi, giải trí. Báo giá theo dòng xe.",
       "seo": "Màn hình Android ô tô thay thế đầu DVD nguyên bản, tích hợp bản đồ dẫn đường, camera lùi, kết nối điện thoại. Giá phụ thuộc dòng xe và cấu hình, vui lòng liên hệ để được báo giá chính xác.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": ""
     },
     {
       "id": "phuhieu",
@@ -78,7 +85,8 @@
       "desc": "Hỗ trợ trọn gói thủ tục phù hiệu xe kinh doanh vận tải.",
       "seo": "Viettech hỗ trợ doanh nghiệp và chủ xe làm phù hiệu xe kinh doanh vận tải: tư vấn hồ sơ, lắp thiết bị giám sát hành trình hợp chuẩn đi kèm và theo dõi đến khi có phù hiệu.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": ""
     },
     {
       "id": "phukien",
@@ -88,7 +96,8 @@
       "desc": "Phụ kiện, đồ chơi xe ô tô giá tốt, lắp đặt tận nơi.",
       "seo": "Phụ kiện, đồ chơi ô tô chọn lọc: cảm biến áp suất lốp, camera lùi, sạc, giá đỡ… Liên hệ để được tư vấn mẫu phù hợp với xe.",
       "seo_title": "",
-      "hidden": false
+      "hidden": false,
+      "image": "/uploads/viettech/catalog/2023/vien-sui/1-300x300.webp"
     }
   ]
 }

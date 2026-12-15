@@ -124,3 +124,33 @@ if(qb){const Q=[
     else{const ps=pick();track('quiz_complete',ans);qb.innerHTML='<small style="color:var(--teal);font-weight:700">Kết quả gợi ý</small><h2 style="margin-top:6px">Thiết bị phù hợp với anh/chị</h2><div class="result-cards">'+ps.map((p,i)=>'<div class="card in" style="flex-direction:row;align-items:center;gap:12px;padding:12px">'+(i?'':'<span class="badge">Phù hợp nhất</span>')+'<a class="img" href="'+esc(p.url)+'" style="width:110px;flex:none;border-radius:14px">'+p.img+'</a><div><h3 style="min-height:0;font-size:16px"><a href="'+esc(p.url)+'">'+esc(p.name)+'</a></h3><p style="font-size:14px;color:var(--mute);margin:4px 0">'+why(p)+'</p><div class="price"><b>'+vnd(p.price)+'</b></div></div></div>').join('')+'</div><div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-hot" data-add="'+ps[0].id+'" data-go="1">Mua '+esc(ps[0].model)+'</button><a class="btn btn-blue" href="tel:'+LK.tel+'">Gọi tư vấn '+LK.hotline+'</a><button class="btn btn-line" data-restart>Làm lại</button></div>'}};
   qb.addEventListener('click',e=>{const o=e.target.closest('.opt');if(o){ans[Q[step].k]=o.dataset.v;step++;render()}if(e.target.closest('[data-back]')){step--;render()}if(e.target.closest('[data-restart]')){step=0;ans={};render()}});render()}
 }
+
+/* ===== bổ sung giao diện 2026-12 ===== */
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const PR=window.VT_PRODUCTS||[], LK=window.VT_LINKS||{};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vnd=n=>n.toLocaleString('vi-VN')+'đ';
+const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+/* tìm kiếm gợi ý trên header */
+const q=$('#hdrQ'),sg=$('#sugg');
+if(q&&sg){let idx=-1;
+  const run=()=>{const t=fold(q.value.trim());idx=-1;if(t.length<1){sg.hidden=true;return}
+    const words=t.split(/\s+/);const hits=PR.filter(p=>{const h=fold(p.name+' '+p.model+' '+(p.cats||[]).join(' '));return words.every(w=>h.includes(w))}).slice(0,6);
+    const all=(LK.products||'/san-pham')+'?q='+encodeURIComponent(q.value.trim());
+    sg.innerHTML=hits.length?hits.map(p=>'<a href="'+esc(p.url)+'"><span class="th">'+p.img+'</span><span><b>'+esc(p.name)+'</b><em>'+vnd(p.price)+'</em></span></a>').join('')+'<a class="all" href="'+esc(all)+'">Xem tất cả kết quả</a>':'<div class="none">Không thấy sản phẩm phù hợp. Gọi <a href="tel:'+esc(LK.tel)+'">'+esc(LK.hotline)+'</a> để được tư vấn.</div>';
+    sg.hidden=false};
+  q.addEventListener('input',run);q.addEventListener('focus',run);
+  q.addEventListener('keydown',e=>{const it=$$('a',sg);if(!it.length||sg.hidden)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();idx=(idx+(e.key==='ArrowDown'?1:-1)+it.length)%it.length;it.forEach((a,i)=>a.classList.toggle('on',i===idx))}
+    else if(e.key==='Enter'&&idx>=0){e.preventDefault();location.href=it[idx].href}else if(e.key==='Escape'){sg.hidden=true}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.search'))sg.hidden=true});}
+/* nút tìm trên mobile */
+$$('[data-search-toggle]').forEach(b=>b.addEventListener('click',()=>{const h=$('#hdr');h.classList.toggle('show-search');if(h.classList.contains('show-search')&&q)q.focus()}));
+/* menu danh mục: chạm để mở trên màn hình cảm ứng */
+$$('.menu .all-btn').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.parentElement.classList.toggle('open')}));
+document.addEventListener('click',e=>{if(!e.target.closest('.menu'))$$('.menu>li.open').forEach(l=>l.classList.remove('open'))});
+/* thư viện ảnh sản phẩm */
+const gm=$('#gMain');
+if(gm){$$('[data-gal]').forEach(b=>b.addEventListener('click',()=>{const im=$('img',gm);if(im){im.src=b.dataset.gal}$$('[data-gal]').forEach(x=>x.classList.toggle('on',x===b))}));}
+}

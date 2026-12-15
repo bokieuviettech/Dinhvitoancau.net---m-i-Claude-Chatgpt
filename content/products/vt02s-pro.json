@@ -31,7 +31,18 @@
     "Dùng nguồn điện xe, không lo hết pin"
   ],
   "order": 10,
-  "image": "",
+  "image": "/uploads/viettech/catalog/2024/vt02s/dinh-vi-min-500x500.webp",
+  "gallery": [
+    "/uploads/viettech/catalog/2024/vt02s/1-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/vt02s/10-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/vt02s/5-min-500x500.webp"
+  ],
+  "desc_images": [
+    "/uploads/viettech/catalog/2024/vt02s/-1-min.webp",
+    "/uploads/viettech/catalog/2024/vt02s/-5-min.webp",
+    "/uploads/viettech/catalog/2024/vt02s/-10-min.webp",
+    "/uploads/viettech/catalog/2024/vt02s/-7-min.webp"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false
