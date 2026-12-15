@@ -30,11 +30,12 @@
     "Báo cáo tốc độ, thời gian lái xe"
   ],
   "order": 40,
-  "image": "https://dinhvitoancau.net/image/cache/catalog/2021/sanpham/dv4g/dv4g1-500x500.png",
-  "gallery": [],
+  "image": "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/dv4g02-1536x1024.jpg",
+  "gallery": [
+    "https://dinhvitoancau.net/image/cache/catalog/2021/sanpham/dv4g/dv4g1-500x500.png"
+  ],
   "desc_images": [
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/giamsathanhtrinh.jpg",
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/dv4g02-1536x1024.jpg"
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/giamsathanhtrinh.jpg"
   ],
   "seo_title": "",
   "seo_desc": "",

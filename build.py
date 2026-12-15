@@ -311,15 +311,21 @@ def home():
         return f'<a class="cat" href="{L(c["slug"])}"><span class="cimg">{img(c.get("image"), c["name"], "", 500, 500) or ic(c["icon"])}</span><b>{MENU_NAMES.get(cid, c["name"])}</b><small>{sub}</small></a>'
     cats = "".join(cat_tile(c) for c in home_cats)
     best = [p for p in P if p.get("best")][:5] or P[:5]
+    shown = set(p["id"] for p in best)
     def cat_sec(cid, title, sub, alt=False):
         if cid not in CAT:
             return ""
-        ps = cat_products(cid)
+        allp = cat_products(cid)
         if cid == "gsht":
-            ps = [p for p in ps if p["gsht"]] or ps
-        if not ps:
+            allp = [p for p in allp if p["gsht"]] or allp
+        if not allp:
             return ""
-        return f'<section class="band{" alt" if alt else ""}"><div class="wrap">{sec_head(title, sub, L(CAT[cid]["slug"]), f"Xem tất cả {len(ps)} sản phẩm")}{grid(ps[:5], "g5")}</div></section>'
+        # ưu tiên sản phẩm chưa xuất hiện ở khu vực phía trên để trang chủ không lặp lại
+        ps = [p for p in allp if p["id"] not in shown] + [p for p in allp if p["id"] in shown]
+        ps = ps[:5]
+        shown.update(p["id"] for p in ps)
+        ps_count = len(allp)
+        return f'<section class="band{" alt" if alt else ""}"><div class="wrap">{sec_head(title, sub, L(CAT[cid]["slug"]), f"Xem tất cả {ps_count} sản phẩm")}{grid(ps[:5], "g5 row")}</div></section>'
     shots = "".join(f'<figure class="shot">{img(u, "Ảnh chụp màn hình ứng dụng theo dõi định vị", "", 591, 1280)}</figure>' for u in (S.get("app_screens") or [])[:3])
     ticks = "".join(f'<li>{ic("checkc")}<span><b>{a}</b>{b}</span></li>' for a, b in [
         ("Bản đồ trực tuyến", "Vị trí, tốc độ, trạng thái máy"), ("Xem lại hành trình", "Theo ngày, theo khung giờ"), ("Quản lý nhiều xe", "Cả đội xe trên một tài khoản"),
@@ -334,14 +340,14 @@ def home():
     body = f'''{hero}
 <section class="commit"><div class="wrap"><ul>{commits}</ul></div></section>
 <section class="band"><div class="wrap">{sec_head("Danh mục sản phẩm", "", L("san-pham"), "Tất cả sản phẩm")}<div class="cats">{cats}</div></div></section>
-<section class="band alt"><div class="wrap">{sec_head("Sản phẩm bán chạy", "Được khách hàng Viettech chọn mua nhiều")}{grid(best, "g5")}</div></section>
+<section class="band alt"><div class="wrap">{sec_head("Sản phẩm bán chạy", "Được khách hàng Viettech chọn mua nhiều")}{grid(best, "g5 row")}</div></section>
 {cat_sec("oto", "Thiết bị định vị ô tô", "Có dây, cắm OBD hoặc không dây giấu kín")}
 {cat_sec("xemay", "Thiết bị định vị xe máy", "Nhỏ gọn, lắp giấu kín, chống trộm", True)}
 {cat_sec("khongday", "Thiết bị định vị không dây", "Dùng pin, không đấu điện xe")}
 {cat_sec("gsht", "Giám sát hành trình hợp chuẩn", "Cho xe kinh doanh vận tải, dùng để làm phù hiệu", True)}
 {cat_sec("camera", "Camera hành trình", "Vietmap, 70mai chính hãng")}
 <section class="band alt"><div class="wrap app"><div class="shots">{shots}</div><div class="app-copy"><p class="eyebrow dark">Ứng dụng theo dõi GPS</p><h2>Xem xe trên điện thoại, mọi lúc mọi nơi</h2>
-<p>Một tài khoản quản lý từ 1 đến hàng trăm xe. Giao diện tiếng Việt, dễ dùng cho cả người lớn tuổi. Ảnh bên cạnh là màn hình ứng dụng thực tế khách hàng Viettech đang dùng.</p><ul class="ticks">{ticks}</ul>
+<p>Một tài khoản quản lý từ 1 đến hàng trăm xe. Giao diện tiếng Việt, dễ dùng cho cả người lớn tuổi. Ảnh bên cạnh là màn hình ứng dụng thực tế.</p><ul class="ticks">{ticks}</ul>
 <div class="row-btn"><a class="btn btn-blue" href="#tu-van">Nhận tư vấn cài đặt</a><a class="btn btn-line" href="{S['zalo']}" target="_blank" rel="noopener" data-ev="click_zalo">Hỏi qua Zalo</a></div></div></div></section>
 <section class="band"><div class="wrap">{sec_head("Giải pháp cho doanh nghiệp", "Cấu hình theo đúng mô hình vận hành của anh/chị", L("giai-phap"), "Xem tất cả giải pháp")}
 <div class="biz"><div class="biz-main"><h3>Giám sát hành trình hợp chuẩn cho xe kinh doanh vận tải</h3><ul>
@@ -513,7 +519,7 @@ def pricing():
     body = phead([(None, "Bảng giá")], "Bảng giá &amp; gói dịch vụ", "Giá thiết bị niêm yết rõ ràng, gói theo nhu cầu và phí duy trì minh bạch từ năm thứ hai.") + f'''
 <section class="band" style="padding-top:24px"><div class="wrap"><h2>Gói theo nhu cầu</h2>{plans}</div></section>
 <section class="band ice"><div class="wrap"><h2>Bảng giá thiết bị</h2><div class="tbl-wrap"><table class="tb"><thead><tr><th>Danh mục</th><th>Sản phẩm</th><th>Nguồn điện</th><th>Tặng SIM 12 tháng</th><th>Giá</th><th></th></tr></thead><tbody>{rows}</tbody></table></div><p class="swipe">← Vuốt ngang để xem thêm →</p></div></section>
-<section class="band"><div class="wrap" style="display:grid;gap:40px"><div><h2>Phí duy trì từ năm thứ hai</h2>{renew}</div><div><h2>Báo giá doanh nghiệp theo số lượng xe</h2><div class="tbl-wrap"><table class="tb" style="min-width:560px"><thead><tr><th>Số lượng</th><th>Giá</th><th>Dịch vụ</th></tr></thead><tbody>{vol}</tbody></table></div></div></div></section>
+<section class="band"><div class="wrap" style="display:grid;gap:40px;grid-template-columns:minmax(0,1fr)"><div><h2>Phí duy trì từ năm thứ hai</h2>{renew}</div><div><h2>Báo giá doanh nghiệp theo số lượng xe</h2><div class="tbl-wrap"><table class="tb" style="min-width:560px"><thead><tr><th>Số lượng</th><th>Giá</th><th>Dịch vụ</th></tr></thead><tbody>{vol}</tbody></table></div></div></div></section>
 <section class="band navy" id="bao-gia"><div class="wrap lead-wrap"><div class="lead-info"><h2>Nhận báo giá cho đội xe</h2><p>Gửi số lượng và loại xe, Viettech gửi báo giá chi tiết trong ngày làm việc.</p><a class="hotline" href="{tel()}" data-ev="click_call">{ic("phone")} {S["hotline"]}</a></div>{biz_form()}</div></section>'''
     page("bang-gia", "Bảng giá định vị, giám sát hành trình 2026 | Viettech", "Bảng giá thiết bị định vị ô tô, xe máy, GSHT hợp chuẩn, gói cho thuê xe và doanh nghiệp. Phí duy trì minh bạch.", body, "bang-gia", [crumb_ld([(None, "Bảng giá")])])
 
@@ -569,7 +575,7 @@ def offices():
 
 def contact():
     body = phead([(None, "Liên hệ")], "Liên hệ Viettech", f"Gọi <a href='{tel()}' data-ev='click_call'><b>{S['hotline']}</b></a>, nhắn Zalo hoặc để lại thông tin, Viettech sẽ liên hệ lại.") + f'''
-<section class="band" style="padding-top:24px"><div class="wrap" style="display:grid;gap:40px">{offices()}
+<section class="band" style="padding-top:24px"><div class="wrap" style="display:grid;gap:40px;grid-template-columns:minmax(0,1fr)">{offices()}
 <div class="lead-wrap" id="form" style="scroll-margin-top:90px"><div><h2>Gửi yêu cầu tư vấn / báo giá</h2><p>Điền thông tin, kỹ thuật viên gọi lại trong giờ làm việc. Cần gấp, gọi ngay hotline.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-hot" href="{tel()}" data-ev="click_call">{ic("phone")} {S["hotline"]}</a><a class="btn btn-line" href="{S["zalo"]}" target="_blank" rel="noopener" data-ev="click_zalo">Chat Zalo</a><a class="btn btn-line" href="{S["messenger"]}" target="_blank" rel="noopener" data-ev="click_messenger">Messenger</a></div></div>
 <div style="border:1px solid var(--line);border-radius:24px">{lead_form("Gửi yêu cầu", "Thông tin có dấu * là bắt buộc.", "lien-he")}</div></div></div></section>'''

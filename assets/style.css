@@ -414,7 +414,9 @@ details p{padding:0 18px 16px;margin:0}
 .zalo-fab .zl{color:#fff;font-size:13px}
 .mbar,.buybar{display:none}
 .cmp-bar{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);z-index:55;background:var(--navy);color:#fff;border-radius:var(--r2);padding:10px 12px 10px 18px;display:flex;gap:12px;align-items:center;box-shadow:var(--sh2);transition:transform .25s;max-width:calc(100vw - 24px);font-size:14px}
+.cmp-bar:not(.show){visibility:hidden}
 .cmp-bar.show{transform:translate(-50%,0)}
+.cmp-bar span{white-space:nowrap}
 .cmp-bar .clr{background:none;border:0;color:#9FB0CC;cursor:pointer;text-decoration:underline}
 
 /* ---------- footer ---------- */
@@ -501,7 +503,7 @@ details p{padding:0 18px 16px;margin:0}
   .grid.g5{grid-template-columns:repeat(4,minmax(0,1fr))}
   .grid.g5>.card:nth-child(5){display:none}
   .pd{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
-  .pd-aside{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+  .pd-aside{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .h-hot small{display:none}
 }
 @media (max-width:1100px){
@@ -546,7 +548,7 @@ details p{padding:0 18px 16px;margin:0}
   .photos .ph:nth-child(n+7){display:none}
   .news{grid-template-columns:repeat(2,minmax(0,1fr))}
   .news .post:nth-child(3){display:none}
-  .pd{grid-template-columns:1fr}
+  .pd{grid-template-columns:minmax(0,1fr)}
   .gallery{position:static}
   .anchors{top:60px}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -563,7 +565,9 @@ details p{padding:0 18px 16px;margin:0}
   .bb-ic [data-cart-count]{top:-6px;right:6px}
   .buybar .btn{flex:1;flex-direction:column;gap:2px;min-height:48px;line-height:1.1;margin-left:4px}
   .buybar .btn small{font-size:12px;font-weight:500;opacity:.9}
-  .cmp-bar{bottom:76px}
+  .cmp-bar{bottom:76px;left:12px;right:12px;transform:translateY(160%);max-width:none;font-size:13px;gap:8px;padding:8px 8px 8px 12px}
+  .cmp-bar.show{transform:none}
+  .cmp-bar span{flex:1;white-space:normal}
   .cart{grid-template-columns:1fr}
   .cmp-pick{grid-template-columns:1fr 1fr}
 }
@@ -591,6 +595,8 @@ details p{padding:0 18px 16px;margin:0}
   .cat b{font-size:14px;padding:10px 10px 0}.cat small{padding:0 10px 10px;font-size:12px}
   .grid,.grid.g5,.grid.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .grid.g5>.card:nth-child(5){display:none}
+  .band .grid.g5.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -12px;padding:0 12px 6px;scrollbar-width:none}
+  .band .grid.g5.row>.card{flex:0 0 calc(50% - 5px);scroll-snap-align:start;display:flex}
   .card .body{padding:10px;gap:6px}
   .card h3{font-size:14px}
   .feat li:nth-child(3){display:none}
@@ -611,13 +617,14 @@ details p{padding:0 18px 16px;margin:0}
   .frow{grid-template-columns:1fr;gap:0}
   .form{padding:18px}
   .hotline{font-size:22px}
-  .pd-aside{grid-template-columns:1fr}
+  .pd-aside{grid-template-columns:minmax(0,1fr)}
   .pd-price b{font-size:26px}
   .pd-buy .qty{width:100%;justify-content:space-between}.pd-buy .qty input{flex:1}
   .steps{grid-template-columns:1fr}
   .tb tbody th{width:auto;min-width:120px}
   .swipe{display:block}
-  .ftr .cols{grid-template-columns:1fr}
+  .ftr .cols{grid-template-columns:1fr 1fr;gap:24px 16px}
+  .f-brand,.ftr .cols>div:last-child{grid-column:1/-1}
   .opts,.result-cards{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
   .ci{grid-template-columns:64px minmax(0,1fr)}
