@@ -115,7 +115,7 @@ def head(title, desc, slug, schema=None, noindex=False, og_img=None):
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{can}"><meta property="og:image" content="{E(og)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{E(og)}">
 <link rel="icon" href="{A('favicon.svg')}" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://dinhvitoancau.net">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{A('style.css')}">{ld}
 <script>window.dataLayer=window.dataLayer||[];</script></head>'''
@@ -652,7 +652,7 @@ def seo_files():
 /tin-tuc/* /tin-tuc 301
 """
     open(os.path.join(OUT, "_redirects"), "w").write(red)
-    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/admin/*\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
+    open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/uploads/*\n  Cache-Control: public, max-age=604800\n/admin/*\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
 
 if __name__ == "__main__":
     if os.path.exists(OUT):
