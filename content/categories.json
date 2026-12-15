@@ -9,7 +9,7 @@
       "seo": "Định vị ô tô giúp anh/chị biết chính xác xe đang ở đâu, đã đi những đâu và nhận cảnh báo ngay trên điện thoại. Viettech có cả dòng có dây đấu nguồn xe (ổn định, không lo hết pin), dòng cắm cổng OBD (lắp trong 1 phút) và dòng không dây dùng pin (giấu kín, khó phát hiện).",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/2024/s09a/34-min-500x500.png"
+      "image": "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp"
     },
     {
       "id": "xemay",
@@ -20,7 +20,7 @@
       "seo": "Định vị xe máy là cách rẻ và hiệu quả nhất để chống mất xe. Thiết bị nhỏ, được kỹ thuật lắp giấu trong thân xe, gửi vị trí liên tục qua mạng 4G về ứng dụng trên điện thoại.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/2024/vt02s/1-min-500x500.png"
+      "image": "/uploads/viettech/catalog/2024/vt02s/1-min-500x500.webp"
     },
     {
       "id": "khongday",
@@ -31,7 +31,7 @@
       "seo": "Định vị không dây hoạt động bằng pin nên không cần đấu vào điện xe. Phù hợp với xe cho thuê, xe cần giám sát kín đáo hoặc tài sản di chuyển như container, hàng hóa.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/2024/a9-mini/5-min-500x500.png"
+      "image": "/uploads/viettech/catalog/2024/a9-mini/5-min-500x500.webp"
     },
     {
       "id": "gsht",
@@ -42,7 +42,7 @@
       "seo": "Xe kinh doanh vận tải (taxi, xe hợp đồng, xe khách, xe tải, container) phải lắp thiết bị giám sát hành trình hợp chuẩn và truyền dữ liệu về hệ thống của cơ quan quản lý. Viettech cung cấp thiết bị, lắp đặt và hỗ trợ khai báo cho doanh nghiệp.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/giamsathanhtrinh.jpg"
+      "image": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp"
     },
     {
       "id": "camera",
@@ -53,7 +53,7 @@
       "seo": "Camera hành trình ghi lại toàn bộ chuyến đi, là bằng chứng quan trọng khi có va chạm. Các mẫu Viettech phân phối có cảnh báo tốc độ, cảnh báo bằng giọng nói và tích hợp dẫn đường.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.jpg"
+      "image": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.webp"
     },
     {
       "id": "dandg",
@@ -64,7 +64,7 @@
       "seo": "Thiết bị dẫn đường giúp lái xe đi đúng tuyến, nhận cảnh báo tốc độ và biển báo bằng giọng nói tiếng Việt.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/2018/04/vietmap-g79-500x500.jpg"
+      "image": "/uploads/viettech/catalog/2018/04/vietmap-g79-500x500.webp"
     },
     {
       "id": "android",
@@ -97,7 +97,7 @@
       "seo": "Phụ kiện, đồ chơi ô tô chọn lọc: cảm biến áp suất lốp, camera lùi, sạc, giá đỡ… Liên hệ để được tư vấn mẫu phù hợp với xe.",
       "seo_title": "",
       "hidden": false,
-      "image": "https://dinhvitoancau.net/image/cache/catalog/2023/vien-sui/1-300x300.png"
+      "image": "/uploads/viettech/catalog/2023/vien-sui/1-300x300.webp"
     }
   ]
 }

@@ -29,15 +29,15 @@
     "Kết nối 4G"
   ],
   "order": 100,
-  "image": "https://dinhvitoancau.net/image/cache/catalog/2024/at4/1-min-500x500.png",
+  "image": "/uploads/viettech/catalog/2024/at4/1-min-500x500.webp",
   "gallery": [
-    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-at4-4g/thiet-bi-dinh-vi-khong-day-at4-viettech-500x500.jpg",
-    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-at4-4g/kich-thuoc-thiet-bi-dinh-vi-at4-500x500.jpg"
+    "/uploads/viettech/catalog/dinh-vi-at4-4g/thiet-bi-dinh-vi-khong-day-at4-viettech-500x500.webp",
+    "/uploads/viettech/catalog/dinh-vi-at4-4g/kich-thuoc-thiet-bi-dinh-vi-at4-500x500.webp"
   ],
   "desc_images": [
-    "https://dinhvitoancau.net/image/catalog/Dinh-vi-AT4-4G/dinh-vi-khong-AT4-4G-LL301-1.png",
-    "https://dinhvitoancau.net/image/catalog/Dinh-vi-AT4-4G/tinh-nang-dinh-vi-at4-viettech.jpg",
-    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/ban-do-vi-trigps-hn.jpg"
+    "/uploads/viettech/catalog/dinh-vi-at4-4g/dinh-vi-khong-at4-4g-ll301-1.webp",
+    "/uploads/viettech/catalog/dinh-vi-at4-4g/tinh-nang-dinh-vi-at4-viettech.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/ban-do-vi-trigps-hn.webp"
   ],
   "seo_title": "",
   "seo_desc": "",

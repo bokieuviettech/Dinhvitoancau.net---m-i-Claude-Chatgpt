@@ -29,13 +29,13 @@
     "Hàng chính hãng Vietmap"
   ],
   "order": 160,
-  "image": "https://dinhvitoancau.net/image/cache/catalog/2018/04/vietmap-a50-500x500.jpg",
+  "image": "/uploads/viettech/catalog/2018/04/vietmap-a50-500x500.webp",
   "gallery": [],
   "desc_images": [
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Tinh-nang.jpg",
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh.jpg",
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Ghi-hinh-ro-net.jpg",
-    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Canh-bao-toc-do.jpg"
+    "/uploads/viettech/catalog/2021/sanpham/a50/a50-vua-dan-duong-vua-ghi-hinh-tinh-nang.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a50/a50-vua-dan-duong-vua-ghi-hinh.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a50/a50-vua-dan-duong-vua-ghi-hinh-ghi-hinh-ro-net.webp",
+    "/uploads/viettech/catalog/2021/sanpham/a50/a50-vua-dan-duong-vua-ghi-hinh-canh-bao-toc-do.webp"
   ],
   "seo_title": "",
   "seo_desc": "",

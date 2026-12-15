@@ -28,15 +28,15 @@
     "Lắp đặt gọn gàng"
   ],
   "order": 140,
-  "image": "https://dinhvitoancau.net/image/cache/catalog/vietmap-kc01pro/kc01pro500-500-500x500.png",
+  "image": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro500-500-500x500.webp",
   "gallery": [
-    "https://dinhvitoancau.net/image/cache/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.jpg",
-    "https://dinhvitoancau.net/image/cache/catalog/vietmap-kc01pro/kc01pro-500x500.jpg"
+    "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.webp",
+    "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-500x500.webp"
   ],
   "desc_images": [
-    "https://dinhvitoancau.net/image/catalog/Vietmap-kc01pro/camera-hanh-trinh-vietmap-kc01-pro-canh-bao-giao-thong-5.jpg",
-    "https://dinhvitoancau.net/image/catalog/Vietmap-kc01pro/tinh-nang-camera-hanh-trinh-vietmap-kc01-pro.jpg",
-    "https://dinhvitoancau.net/image/catalog/Vietmap-kc01pro/kc01pro-thuc-te.jpg"
+    "/uploads/viettech/catalog/vietmap-kc01pro/camera-hanh-trinh-vietmap-kc01-pro-canh-bao-giao-thong-5.webp",
+    "/uploads/viettech/catalog/vietmap-kc01pro/tinh-nang-camera-hanh-trinh-vietmap-kc01-pro.webp",
+    "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te.webp"
   ],
   "seo_title": "",
   "seo_desc": "",

@@ -30,54 +30,54 @@
   "hero_title": "Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc.",
   "hero_lead": "Thiết bị định vị, giám sát hành trình hợp chuẩn và camera hành trình. Xem vị trí, hành trình và nhận cảnh báo ngay trên điện thoại.",
   "hero_images": [
-    "https://dinhvitoancau.net/image/catalog/2024/S09A/-1-min.jpg",
-    "https://dinhvitoancau.net/image/cache/catalog/2024/s09a/34-min-500x500.png",
-    "https://dinhvitoancau.net/image/cache/catalog/2024/vt02s/dinh-vi-min-500x500.png"
+    "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
+    "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
+    "/uploads/viettech/catalog/2024/vt02s/dinh-vi-min-500x500.webp"
   ],
   "app_screens": [
-    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/ban-do-vi-trigps-hn.jpg",
-    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/R12l-viettech-oto-hn.jpg",
-    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/VT03D-lson.jpg"
+    "/uploads/viettech/catalog/phan-mem-gps/ban-do-vi-trigps-hn.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/r12l-viettech-oto-hn.webp",
+    "/uploads/viettech/catalog/phan-mem-gps/vt03d-lson.webp"
   ],
   "install_photos": [
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2024/VT02S/-10-min.png",
+      "img": "/uploads/viettech/catalog/2024/vt02s/-10-min.webp",
       "caption": "Lắp VT02S Pro giấu kín trong xe tay ga"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2024/S09A/-39-min.png",
+      "img": "/uploads/viettech/catalog/2024/s09a/-39-min.webp",
       "caption": "Kỹ thuật viên lắp định vị cho xe máy"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2021/sanpham/S09a-oto/dinhvioto3.jpg",
+      "img": "/uploads/viettech/catalog/2021/sanpham/s09a-oto/dinhvioto3.webp",
       "caption": "Đấu nguồn thiết bị định vị trên ô tô"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/Vietmap-kc01pro/kc01pro-thuc-te.jpg",
+      "img": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te.webp",
       "caption": "Camera hành trình Vietmap KC01 Pro trên xe"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2024/VT02S/-7-min.png",
+      "img": "/uploads/viettech/catalog/2024/vt02s/-7-min.webp",
       "caption": "Kiểm tra SIM 4G trước khi lắp thiết bị"
     },
     {
-      "img": "https://dinhvitoancau.net/image/cache/catalog/2024/s09a/34-min-500x500.png",
+      "img": "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
       "caption": "Bàn giao thiết bị định vị cho chủ xe ô tô"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2021/sanpham/0bd-vl04/dinhvigps.jpg",
+      "img": "/uploads/viettech/catalog/2021/sanpham/0bd-vl04/dinhvigps.webp",
       "caption": "Vị trí cổng OBD để cắm định vị R56L"
     },
     {
-      "img": "https://dinhvitoancau.net/image/catalog/2024/S09A/-31-min.png",
+      "img": "/uploads/viettech/catalog/2024/s09a/-31-min.webp",
       "caption": "Định vị S09A lắp trong thân xe máy"
     }
   ],
   "solution_images": {
-    "ca-nhan": "https://dinhvitoancau.net/image/catalog/2024/S09A/-1-min.jpg",
-    "cho-thue": "https://dinhvitoancau.net/image/cache/catalog/2024/tin-tuc/10-min-0x0.png",
-    "doanh-nghiep": "https://dinhvitoancau.net/image/catalog/2021/sanpham/DV4G/giamsathanhtrinh.jpg",
-    "dai-ly": "https://dinhvitoancau.net/image/catalog/2024/S09A/-39-min.png"
+    "ca-nhan": "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
+    "cho-thue": "/uploads/viettech/catalog/2024/tin-tuc/10-min-0x0.webp",
+    "doanh-nghiep": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp",
+    "dai-ly": "/uploads/viettech/catalog/2024/s09a/-39-min.webp"
   },
-  "logo": "https://dinhvitoancau.net/image/catalog/logo/Viettech_logo-1-1.png"
+  "logo": "/uploads/viettech/catalog/logo/viettech_logo-1-1.webp"
 }
