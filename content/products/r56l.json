@@ -30,7 +30,18 @@
     "Kết nối 4G"
   ],
   "order": 30,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-r56l/r56l-4g-namngua-500x500.jpg",
+  "gallery": [
+    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-r56l/dinh-vi-khong-day-r56l-obd-500x500.jpg",
+    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-r56l/r56l-trangsanpham-500x500.jpg",
+    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-r56l/zac-cam-r56l-500x500.jpg",
+    "https://dinhvitoancau.net/image/cache/catalog/dinh-vi-r56l/r56-trentay-500x500.jpg"
+  ],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/Dinh-Vi-R56L/r56l-trangsanpham.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/0bd-vl04/dinhvigps.jpg",
+    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/gps-tan-phu.jpg"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

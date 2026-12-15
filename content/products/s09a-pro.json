@@ -29,7 +29,14 @@
     "Bộ phụ kiện lắp đặt đầy đủ"
   ],
   "order": 50,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/catalog/2021/10/anh-dai-dien-s09a.gif",
+  "gallery": [],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/S09a-oto/dinhvioto.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/S09a-oto/dinhvioto2.png",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/S09a-oto/canh-bao-thao-thiet-bi.png",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/S09a-oto/dinhvioto3.jpg"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

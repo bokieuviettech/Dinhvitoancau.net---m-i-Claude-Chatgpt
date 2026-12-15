@@ -29,7 +29,14 @@
     "Hàng chính hãng Vietmap"
   ],
   "order": 160,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/cache/catalog/2018/04/vietmap-a50-500x500.jpg",
+  "gallery": [],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Tinh-nang.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Ghi-hinh-ro-net.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/A50/A50-Vua-dan-duong-vua-ghi-hinh-Canh-bao-toc-do.jpg"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

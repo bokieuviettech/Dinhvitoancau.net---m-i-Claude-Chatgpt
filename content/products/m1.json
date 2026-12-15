@@ -28,7 +28,9 @@
     "Hàng chính hãng Vietmap"
   ],
   "order": 130,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/catalog/Vietmap-M1/anhdai-dien-vietmap-M1.webp",
+  "gallery": [],
+  "desc_images": [],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

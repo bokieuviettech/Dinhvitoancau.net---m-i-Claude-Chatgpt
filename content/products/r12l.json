@@ -30,7 +30,14 @@
     "Dùng được cho ô tô và xe máy"
   ],
   "order": 20,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/catalog/2021/10/R12L.gif",
+  "gallery": [
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/R12Loto/R12L.gif"
+  ],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/R12l-viettech-oto-hn.jpg",
+    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/R12L-vt-hcm.jpg"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

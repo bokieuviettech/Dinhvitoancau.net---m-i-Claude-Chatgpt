@@ -31,7 +31,15 @@
     "Kết nối 4G"
   ],
   "order": 90,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/cache/catalog/2024/vt03d/5-min-500x500.png",
+  "gallery": [
+    "https://dinhvitoancau.net/image/cache/catalog/2024/vt03d/8-min-500x500.png",
+    "https://dinhvitoancau.net/image/cache/catalog/2024/vt03d/9-min-500x500.png"
+  ],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/a9%2B/tong-quan-dinh-vi-khong-day-A9.jpg",
+    "https://dinhvitoancau.net/image/catalog/Phan-mem-gps/VT03D-lson.jpg"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false

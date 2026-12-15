@@ -43,8 +43,10 @@ collections:
       - {name: cats, label: "Danh mục", widget: select, multiple: true, min: 1, options: [{label: "Định vị ô tô", value: oto}, {label: "Định vị xe máy", value: xemay}, {label: "Định vị không dây", value: khongday}, {label: "Giám sát hành trình hợp chuẩn", value: gsht}, {label: "Camera hành trình", value: camera}, {label: "Dẫn đường ô tô", value: dandg}, {label: "Màn hình Android ô tô", value: android}, {label: "Phù hiệu ô tô", value: phuhieu}, {label: "Phụ kiện ô tô", value: phukien}]}
       - {name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, hint: "Nhập số, không dấu chấm. Ví dụ 1190000"}
       - {name: old, label: "Giá gốc để gạch (đồng)", widget: number, value_type: int, min: 0, required: false, default: 0, hint: "Để 0 nếu không giảm giá"}
-      - {name: image, label: "Ảnh sản phẩm", widget: image, required: false, hint: "Ảnh vuông nền trắng, dưới 300KB là đẹp nhất. Bỏ trống thì web dùng hình minh hoạ."}
-      - {name: kind, label: "Kiểu hình minh hoạ (khi chưa có ảnh)", widget: select, default: box, options: [{label: "Hộp định vị có dây", value: box}, {label: "Cắm cổng OBD", value: obd}, {label: "Không dây (pin)", value: puck}, {label: "Giám sát hành trình", value: gsht}, {label: "Camera", value: cam}, {label: "Camera gương", value: mirror}]}
+      - {name: image, label: "Ảnh sản phẩm", widget: image, required: false, hint: "Ảnh thật, vuông, nền trắng, dưới 300KB. Không có ảnh thì web ghi Ảnh đang cập nhật."}
+      - {name: gallery, label: "Ảnh thêm cho thư viện ảnh", widget: list, required: false, field: {name: url, label: "Ảnh", widget: image}, hint: "Ảnh thật, vuông, nền sáng. Hiện thành ảnh nhỏ dưới ảnh chính."}
+      - {name: desc_images, label: "Ảnh chi tiết (phần Hình ảnh chi tiết)", widget: list, required: false, field: {name: url, label: "Ảnh", widget: image}}
+      - {name: kind, label: "Loại thiết bị (dùng cho cách lắp, hướng dẫn)", widget: select, default: box, options: [{label: "Hộp định vị có dây", value: box}, {label: "Cắm cổng OBD", value: obd}, {label: "Không dây (pin)", value: puck}, {label: "Giám sát hành trình", value: gsht}, {label: "Camera", value: cam}, {label: "Camera gương", value: mirror}]}
       - {name: badge, label: "Nhãn nổi bật", widget: string, required: false, hint: "Ví dụ: Bán chạy, Mới, Hot. Để trống nếu không cần."}
       - {name: best, label: "Hiện ở tab Bán chạy (trang chủ)", widget: boolean, default: false, required: false}
       - {name: chips, label: "Thẻ ngắn trên thẻ sản phẩm", widget: list, required: false, hint: "Ví dụ: 4G, Có dây, Siêu nhỏ"}
@@ -112,6 +114,26 @@ collections:
           - {name: gifts, label: "Quà tặng kèm", widget: list}
           - {name: topbar, label: "Dòng chữ thanh trên cùng (3 dòng)", widget: list}
           - {name: hero_title, label: "Trang chủ: tiêu đề lớn", widget: string}
+          - {name: logo, label: "Logo (ảnh)", widget: image, required: false}
+          - {name: hero_images, label: "Trang chủ: 3 ảnh banner (dọc, vuông, vuông)", widget: list, required: false, field: {name: url, label: "Ảnh", widget: image}}
+          - {name: app_screens, label: "Trang chủ: ảnh chụp màn hình ứng dụng (3 ảnh)", widget: list, required: false, field: {name: url, label: "Ảnh", widget: image}}
+          - name: install_photos
+            label: "Trang chủ: hình ảnh lắp đặt thực tế"
+            widget: list
+            required: false
+            summary: "{{fields.caption}}"
+            fields:
+              - {name: img, label: "Ảnh", widget: image}
+              - {name: caption, label: "Chú thích", widget: string}
+          - name: solution_images
+            label: "Ảnh cho các giải pháp"
+            widget: object
+            required: false
+            fields:
+              - {name: ca-nhan, label: "Gia đình & xe cá nhân", widget: image, required: false}
+              - {name: cho-thue, label: "Cho thuê xe", widget: image, required: false}
+              - {name: doanh-nghiep, label: "Doanh nghiệp vận tải", widget: image, required: false}
+              - {name: dai-ly, label: "Đại lý, gara", widget: image, required: false}
           - {name: hero_lead, label: "Trang chủ: đoạn giới thiệu", widget: text}
           - {name: home_title, label: "SEO trang chủ: tiêu đề Google", widget: string}
           - {name: home_desc, label: "SEO trang chủ: mô tả Google", widget: text}
@@ -132,6 +154,7 @@ collections:
               - {name: name, label: "Tên danh mục", widget: string}
               - {name: id, label: "Mã (không dấu, không đổi)", widget: string, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường không dấu"]}
               - {name: slug, label: "Đường dẫn (URL)", widget: string, hint: "Không đổi URL danh mục cũ để giữ thứ hạng Google"}
+              - {name: image, label: "Ảnh danh mục (ảnh thật)", widget: image, required: false}
               - {name: icon, label: "Biểu tượng", widget: select, options: [car, bike, battery, truck, camera, nav, screen, doc, tool, shield, key, map, sim, signal, chart, star, gift, lock, bell]}
               - {name: desc, label: "Mô tả ngắn", widget: text}
               - {name: seo, label: "Đoạn giới thiệu SEO cuối trang", widget: text}

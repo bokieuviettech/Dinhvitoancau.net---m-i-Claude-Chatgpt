@@ -30,7 +30,17 @@
     "Kết nối 4G"
   ],
   "order": 80,
-  "image": "",
+  "image": "https://dinhvitoancau.net/image/cache/catalog/2024/a9-mini/6-min-500x500.png",
+  "gallery": [
+    "https://dinhvitoancau.net/image/cache/catalog/2024/a9-mini/1-min-500x500.png",
+    "https://dinhvitoancau.net/image/cache/catalog/2024/a9-mini/3-min-500x500.png"
+  ],
+  "desc_images": [
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/a9%2B/1.png",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/a9%2B/tong-quan-dinh-vi-khong-day-A9.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/a9%2B/3.jpg",
+    "https://dinhvitoancau.net/image/catalog/2021/sanpham/a9%2B/4.png"
+  ],
   "seo_title": "",
   "seo_desc": "",
   "hidden": false
