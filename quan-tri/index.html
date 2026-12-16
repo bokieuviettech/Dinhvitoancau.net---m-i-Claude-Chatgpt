@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Viettech Admin · Trung tâm quản trị website</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/jodit.min.css">
+<link rel="stylesheet" href="qt.css?v=1">
+</head>
+<body>
+<!-- Đăng nhập -->
+<div id="login" class="login" hidden>
+  <form class="login-card" autocomplete="on">
+    <img src="/uploads/viettech/catalog/logo/viettech_logo-1-1.webp" alt="Viettech" class="login-logo" onerror="this.remove()">
+    <h1>Viettech Admin</h1>
+    <p class="muted">Trung tâm quản trị website Định Vị Toàn Cầu</p>
+    <label for="lg-u">Tên đăng nhập</label>
+    <input id="lg-u" name="username" autocomplete="username" required>
+    <label for="lg-p">Mật khẩu</label>
+    <input id="lg-p" name="password" type="password" autocomplete="current-password" required>
+    <div class="login-err" aria-live="polite"></div>
+    <button class="btn btn-primary btn-block" type="submit">Đăng nhập</button>
+    <a class="login-back" href="/">← Về trang web</a>
+  </form>
+</div>
+
+<!-- Ứng dụng -->
+<div id="app" class="app" hidden>
+  <aside class="side" id="side">
+    <div class="side-top">
+      <a class="brand" href="#/"><span class="brand-mark">VT</span><span class="brand-t"><b>Viettech Admin</b><small>Quản trị website</small></span></a>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-bottom">
+      <button class="nav-collapse" id="btnCollapse" type="button" title="Thu gọn menu"><span class="ic" data-ic="collapse"></span><span class="t">Thu gọn</span></button>
+    </div>
+  </aside>
+  <div class="side-backdrop" id="sideBackdrop"></div>
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn only-m" id="btnMenu" type="button" aria-label="Mở menu"><span class="ic" data-ic="menu"></span></button>
+      <div class="gsearch">
+        <span class="ic" data-ic="search"></span>
+        <input id="gq" type="search" placeholder="Tìm sản phẩm, bài viết, danh mục…" autocomplete="off" aria-label="Tìm kiếm">
+        <div class="gs-res" id="gsRes" hidden></div>
+      </div>
+      <div class="top-r">
+        <div class="deploy" id="deploy" title="Trạng thái lưu và triển khai website"><i></i><span>Đang tải…</span></div>
+        <a class="btn btn-ghost btn-sm hide-s" id="lnkLive" href="https://dinhvitoancau.net/" target="_blank" rel="noopener"><span class="ic" data-ic="globe"></span><span class="hide-m">Xem website chính</span></a>
+        <a class="btn btn-ghost btn-sm hide-s" id="lnkTest" href="/" target="_blank" rel="noopener"><span class="ic" data-ic="flask"></span><span class="hide-m">Xem bản thử nghiệm</span></a>
+        <div class="dd-wrap">
+          <button class="icon-btn" id="btnBell" type="button" aria-label="Thông báo"><span class="ic" data-ic="bell"></span><em class="dot" id="bellDot" hidden></em></button>
+          <div class="dd-menu dd-notes" id="notes" hidden></div>
+        </div>
+        <div class="dd-wrap">
+          <button class="acct" id="btnAcct" type="button"><span class="avatar" id="avatar">A</span><span class="hide-m" id="acctName">admin</span></button>
+          <div class="dd-menu" id="acctMenu" hidden>
+            <div class="dd-head"><b id="acctName2">admin</b><small id="acctBranch"></small></div>
+            <a href="#/lich-su"><span class="ic" data-ic="history"></span>Lịch sử thay đổi</a>
+            <a href="/admin/" target="_blank" rel="noopener"><span class="ic" data-ic="old"></span>Mở admin cũ (Decap)</a>
+            <button type="button" id="btnLogout"><span class="ic" data-ic="logout"></span>Đăng xuất</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="env-bar" id="envBar" hidden></div>
+    <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+    <main class="view" id="view"><div class="loading">Đang tải dữ liệu…</div></main>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="modals"></div>
+
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/Sortable.min.js"></script>
+<script src="vendor/jodit.min.js"></script>
+<script src="js/core.js?v=1"></script>
+<script src="js/editor.js?v=1"></script>
+<script src="js/preview.js?v=1"></script>
+<script src="js/v-dashboard.js?v=1"></script>
+<script src="js/v-products.js?v=1"></script>
+<script src="js/v-categories.js?v=1"></script>
+<script src="js/v-posts.js?v=1"></script>
+<script src="js/v-appearance.js?v=1"></script>
+<script src="js/v-misc.js?v=1"></script>
+<script>QT.boot();</script>
+</body>
+</html>

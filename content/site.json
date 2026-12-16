@@ -27,13 +27,6 @@
   ],
   "home_title": "Thiết bị định vị ô tô, xe máy 4G chính hãng | Viettech",
   "home_desc": "Định vị ô tô, xe máy 4G, không dây, giám sát hành trình hợp chuẩn. Tặng SIM 12 tháng, lắp đặt miễn phí HN & HCM. Gọi 0983 82 3535.",
-  "hero_title": "Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc.",
-  "hero_lead": "Thiết bị định vị, giám sát hành trình hợp chuẩn và camera hành trình. Xem vị trí, hành trình và nhận cảnh báo ngay trên điện thoại.",
-  "hero_images": [
-    "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
-    "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
-    "/uploads/viettech/catalog/2024/vt02s/dinh-vi-min-500x500.webp"
-  ],
   "app_screens": [
     "/uploads/viettech/catalog/phan-mem-gps/ban-do-vi-trigps-hn.webp",
     "/uploads/viettech/catalog/phan-mem-gps/r12l-viettech-oto-hn.webp",
@@ -79,5 +72,392 @@
     "doanh-nghiep": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp",
     "dai-ly": "/uploads/viettech/catalog/2024/s09a/-39-min.webp"
   },
-  "logo": "/uploads/viettech/catalog/logo/viettech_logo-1-1.webp"
+  "logo": "/uploads/viettech/catalog/logo/viettech_logo-1-1.webp",
+  "theme": {
+    "navy": "#102343",
+    "blue": "#1765D8",
+    "cta": "#F47721",
+    "font": "Be Vietnam Pro"
+  },
+  "favicon": "",
+  "search_placeholder": "Tìm sản phẩm: VT02S, định vị xe máy, camera…",
+  "quick_links": [
+    {
+      "text": "Giải pháp",
+      "url": "/giai-phap"
+    },
+    {
+      "text": "Bảng giá",
+      "url": "/bang-gia"
+    },
+    {
+      "text": "So sánh",
+      "url": "/so-sanh"
+    },
+    {
+      "text": "Đại lý",
+      "url": "/dai-ly"
+    },
+    {
+      "text": "Hỏi đáp",
+      "url": "/hoi-dap"
+    }
+  ],
+  "menu_links": [
+    {
+      "text": "Tin tức",
+      "url": "/tin-tuc"
+    },
+    {
+      "text": "Liên hệ",
+      "url": "/lien-he"
+    }
+  ],
+  "mega_links": [
+    {
+      "text": "Tất cả sản phẩm",
+      "url": "/san-pham"
+    },
+    {
+      "text": "So sánh thiết bị",
+      "url": "/so-sanh"
+    },
+    {
+      "text": "Tư vấn chọn thiết bị",
+      "url": "/chon-thiet-bi"
+    },
+    {
+      "text": "Bảng giá",
+      "url": "/bang-gia"
+    }
+  ],
+  "drawer_links": [
+    {
+      "text": "Tất cả sản phẩm",
+      "url": "/san-pham"
+    },
+    {
+      "text": "Giải pháp theo nhu cầu",
+      "url": "/giai-phap"
+    },
+    {
+      "text": "Bảng giá",
+      "url": "/bang-gia"
+    },
+    {
+      "text": "So sánh thiết bị",
+      "url": "/so-sanh"
+    },
+    {
+      "text": "Tư vấn chọn thiết bị",
+      "url": "/chon-thiet-bi"
+    },
+    {
+      "text": "Tin tức",
+      "url": "/tin-tuc"
+    },
+    {
+      "text": "Hỏi đáp",
+      "url": "/hoi-dap"
+    },
+    {
+      "text": "Đại lý",
+      "url": "/dai-ly"
+    },
+    {
+      "text": "Giới thiệu",
+      "url": "/gioi-thieu-viettech"
+    },
+    {
+      "text": "Liên hệ",
+      "url": "/lien-he"
+    }
+  ],
+  "support_links": [
+    {
+      "text": "Hướng dẫn mua hàng",
+      "url": "/chinh-sach#mua-hang"
+    },
+    {
+      "text": "Chính sách vận chuyển",
+      "url": "/chinh-sach#van-chuyen"
+    },
+    {
+      "text": "Chính sách đổi trả",
+      "url": "/chinh-sach#doi-tra"
+    },
+    {
+      "text": "Chính sách bảo hành",
+      "url": "/chinh-sach#bao-hanh"
+    },
+    {
+      "text": "Hình thức thanh toán",
+      "url": "/chinh-sach#thanh-toan"
+    },
+    {
+      "text": "Chính sách bảo mật",
+      "url": "/chinh-sach#bao-mat"
+    },
+    {
+      "text": "Câu hỏi thường gặp",
+      "url": "/hoi-dap"
+    },
+    {
+      "text": "Chính sách đại lý",
+      "url": "/dai-ly"
+    },
+    {
+      "text": "Giới thiệu Viettech",
+      "url": "/gioi-thieu-viettech"
+    }
+  ],
+  "footer_about": "Thiết bị định vị ô tô, xe máy 4G, định vị không dây, giám sát hành trình hợp chuẩn và camera hành trình. Lắp đặt tận nơi, hỗ trợ trong suốt quá trình sử dụng.",
+  "footer_cert": "Đã đăng ký với Bộ Công Thương",
+  "youtube": "",
+  "tiktok": "",
+  "commits": [
+    {
+      "icon": "shield",
+      "title": "Hàng chính hãng",
+      "text": "Đầy đủ hóa đơn"
+    },
+    {
+      "icon": "wrench",
+      "title": "Lắp đặt tận nơi",
+      "text": "Miễn phí tại Hà Nội & TP.HCM"
+    },
+    {
+      "icon": "truckfast",
+      "title": "Giao hàng toàn quốc",
+      "text": "Hỗ trợ khách tỉnh qua Zalo, video"
+    },
+    {
+      "icon": "headset",
+      "title": "Hỗ trợ kỹ thuật",
+      "text": "Qua hotline, Zalo"
+    },
+    {
+      "icon": "checkc",
+      "title": "Đã đăng ký",
+      "text": "Bộ Công Thương"
+    }
+  ],
+  "banners": [
+    {
+      "on": true,
+      "eyebrow": "Định vị 4G · Giám sát hành trình · Camera hành trình",
+      "title": "Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc.",
+      "lead": "Thiết bị định vị, giám sát hành trình hợp chuẩn và camera hành trình. Xem vị trí, hành trình và nhận cảnh báo ngay trên điện thoại.",
+      "btn1_text": "Xem sản phẩm",
+      "btn1_url": "/san-pham",
+      "btn2_text": "Nhận tư vấn",
+      "btn2_url": "#tu-van",
+      "images": [
+        "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
+        "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
+        "/uploads/viettech/catalog/2024/vt02s/dinh-vi-min-500x500.webp"
+      ],
+      "alts": [
+        "Ứng dụng theo dõi định vị trên điện thoại",
+        "Thiết bị định vị lắp cho ô tô",
+        "Bộ thiết bị định vị VT02S Pro và ứng dụng trên điện thoại"
+      ],
+      "img_mobile": "",
+      "show_offers": true,
+      "show_price": true,
+      "price_label": "Định vị 4G chỉ từ"
+    }
+  ],
+  "banner_interval": 6,
+  "home_sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "commits",
+      "type": "commits",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cats",
+      "type": "cats",
+      "title": "Danh mục sản phẩm",
+      "link_text": "Tất cả sản phẩm",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "best",
+      "type": "best",
+      "title": "Sản phẩm bán chạy",
+      "sub": "Được khách hàng Viettech chọn mua nhiều",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cat-oto",
+      "type": "cat",
+      "cat": "oto",
+      "title": "Thiết bị định vị ô tô",
+      "sub": "Có dây, cắm OBD hoặc không dây giấu kín",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cat-xemay",
+      "type": "cat",
+      "cat": "xemay",
+      "title": "Thiết bị định vị xe máy",
+      "sub": "Nhỏ gọn, lắp giấu kín, chống trộm",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cat-khongday",
+      "type": "cat",
+      "cat": "khongday",
+      "title": "Thiết bị định vị không dây",
+      "sub": "Dùng pin, không đấu điện xe",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cat-gsht",
+      "type": "cat",
+      "cat": "gsht",
+      "title": "Giám sát hành trình",
+      "sub": "Thiết bị hợp chuẩn cho xe kinh doanh vận tải và định vị giám sát",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "cat-camera",
+      "type": "cat",
+      "cat": "camera",
+      "title": "Camera hành trình",
+      "sub": "Vietmap, 70mai chính hãng",
+      "count": 5,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "app",
+      "type": "app",
+      "eyebrow": "Ứng dụng theo dõi GPS",
+      "title": "Xem xe trên điện thoại, mọi lúc mọi nơi",
+      "text": "Một tài khoản quản lý từ 1 đến hàng trăm xe. Giao diện tiếng Việt, dễ dùng cho cả người lớn tuổi. Ảnh bên cạnh là màn hình ứng dụng thực tế.",
+      "items": [
+        {
+          "title": "Bản đồ trực tuyến",
+          "text": "Vị trí, tốc độ, trạng thái máy"
+        },
+        {
+          "title": "Xem lại hành trình",
+          "text": "Theo ngày, theo khung giờ"
+        },
+        {
+          "title": "Quản lý nhiều xe",
+          "text": "Cả đội xe trên một tài khoản"
+        },
+        {
+          "title": "Cảnh báo",
+          "text": "Rung, di chuyển bất thường, ra vùng"
+        },
+        {
+          "title": "Báo cáo",
+          "text": "Quãng đường, thời gian chạy, dừng đỗ"
+        },
+        {
+          "title": "Điện thoại & máy tính",
+          "text": "Android, iPhone, trình duyệt web"
+        }
+      ],
+      "btn_text": "Nhận tư vấn cài đặt",
+      "btn_url": "#tu-van",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "biz",
+      "type": "biz",
+      "title": "Giải pháp cho doanh nghiệp",
+      "sub": "Cấu hình theo đúng mô hình vận hành của anh/chị",
+      "heading": "Giám sát hành trình hợp chuẩn cho xe kinh doanh vận tải",
+      "items": [
+        "Thiết bị hợp chuẩn, dùng để làm phù hiệu xe",
+        "Truyền dữ liệu hành trình theo quy định về hệ thống của cơ quan quản lý",
+        "Hỗ trợ khai báo, thủ tục phù hiệu cho doanh nghiệp",
+        "Báo giá theo số lượng xe, lắp đặt tại bãi xe"
+      ],
+      "solutions": [
+        {
+          "key": "cho-thue",
+          "title": "Cho thuê xe tự lái",
+          "text": "Theo dõi từng xe, cảnh báo ra khỏi khu vực, chủ động thu hồi xe."
+        },
+        {
+          "key": "doanh-nghiep",
+          "title": "Doanh nghiệp vận tải",
+          "text": "Thiết bị hợp chuẩn làm phù hiệu, quản lý cả đội xe trên một màn hình."
+        },
+        {
+          "key": "ca-nhan",
+          "title": "Gia đình & xe cá nhân",
+          "text": "Chống trộm, xem lại hành trình khi cần."
+        }
+      ],
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "photos",
+      "type": "photos",
+      "title": "Hình ảnh lắp đặt thực tế",
+      "sub": "Kỹ thuật viên Viettech lắp đặt tận nơi cho khách hàng",
+      "count": 8,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "news",
+      "type": "news",
+      "title": "Tin tức & kiến thức",
+      "count": 3,
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "help",
+      "type": "help",
+      "title": "Câu hỏi thường gặp",
+      "count": 6,
+      "form_title": "Nhận tư vấn miễn phí",
+      "form_text": "Kỹ thuật viên gọi lại, đề xuất đúng 1–2 thiết bị phù hợp. Không ép mua.",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    }
+  ]
 }

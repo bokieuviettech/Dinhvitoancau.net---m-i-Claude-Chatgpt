@@ -9,7 +9,20 @@
       "seo": "Định vị ô tô giúp anh/chị biết chính xác xe đang ở đâu, đã đi những đâu và nhận cảnh báo ngay trên điện thoại. Viettech có cả dòng có dây đấu nguồn xe (ổn định, không lo hết pin), dòng cắm cổng OBD (lắp trong 1 phút) và dòng không dây dùng pin (giấu kín, khó phát hiện).",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp"
+      "image": "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
+      "parent": "",
+      "menu": "mega",
+      "menu_label": "Định vị ô tô",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "xemay",
@@ -20,7 +33,20 @@
       "seo": "Định vị xe máy là cách rẻ và hiệu quả nhất để chống mất xe. Thiết bị nhỏ, được kỹ thuật lắp giấu trong thân xe, gửi vị trí liên tục qua mạng 4G về ứng dụng trên điện thoại.",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2024/vt02s/1-min-500x500.webp"
+      "image": "/uploads/viettech/catalog/2024/vt02s/1-min-500x500.webp",
+      "parent": "",
+      "menu": "mega",
+      "menu_label": "Định vị xe máy",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "khongday",
@@ -31,7 +57,20 @@
       "seo": "Định vị không dây hoạt động bằng pin nên không cần đấu vào điện xe. Phù hợp với xe cho thuê, xe cần giám sát kín đáo hoặc tài sản di chuyển như container, hàng hóa.",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2024/a9-mini/5-min-500x500.webp"
+      "image": "/uploads/viettech/catalog/2024/a9-mini/5-min-500x500.webp",
+      "parent": "",
+      "menu": "mega",
+      "menu_label": "Định vị không dây",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "gsht",
@@ -42,7 +81,20 @@
       "seo": "Xe kinh doanh vận tải (taxi, xe hợp đồng, xe khách, xe tải, container) phải lắp thiết bị giám sát hành trình hợp chuẩn và truyền dữ liệu về hệ thống của cơ quan quản lý. Viettech cung cấp thiết bị, lắp đặt và hỗ trợ khai báo cho doanh nghiệp.",
       "seo_title": "Giám sát hành trình hợp chuẩn chính hãng, giá tốt | Viettech",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp"
+      "image": "/uploads/viettech/catalog/2021/sanpham/dv4g/giamsathanhtrinh.webp",
+      "parent": "",
+      "menu": "mega",
+      "menu_label": "Giám sát hành trình",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "camera",
@@ -53,7 +105,20 @@
       "seo": "Camera hành trình ghi lại toàn bộ chuyến đi, là bằng chứng quan trọng khi có va chạm. Các mẫu Viettech phân phối có cảnh báo tốc độ, cảnh báo bằng giọng nói và tích hợp dẫn đường.",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.webp"
+      "image": "/uploads/viettech/catalog/vietmap-kc01pro/kc01pro-thuc-te-500x500.webp",
+      "parent": "",
+      "menu": "mega",
+      "menu_label": "Camera hành trình",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "dandg",
@@ -64,7 +129,20 @@
       "seo": "Thiết bị dẫn đường giúp lái xe đi đúng tuyến, nhận cảnh báo tốc độ và biển báo bằng giọng nói tiếng Việt.",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2018/04/vietmap-g79-500x500.webp"
+      "image": "/uploads/viettech/catalog/2018/04/vietmap-g79-500x500.webp",
+      "parent": "phukien",
+      "menu": "",
+      "menu_label": "Dẫn đường ô tô",
+      "home": false,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "android",
@@ -75,7 +153,20 @@
       "seo": "Màn hình Android ô tô thay thế đầu DVD nguyên bản, tích hợp bản đồ dẫn đường, camera lùi, kết nối điện thoại. Giá phụ thuộc dòng xe và cấu hình, vui lòng liên hệ để được báo giá chính xác.",
       "seo_title": "",
       "hidden": false,
-      "image": ""
+      "image": "",
+      "parent": "phukien",
+      "menu": "",
+      "menu_label": "Màn hình Android ô tô",
+      "home": false,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "phuhieu",
@@ -86,7 +177,20 @@
       "seo": "Viettech hỗ trợ doanh nghiệp và chủ xe làm phù hiệu xe kinh doanh vận tải: tư vấn hồ sơ, lắp thiết bị giám sát hành trình hợp chuẩn đi kèm và theo dõi đến khi có phù hiệu.",
       "seo_title": "",
       "hidden": false,
-      "image": ""
+      "image": "",
+      "parent": "phukien",
+      "menu": "",
+      "menu_label": "Phù hiệu ô tô",
+      "home": false,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     },
     {
       "id": "phukien",
@@ -97,7 +201,20 @@
       "seo": "Phụ kiện, đồ chơi ô tô chọn lọc: cảm biến áp suất lốp, camera lùi, sạc, giá đỡ… Liên hệ để được tư vấn mẫu phù hợp với xe.",
       "seo_title": "",
       "hidden": false,
-      "image": "/uploads/viettech/catalog/2023/vien-sui/1-300x300.webp"
+      "image": "/uploads/viettech/catalog/2023/vien-sui/1-300x300.webp",
+      "parent": "",
+      "menu": "mini",
+      "menu_label": "Phụ kiện ô tô",
+      "home": true,
+      "footer": true,
+      "seo_desc": "",
+      "filters": {
+        "power": true,
+        "gsht": true,
+        "brand": true,
+        "kind": true,
+        "price": true
+      }
     }
   ]
 }
