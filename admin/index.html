@@ -10,9 +10,58 @@
 </head>
 <body>
 <script>window.CMS_MANUAL_INIT = true;</script>
-<script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"></script>
+<style>
+#vt-login{position:fixed;inset:0;display:grid;place-items:center;background:#F4F6F8;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;z-index:9999}
+#vt-login form{width:min(360px,92vw);background:#fff;border:1px solid #E0E5EB;border-radius:12px;padding:28px 24px;box-shadow:0 10px 30px rgba(16,35,67,.08)}
+#vt-login img{display:block;height:46px;margin:0 auto 14px}
+#vt-login h1{font-size:19px;color:#102343;text-align:center;margin:0 0 18px}
+#vt-login label{display:block;font-size:13.5px;font-weight:600;color:#102343;margin:0 0 6px}
+#vt-login input{width:100%;box-sizing:border-box;height:42px;border:1px solid #CBD3DF;border-radius:8px;padding:0 12px;font:inherit;font-size:15px;margin-bottom:14px}
+#vt-login input:focus{outline:2px solid #1765D8;border-color:#1765D8}
+#vt-login button{width:100%;height:44px;border:0;border-radius:8px;background:#F47721;color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+#vt-login button:disabled{opacity:.6;cursor:wait}
+#vt-login .err{color:#C8312B;font-size:13.5px;min-height:18px;margin:-4px 0 10px}
+#vt-login .back{display:block;text-align:center;margin-top:14px;font-size:13.5px;color:#1765D8;text-decoration:none}
+</style>
+<div id="vt-login" hidden>
+<form autocomplete="on">
+<img src="/uploads/viettech/catalog/logo/viettech_logo-1-1.webp" alt="Viettech" onerror="this.remove()">
+<h1>Đăng nhập quản trị website</h1>
+<label for="vt-u">Tên đăng nhập</label><input id="vt-u" name="username" autocomplete="username" required>
+<label for="vt-p">Mật khẩu</label><input id="vt-p" name="password" type="password" autocomplete="current-password" required>
+<div class="err" aria-live="polite"></div>
+<button type="submit">Đăng nhập</button>
+<a class="back" href="/">← Về trang web</a>
+</form>
+</div>
 <script>
+var VT_KEY = 'decap-cms-user';
+function vtStartCMS() {
+  var box = document.getElementById('vt-login'); if (box) box.remove();
+  var sc = document.createElement('script');
+  sc.src = 'https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js';
+  sc.onload = vtInitCMS;
+  document.body.appendChild(sc);
+}
 (function () {
+  var saved = null;
+  try { saved = JSON.parse(localStorage.getItem(VT_KEY) || 'null'); } catch (e) {}
+  if (saved && saved.token) { vtStartCMS(); return; }
+  var box = document.getElementById('vt-login'), f = box.querySelector('form'), err = box.querySelector('.err'), btn = box.querySelector('button');
+  box.hidden = false; document.getElementById('vt-u').focus();
+  f.addEventListener('submit', function (e) {
+    e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = 'Đang đăng nhập…';
+    fetch('/api/login', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ username: f.username.value.trim(), password: f.password.value }) })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (x) {
+        if (!x.ok || !x.d.token) throw new Error(x.d.error || 'Đăng nhập không thành công.');
+        localStorage.setItem(VT_KEY, JSON.stringify({ token: x.d.token, backendName: 'github' }));
+        vtStartCMS();
+      })
+      .catch(function (e2) { err.textContent = e2.message || 'Lỗi mạng, thử lại.'; btn.disabled = false; btn.textContent = 'Đăng nhập'; });
+  });
+})();
+function vtInitCMS() {
   var CMS = window.CMS, h = window.h, createClass = window.createClass;
   // Đăng nhập qua chính tên miền đang mở (pages.dev hoặc dinhvitoancau.net)
   CMS.init({ config: { backend: { name: 'github', repo: 'bokieuviettech/Dinhvitoancau.net---m-i-Claude-Chatgpt', branch: 'main', base_url: window.location.origin, auth_endpoint: 'api/auth' } } });
@@ -54,7 +103,7 @@
         this.props.widgetFor('body'));
     }
   }));
-})();
+}
 </script>
 </body>
 </html>
