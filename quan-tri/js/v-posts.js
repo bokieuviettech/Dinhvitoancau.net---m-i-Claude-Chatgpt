@@ -42,7 +42,7 @@
     const d = Q.draft.get(draftKey);
     const fromMd = !P.body_html && P.body;
     Q.crumbs([['#/tin-tuc', 'Tin tức'], [null, isNew ? 'Bài viết mới' : P.title]]);
-    const cats = [...new Set(Object.values(S.posts).map((p) => p.cat).concat(['Kiến thức', 'Hướng dẫn', 'Tin tức', 'Quy định'])).filter(Boolean)];
+    const cats = [...new Set(Object.values(S.posts).map((p) => p.cat).concat(['Kiến thức', 'Hướng dẫn', 'Tin tức', 'Quy định']))].filter(Boolean);
     v.innerHTML = `<div class="page-h"><div><h1>${isNew ? 'Viết bài mới' : Q.esc(P.title)}</h1><p>${isNew ? '' : `<a href="${Q.esc((S.me.production ? 'https://dinhvitoancau.net/' : '/') + P.slug)}" target="_blank" rel="noopener">Xem trên website ↗</a>`}</p></div>${isNew ? '' : `<div class="acts"><button class="btn" data-a="hist">${Q.ic('history')}Phiên bản cũ</button></div>`}</div>
       ${d ? `<div class="note warn" style="margin-bottom:12px" data-draft>Có bản nháp trên trình duyệt lúc ${Q.fmtDate(d.t)}. <button class="btn btn-xs" data-a="draft-load">Mở bản nháp</button> <button class="btn btn-xs btn-ghost" data-a="draft-drop">Bỏ nháp</button></div>` : ''}
       ${fromMd ? '<div class="note" style="margin-bottom:12px">Bài này được viết theo định dạng cũ. Nội dung đã được chuyển sang trình soạn thảo trực quan, giữ nguyên tiêu đề, danh sách, chữ đậm và liên kết.</div>' : ''}
@@ -74,7 +74,7 @@
     if (matchMedia('(max-width:1100px)').matches) v.querySelector('[data-g]').style.gridTemplateColumns = 'minmax(0,1fr)';
     const dirty = () => Q.setDirty(true);
     let slugTouched = !isNew;
-    const ed = Q.wysiwyg(v.querySelector('[data-wys]'), P.body_html || Q.mdToHtml(P.body || ''), { height: 560, folder: 'tin-tuc', alt: P.title, onChange: dirty });
+    const ed = Q.wysiwyg(v.querySelector('[data-wys]'), P.body_html || Q.mdToHtml(P.body || ''), { height: 560, folder: 'tin-tuc', alt: () => P.title, onChange: dirty });
     Q.imageField(v.querySelector('[data-img]'), P.image, (u) => { P.image = u; dirty(); }, { folder: 'tin-tuc', wide: true, hint: 'Nên 1200×630 hoặc 900×500.' });
     if (!Array.isArray(P.related)) P.related = [];
     const relBox = v.querySelector('[data-rel]');

@@ -82,7 +82,11 @@
       };
       box.querySelectorAll('[data-k]').forEach((el) => el.addEventListener('input', () => {
         const k = el.dataset.k; c[k] = el.value;
-        if (k === 'name') { if (isNewCat && !c._slugTouched) { c.slug = Q.slugify(c.name); box.querySelector('[data-k=slug]').value = c.slug; } }
+        if (k === 'name' && isNewCat) {
+          if (!c._slugTouched) { c.slug = Q.slugify(c.name); box.querySelector('[data-k=slug]').value = c.slug; }
+          if (!c._idTouched) { let nid = Q.slugify(c.name).slice(0, 40).replace(/-+$/, '') || 'danh-muc-moi'; const base = nid; let n = 2; while (items.some((x) => x !== c && x.id === nid)) nid = base + '-' + n++; c.id = nid; sel = nid; const ii = box.querySelector('[data-k=id]'); if (ii) ii.value = nid; }
+        }
+        if (k === 'id') c._idTouched = true;
         if (k === 'slug') c._slugTouched = true;
         if (k === 'parent' && c.parent && c.menu === 'mega') c.menu = '';
         if (k === 'id') c.id = Q.slugify(el.value);
@@ -109,7 +113,7 @@
     v.querySelector('[data-a=add]').onclick = () => addCat('');
     v.querySelector('[data-a=add-child]').onclick = () => { const c = items.find((x) => x.id === sel); addCat(c ? (c.parent || c.id) : ''); };
     v.querySelector('[data-a=discard]').onclick = () => { items = Q.clone(orig); drawTree(); drawForm(); sync(); };
-    const clean = () => items.map((c) => { const o = Object.assign({}, c); delete o._slugTouched; return o; });
+    const clean = () => items.map((c) => { const o = Object.assign({}, c); delete o._slugTouched; delete o._idTouched; return o; });
     v.querySelector('[data-a=preview]').onclick = () => { const c = items.find((x) => x.id === sel); Q.preview.open('/' + (c && !c.hidden ? c.slug : ''), () => ({ [Q.path.cats]: { items: clean() } })); };
     v.querySelector('[data-a=save]').onclick = async (e) => {
       const ids = new Set();

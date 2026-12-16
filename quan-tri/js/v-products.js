@@ -391,7 +391,7 @@
     const openTab = (k) => {
       v.querySelectorAll('.tabs [data-t]').forEach((b) => b.classList.toggle('on', b.dataset.t === k));
       v.querySelectorAll('[data-p]').forEach((p) => { p.hidden = p.dataset.p !== k; });
-      if (k === 'noidung') v.querySelectorAll('[data-wys]').forEach((box) => { const key = box.dataset.wys; if (!eds[key]) eds[key] = Q.wysiwyg(box, P[key], { height: +box.dataset.h || 480, folder: 'mo-ta', alt: P.name, onChange: dirty }); });
+      if (k === 'noidung') v.querySelectorAll('[data-wys]').forEach((box) => { const key = box.dataset.wys; if (!eds[key]) eds[key] = Q.wysiwyg(box, P[key], { height: +box.dataset.h || 480, folder: 'mo-ta', alt: () => P.name, onChange: dirty }); });
     };
     v.querySelectorAll('.tabs [data-t]').forEach((b) => { b.onclick = () => openTab(b.dataset.t); });
     // hiển thị động: đếm ký tự, serp, video, url trùng

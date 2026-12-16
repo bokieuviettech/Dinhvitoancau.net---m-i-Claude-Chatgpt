@@ -57,7 +57,7 @@
     container.appendChild(ta);
     let lastImg = null;
     const insertImgs = (ed, urls) => {
-      urls.forEach((u) => ed.s.insertHTML(`<img src="${Q.esc(Q.src(u))}" alt="${Q.esc(opt.alt || '')}" loading="lazy" style="max-width:100%;height:auto">`));
+      urls.forEach((u) => ed.s.insertHTML(`<img src="${Q.esc(Q.src(u))}" alt="${Q.esc((typeof opt.alt === 'function' ? opt.alt() : opt.alt) || '')}" loading="lazy" style="max-width:100%;height:auto">`));
     };
     const btnPC = {
       name: 'imgpc', tooltip: 'Chèn ảnh từ máy tính (tự chuyển WebP)', icon: 'image',
