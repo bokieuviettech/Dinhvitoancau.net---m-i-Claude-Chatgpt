@@ -167,3 +167,9 @@ if(pg){const q=$('#postQ'),cnt=$('#postCount'),em=$('#postEmpty');
   q.addEventListener('input',run);addEventListener('hashchange',run);run()}
 $$('[data-more]').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.more);r.classList.toggle('open');b.textContent=r.classList.contains('open')?'Thu gọn':'Xem thêm nội dung'}));
 }
+
+/* banner trang chủ nhiều slide (chỉ chạy khi Admin bật từ 2 banner trở lên) */
+(function(){const h=document.querySelector('.hero-slides');if(!h)return;const sl=[...h.querySelectorAll('.hero-slide')],ds=[...h.querySelectorAll('[data-dot]')];let i=0,t;
+const go=k=>{i=(k+sl.length)%sl.length;sl.forEach((s,j)=>s.hidden=j!==i);ds.forEach((d,j)=>d.setAttribute('aria-current',j===i?'true':'false'))};
+const run=()=>{clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>go(i+1),(parseInt(h.dataset.interval)||6)*1000)};
+ds.forEach((d,j)=>d.onclick=()=>{go(j);run()});h.addEventListener('mouseenter',()=>clearInterval(t));h.addEventListener('mouseleave',run);run()})();
