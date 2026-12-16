@@ -260,6 +260,25 @@ def lead_band():
 <ul><li>{ic('check')} Gọi lại trong giờ làm việc</li><li>{ic('check')} Báo giá rõ ràng, gồm cả phí năm sau</li><li>{ic('check')} Lắp tận nơi tại Hà Nội và TP.HCM</li><li>{ic('check')} Hỗ trợ khách tỉnh qua video, Zalo</li></ul></div>
 {lead_form()}</div></section>'''
 
+def quick_form():
+    car = "".join(f'<option value="{v}">{v}</option>' for v in ["Xe máy", "Ô tô", "Xe tải", "Xe khách", "Khác"])
+    need = "".join(f'<option value="{v}">{v}</option>' for v in ["Chống trộm", "Quản lý xe", "Cho thuê xe", "GSHT hợp chuẩn", "Camera hành trình"])
+    return f'''<form class="form qform" data-lead="tu-van" novalidate>
+<div class="frow"><div class="fld"><label for="qf-ten">Họ và tên <i>*</i></label><input id="qf-ten" name="ho_ten" autocomplete="name" required placeholder="Nguyễn Văn A"><span class="er">Vui lòng nhập họ tên</span></div>
+<div class="fld"><label for="qf-sdt">Số điện thoại <i>*</i></label><input id="qf-sdt" name="so_dien_thoai" type="tel" inputmode="tel" autocomplete="tel" required placeholder="09xx xxx xxx" data-phone><span class="er">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0)</span></div></div>
+<div class="frow"><div class="fld"><label for="qf-xe">Loại xe <i>*</i></label><select id="qf-xe" name="loai_xe" required><option value="">Chọn loại xe</option>{car}</select><span class="er">Vui lòng chọn loại xe</span></div>
+<div class="fld"><label for="qf-nc">Nhu cầu</label><select id="qf-nc" name="nhu_cau"><option value="">Chọn nhu cầu</option>{need}</select></div></div>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="agree"><input type="checkbox" name="dong_y" required checked><span>Tôi đồng ý để Viettech liên hệ tư vấn theo <a href="{L('chinh-sach')}#bao-mat">chính sách bảo mật</a>.</span></label>
+<button class="btn btn-cta" type="submit">Gửi yêu cầu tư vấn</button><div class="form-msg" hidden></div></form>'''
+
+def help_sec():
+    return f'''<section class="band plain"><div class="wrap help-sec">
+<div class="box help-faq">{sec_head("Câu hỏi thường gặp", "", L("hoi-dap"), "Xem tất cả câu hỏi")}<div class="faq-list">{faq_html(FAQ[:6])}</div></div>
+<div class="help-lead" id="tu-van"><h2>Nhận tư vấn miễn phí</h2><p>Kỹ thuật viên gọi lại, đề xuất đúng 1–2 thiết bị phù hợp. Không ép mua.</p>
+<a class="hotline" href="{tel()}" data-ev="click_call">{ic('phone')}<span><small>Gọi ngay hotline</small>{S['hotline']}</span></a>
+{quick_form()}</div></div></section>'''
+
 def faq_html(items):
     return "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in items)
 
@@ -355,8 +374,7 @@ def home():
 <div class="sols">{sols}</div></div></div></section>
 <section class="band alt"><div class="wrap">{sec_head("Hình ảnh lắp đặt thực tế", "Kỹ thuật viên Viettech lắp đặt tận nơi cho khách hàng")}<div class="photos">{photos}</div></div></section>
 <section class="band"><div class="wrap">{sec_head("Tin tức & kiến thức", "", L("tin-tuc"), "Xem tất cả bài viết")}<div class="news">{posts}</div></div></section>
-<section class="band alt"><div class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><p>Chưa thấy câu trả lời? Gọi <a href="{tel()}" data-ev="click_call"><b>{S['hotline']}</b></a> hoặc nhắn Zalo.</p><a class="btn btn-line btn-sm" href="{L('hoi-dap')}">Xem tất cả câu hỏi</a></div><div class="faq-list">{faq_html(FAQ[:6])}</div></div></section>
-{lead_band()}'''
+{help_sec()}'''
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": S["brand"], "url": S["domain"], "potentialAction": {"@type": "SearchAction", "target": S["domain"] + "/san-pham?q={search_term_string}", "query-input": "required name=search_term_string"}}
     page("", S.get("home_title") or "Thiết bị định vị ô tô, xe máy 4G chính hãng | Viettech",
          S.get("home_desc") or "Định vị ô tô, xe máy 4G, không dây, giám sát hành trình hợp chuẩn.", body,

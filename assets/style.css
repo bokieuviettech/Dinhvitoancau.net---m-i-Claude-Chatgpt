@@ -648,6 +648,31 @@ details{margin-bottom:8px}
 .biz>.sols{align-items:start}
 .pd-imgs{display:grid;gap:12px;justify-items:center}
 .pd-imgs figure{width:100%;max-width:760px}.pd-imgs img{width:100%;height:auto}.rich img{max-width:100%;height:auto;border-radius:6px}
+/* home: FAQ + tư vấn gọn */
+.help-sec{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.help-faq{padding:20px 22px}
+.help-faq .sec-head{margin-bottom:12px}
+.help-faq .faq-list{display:grid;gap:8px}
+.help-faq details{margin:0}
+.help-faq summary{padding:11px 44px 11px 14px;font-size:14.5px}
+.help-lead{background:var(--navy);color:#C9D3E3;border-radius:var(--border-radius);padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.help-lead h2{color:#fff;font-size:21px;margin:0}
+.help-lead>p{margin:0;font-size:14px}
+.help-lead .hotline{margin:2px 0 4px}
+.help-lead .hotline small{color:#9FB0CC}
+.qform{background:#fff;border-radius:8px;padding:14px;margin:0;color:var(--text)}
+.qform .frow{gap:10px}
+.qform .fld{margin-bottom:10px}
+.qform .fld label{font-size:13px;margin-bottom:4px}
+.qform input:not([type=checkbox]),.qform select{height:40px}
+.qform select{width:100%;border:1px solid var(--line2);border-radius:var(--r);padding:0 10px;background:#fff;font:inherit;font-size:14px;color:var(--ink)}
+.qform .agree{font-size:12.5px;margin:2px 0 10px}
+.qform .btn{width:100%}
+/* trang khác: form tư vấn gọn hơn */
+.lead-wrap{gap:28px}
+.lead-band .form textarea{min-height:64px;height:64px}
+.lead-band .form .fld{margin-bottom:12px}
+.lead-band .pick span{padding:6px 12px;font-size:13.5px}
 /* ---------- responsive ---------- */
 @media (max-width:1280px){
   .grid.g5{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -838,3 +863,5 @@ details{margin-bottom:8px}
   .plan.best h3{padding-right:0;margin-top:14px}
   .card .feat{height:auto;max-height:22px}
 }
+@media (max-width:1023px){.help-sec{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.help-faq,.help-lead{padding:16px}.qform .frow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
