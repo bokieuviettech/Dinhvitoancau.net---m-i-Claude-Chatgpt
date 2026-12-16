@@ -1,0 +1,22 @@
+a50: 3486 ký tự, 7 ảnh, 0 video, 0 bảng
+a9-mini: 5343 ký tự, 4 ảnh, 0 video, 0 bảng
+a9-plus: 5704 ký tự, 4 ảnh, 0 video, 0 bảng
+at4: 6152 ký tự, 6 ảnh, 1 video, 0 bảng
+dv4g: 3531 ký tự, 3 ảnh, 0 video, 0 bảng
+g79: 3110 ký tự, 6 ảnh, 1 video, 0 bảng
+kc01pro: 4137 ký tự, 11 ảnh, 0 video, 0 bảng
+m1: 5663 ký tự, 7 ảnh, 0 video, 0 bảng
+m500: 8313 ký tự, 15 ảnh, 0 video, 0 bảng
+nasia-v5: 3825 ký tự, 0 ảnh, 0 video, 0 bảng
+r12l: 4656 ký tự, 4 ảnh, 1 video, 0 bảng
+r56l: 3825 ký tự, 6 ảnh, 1 video, 0 bảng
+s09a-pro: 5107 ký tự, 6 ảnh, 0 video, 0 bảng
+s09a-xm: 5506 ký tự, 3 ảnh, 0 video, 0 bảng
+vt02s-pro: 9506 ký tự, 5 ảnh, 0 video, 0 bảng
+vt03d: 4919 ký tự, 5 ảnh, 1 video, 0 bảng
+xt35: 4297 ký tự, 5 ảnh, 0 video, 0 bảng
+
+LỖI:
+https://s.w.org/images/core/emoji/11/svg/2705.svg: cannot identify image file <_io.BytesIO object at 0x7bce4470a930>
+https://lapdinhvi.com/images/anhdungchung/mui-ten-1.gif: <urlopen error [Errno -2] Name or service not known>
+https://lapdinhvi.com/images/anhdungchung/mui-ten-1.gif: <urlopen error [Errno -2] Name or service not known>

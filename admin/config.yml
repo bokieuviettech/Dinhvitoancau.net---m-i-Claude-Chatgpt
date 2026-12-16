@@ -56,6 +56,7 @@ collections:
       - {name: gsht, label: "Hợp chuẩn giám sát hành trình (làm phù hiệu)", widget: boolean, default: false, required: false}
       - {name: gift, label: "Có quà tặng (SIM 12 tháng, app, lắp miễn phí)", widget: boolean, default: true, required: false}
       - {name: lead, label: "Mô tả ngắn", widget: text}
+      - {name: desc_html, label: "Bài mô tả chi tiết (HTML, lấy từ web gốc)", widget: text, required: false, hint: "Nội dung HTML của phần Mô tả chi tiết. Giữ nguyên thẻ <p>, <h2>, <img>... khi sửa."}
       - {name: feat, label: "Tính năng chính", widget: list, required: false}
       - {name: order, label: "Thứ tự hiển thị (số nhỏ đứng trước)", widget: number, value_type: int, default: 500}
       - {name: hidden, label: "Ẩn sản phẩm khỏi website", widget: boolean, default: false, required: false, hint: "Bật để tạm ẩn thay vì xoá"}
