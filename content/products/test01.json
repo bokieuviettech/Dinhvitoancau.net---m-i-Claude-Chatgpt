@@ -27,7 +27,7 @@
   "desc_images": [],
   "seo_title": "",
   "seo_desc": "",
-  "hidden": false,
+  "hidden": true,
   "desc_html": "",
   "stock": "con-hang",
   "home": true,
@@ -40,6 +40,5 @@
   "warranty_html": "",
   "faq": [],
   "related": [],
-  "og_image": "",
-  "deleted_at": "2026-12-16T03:13:28.882Z"
+  "og_image": ""
 }
