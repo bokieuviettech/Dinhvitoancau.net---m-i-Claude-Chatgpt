@@ -72,9 +72,10 @@ if(co){const sels=$$('[data-cmp-sel]');let ids=getCmp();if(ids.length<2)ids=['vt
 const lg=$('#listGrid');
 if(lg){const cards=$$('.card',lg),q=$('#q'),sort=$('#sort'),cnt=$('#count'),empty=$('#empty');
   try{const u=new URLSearchParams(location.search).get('q');if(u)q.value=u}catch(e){}
-  const apply=()=>{const cats=$$('[name=f_cat]:checked').map(i=>i.value),pw=$$('[name=f_power]:checked').map(i=>i.value),pr=+(($('[name=f_price]:checked')||{}).value||0),gs=($('[name=f_gsht]')||{}).checked,t=(q.value||'').trim().toLowerCase();let n=0;
-    cards.forEach(c=>{const p=+c.dataset.price;let ok=(!cats.length||cats.some(x=>c.dataset.cats.split(' ').includes(x)))&&(!pw.length||pw.includes(c.dataset.power))&&(!gs||c.dataset.gsht==='1')&&(!t||c.dataset.name.includes(t));
-      if(pr>0)ok=ok&&p<pr;if(pr<0)ok=ok&&p>=-pr;c.hidden=!ok;if(ok){n++;c.classList.add('in')}});
+  const apply=()=>{const cats=$$('[name=f_cat]:checked').map(i=>i.value),pw=$$('[name=f_power]:checked').map(i=>i.value),br=$$('[name=f_brand]:checked').map(i=>i.value),kd=$$('[name=f_kind]:checked').map(i=>i.value),pv=(($('[name=f_price]:checked')||{}).value||''),gs=($('[name=f_gsht]')||{}).checked,t=(q.value||'').trim().toLowerCase();let n=0;
+    const lo=pv?+pv.split('-')[0]:0,hi=pv?+pv.split('-')[1]:0;
+    cards.forEach(c=>{const p=+c.dataset.price;let ok=(!cats.length||cats.some(x=>c.dataset.cats.split(' ').includes(x)))&&(!pw.length||(c.dataset.kind!=='cam'&&c.dataset.kind!=='mirror'&&pw.includes(c.dataset.power)))&&(!br.length||br.includes(c.dataset.brand))&&(!kd.length||kd.includes(c.dataset.kind))&&(!gs||c.dataset.gsht==='1')&&(!t||c.dataset.name.includes(t));
+      if(pv)ok=ok&&p>=lo&&(!hi||p<hi);c.hidden=!ok;if(ok){n++;c.classList.add('in')}});
     const s=sort.value;cards.slice().sort((a,b)=>s==='asc'?a.dataset.price-b.dataset.price:s==='desc'?b.dataset.price-a.dataset.price:a.dataset.order-b.dataset.order).forEach(c=>lg.appendChild(c));
     cnt.textContent=n+' sản phẩm';empty.hidden=n>0};
   $$('#filters input').forEach(i=>i.onchange=apply);q.oninput=apply;sort.onchange=apply;apply()}
@@ -153,4 +154,16 @@ document.addEventListener('click',e=>{if(!e.target.closest('.menu'))$$('.menu>li
 /* thư viện ảnh sản phẩm */
 const gm=$('#gMain');
 if(gm){$$('[data-gal]').forEach(b=>b.addEventListener('click',()=>{const im=$('img',gm);if(im){im.src=b.dataset.gal}$$('[data-gal]').forEach(x=>x.classList.toggle('on',x===b))}));}
+}
+
+/* tin tức: tìm kiếm + lọc chuyên mục; mô tả dài: xem thêm */
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const pg=$('#postGrid');
+if(pg){const q=$('#postQ'),cnt=$('#postCount'),em=$('#postEmpty');
+  const run=()=>{const t=(q.value||'').trim().toLowerCase(),c=decodeURIComponent(location.hash.slice(1));let n=0;
+    $$('.post',pg).forEach(a=>{const ok=(!t||a.dataset.q.includes(t))&&(!c||a.dataset.cat===c);a.hidden=!ok;if(ok)n++});cnt.textContent=n+' bài viết';em.hidden=n>0;
+    $$('[data-post-cat]').forEach(a=>a.classList.toggle('on',a.dataset.postCat===c))};
+  q.addEventListener('input',run);addEventListener('hashchange',run);run()}
+$$('[data-more]').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.more);r.classList.toggle('open');b.textContent=r.classList.contains('open')?'Thu gọn':'Xem thêm nội dung'}));
 }
