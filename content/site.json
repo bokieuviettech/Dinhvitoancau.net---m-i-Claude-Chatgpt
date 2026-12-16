@@ -74,10 +74,10 @@
   },
   "logo": "/uploads/viettech/catalog/logo/viettech_logo-1-1.webp",
   "theme": {
-    "font": "Be Vietnam Pro",
     "navy": "#102343",
     "blue": "#1765D8",
-    "cta": "#F47721"
+    "cta": "#F47721",
+    "font": "Be Vietnam Pro"
   },
   "favicon": "",
   "search_placeholder": "Tìm sản phẩm: VT02S, định vị xe máy, camera…",
@@ -246,14 +246,14 @@
     {
       "on": true,
       "eyebrow": "Định vị 4G · Giám sát hành trình · Camera hành trình",
-      "title": "Banner đổi từ Admin mới",
+      "title": "Định vị ô tô, xe máy 4G. Biết xe ở đâu, mọi lúc.",
       "lead": "Thiết bị định vị, giám sát hành trình hợp chuẩn và camera hành trình. Xem vị trí, hành trình và nhận cảnh báo ngay trên điện thoại.",
       "btn1_text": "Xem sản phẩm",
       "btn1_url": "/san-pham",
       "btn2_text": "Nhận tư vấn",
       "btn2_url": "#tu-van",
       "images": [
-        "/uploads/admin/banner/2026/12/test-banner-s36f.webp",
+        "/uploads/viettech/catalog/2024/s09a/-1-min.webp",
         "/uploads/viettech/catalog/2024/s09a/34-min-500x500.webp",
         "/uploads/viettech/catalog/2024/vt02s/dinh-vi-min-500x500.webp"
       ],
@@ -278,27 +278,27 @@
       "mobile": true
     },
     {
-      "id": "best",
-      "type": "best",
-      "title": "Sản phẩm bán chạy",
-      "sub": "Được khách hàng Viettech chọn mua nhiều",
-      "count": 5,
-      "on": true,
-      "desktop": true,
-      "mobile": true
-    },
-    {
       "id": "commits",
       "type": "commits",
       "on": true,
       "desktop": true,
-      "mobile": false
+      "mobile": true
     },
     {
       "id": "cats",
       "type": "cats",
       "title": "Danh mục sản phẩm",
       "link_text": "Tất cả sản phẩm",
+      "on": true,
+      "desktop": true,
+      "mobile": true
+    },
+    {
+      "id": "best",
+      "type": "best",
+      "title": "Sản phẩm bán chạy",
+      "sub": "Được khách hàng Viettech chọn mua nhiều",
+      "count": 5,
       "on": true,
       "desktop": true,
       "mobile": true
