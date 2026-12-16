@@ -7,14 +7,16 @@ const page = (status, content) => {
 <script>
 (function () {
   var msg = ${JSON.stringify(msg).replace(/</g, '\\u003c')};
+  var allowed = ["https://dinhvitoancau.net", "https://www.dinhvitoancau.net", "https://dinhvitoancau.pages.dev", window.location.origin];
+  function ok(o) { var sfx = '.dinhvitoancau.pages.dev'; return allowed.indexOf(o) !== -1 || (o.indexOf('https://') === 0 && o.slice(-sfx.length) === sfx && o.slice(8, -sfx.length).indexOf('.') === -1); }
   function receive(e) {
-    if (e.origin !== window.location.origin) return;
+    if (!ok(e.origin)) return;
     window.opener.postMessage(msg, e.origin);
     window.removeEventListener('message', receive, false);
     setTimeout(function () { window.close(); }, 500);
   }
   window.addEventListener('message', receive, false);
-  if (window.opener) window.opener.postMessage('authorizing:github', window.location.origin);
+  if (window.opener) allowed.forEach(function (o) { try { window.opener.postMessage('authorizing:github', o); } catch (err) {} });
 })();
 </script></body></html>`, {
     status: 200,
