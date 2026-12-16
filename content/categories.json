@@ -215,30 +215,6 @@
         "kind": true,
         "price": true
       }
-    },
-    {
-      "id": "danh-muc-moi",
-      "slug": "dinh-vi-o-to-dien-thu",
-      "name": "Định vị ô tô điện thử",
-      "icon": "car",
-      "desc": "",
-      "seo": "",
-      "seo_title": "",
-      "seo_desc": "",
-      "hidden": false,
-      "image": "",
-      "parent": "oto",
-      "menu": "",
-      "menu_label": "",
-      "home": false,
-      "footer": true,
-      "filters": {
-        "power": true,
-        "gsht": true,
-        "brand": true,
-        "kind": true,
-        "price": true
-      }
     }
   ]
 }
