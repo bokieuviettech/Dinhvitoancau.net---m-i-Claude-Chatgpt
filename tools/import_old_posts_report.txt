@@ -1,0 +1,20 @@
+OK	top-6-thiet-bi-dinh-vi-xe-may-tot-nhat-hien-nay	20251009151046	1228 chữ	5 ảnh	Top 6 thiết bị định vị xe máy tốt nhất nên mua
+OK	theo-doi-vo-chong-voi-thiet-bi-dinh-vi-gps-24-24	20260123211033	817 chữ	1 ảnh	Theo dõi vợ, chồng với thiết bị định vị gps 24/24
+OK	top-5-thiet-bi-dinh-vi-o-to-giam-sat-bi-mat-nhat-nen-mua-hien-nay	20250116020528	1606 chữ	4 ảnh	Top 5 thiết bị định vị ô tô giám sát bí mật nhất không thể bỏ qua
+OK	8-loi-ich-cua-camera-hanh-trinh-o-to-ban-se-lap-ngay-neu-biet	20260123191841	1608 chữ	0 ảnh	8 lợi ích của camera hành trình ô tô bạn sẽ lắp ngay nếu biết
+OK	cach-kiem-tra-xe-co-gan-dinh-vi-hay-khong-va-cach-xu-li	20250117221731	1136 chữ	0 ảnh	Cách kiểm tra xe có gắn định vị hay không và cách xử lí
+MISS	vi-tri-lap-dinh-vi-o-to-xe-may-an-toan-giau-kin	không có bản lưu trữ
+OK	giai-phap-quan-ly-nguoi-gia-va-tre-em-bang-thiet-bi-dinh-vi-ca-nhan	20251214080148	1055 chữ	0 ảnh	Giải pháp quản lý người già và trẻ em bằng thiết bị định vị cá nhân
+OK	giai-ma-ve-thiet-bi-dinh-vi-theo-doi-ngoai-tinh	20251007064824	992 chữ	0 ảnh	Giải mã về thiết bị định vị theo dõi ngoại tình
+OK	bao-gia-dinh-vi-o-to-moi-nhat-theo-tung-loai-tai-viet-tech	20250117221857	777 chữ	1 ảnh	Báo giá định vị ô tô mới nhất theo từng loại tại Việt Tech
+MISS	top-5-mau-camera-hanh-trinh-dang-guong-chieu-hau-ban-chay-nhat-hien-nay	không có bản lưu trữ
+OK	cho-dai-su-dung-phan-mem-theo-doi-ngoai-tinh-tren-dien-thoai	20250116022126	886 chữ	1 ảnh	Chớ dại sử dụng phần mềm theo dõi ngoại tình trên điện thoại
+OK	dia-diem-lap-dat-dinh-vi-xe-may-chinh-hang-gia-re-tai-ha-noi	20260124022008	1187 chữ	0 ảnh	Địa điểm lắp đặt định vị xe máy chính hãng, giá rẻ, tại Hà Nội
+OK	gan-thiet-bi-dinh-vi-cho-xe-hoi-theo-doi-vo-chong-ngoai-tinh	20251108010329	1067 chữ	0 ảnh	Gắn thiết bị định vị cho xe hơi theo dõi vợ chồng ngoại tình
+OK	thiet-bi-dinh-vi-mini-loai-nao-tot-danh-cho-xe-may-o-to	20260123195210	1698 chữ	7 ảnh	Thiết bị định vị mini loại nào tốt dành cho xe máy, ô tô ?
+MISS	thiet-bi-dinh-vi-cho-o-to-gia-re-nho-gon-lap-giau-kin	không có bản lưu trữ
+MISS	thiet-bi-dinh-vi-mini-khong-day-theo-doi-giam-sat-bi-mat	không có bản lưu trữ
+OK	thiet-bi-giam-sat-hanh-trinh-la-gi-xe-nao-bat-buoc-phai-gan	20260124020745	1397 chữ	0 ảnh	Thiết bị giám sát hành trình là gì? Xe nào bắt buộc phải gắn?
+OK	top-7-camera-hanh-trinh-canh-bao-toc-do-canh-bao-giao-thong	20260124024335	1482 chữ	4 ảnh	TOP 7 camera hành trình cảnh báo tốc độ – cảnh báo giao thông
+OK	camera-hanh-trinh-o-to-la-gi-loai-nao-tot-nen-mua-nhat-hien-nay	20260306142828	1612 chữ	3 ảnh	Camera hành trình ô tô là gì? Loại nào tốt nên mua nhất hiện nay?
+OK	thiet-bi-dinh-vi-xe-hoi-quan-ly-xe-cho-thue-de-dang	20260124013804	1238 chữ	0 ảnh	Thiết bị định vị xe hơi quản lý xe cho thuê dễ dàng
