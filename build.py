@@ -1012,15 +1012,34 @@ def seo_files():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{S['domain']}{'/' + u if u else '/'}</loc><lastmod>{LASTMOD.get(u, '2026-12-04')}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /gio-hang\nDisallow: /admin\nDisallow: /quan-tri\nSitemap: {S['domain']}/sitemap.xml\n")
-    red = """# Chuyển hướng 301 từ địa chỉ cũ (OpenCart/Zozo) sang trang mới
+    # Chuyển hướng cụ thể (Admin + bảng đường dẫn web cũ trong content/redirects.json) đặt trước, quy tắc chung đặt sau
+    red = ""
+    if REDIRECTS:
+        red += "# Chuyển hướng từ content/redirects.json (Viettech Admin, đường dẫn web cũ)\n"
+        seen = set()
+        for x in REDIRECTS:
+            f, t = str(x["from"]), str(x["to"])
+            if not f.startswith("/") or " " in f + t:
+                continue
+            for v in ([f] if f == "/" or f.endswith(("/", "*")) or "." in f.rsplit("/", 1)[-1] else [f, f + "/"]):
+                if v not in seen:
+                    seen.add(v); red += f"{v} {t} {x.get('code', 301)}\n"
+    red += """# Chuyển hướng chung cho địa chỉ web cũ (OpenCart/Zozo và WordPress)
 /information/contact /lien-he 301
 /danh-muc-san-pham /san-pham 301
 /account/* /lien-he 301
 /index.php / 301
 /tin-tuc/* /tin-tuc 301
+/san-pham/* /san-pham 301
+/danh-muc/* /san-pham 301
+/product/* /san-pham 301
+/product-tag/* /san-pham 301
+/tag/* /tin-tuc 301
+/news/* /tin-tuc 301
+/category/* /tin-tuc 301
+/wp-content/* / 301
+/wp-admin/* / 301
 """
-    if REDIRECTS:
-        red += "# Chuyển hướng tạo từ Viettech Admin (đổi đường dẫn sản phẩm, bài viết)\n" + "".join(f"{x['from']} {x['to']} {x.get('code', 301)}\n" for x in REDIRECTS if str(x['from']).startswith('/') and ' ' not in str(x['from']) + str(x['to']))
     open(os.path.join(OUT, "_redirects"), "w").write(red)
     open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=86400\n/uploads/*\n  Cache-Control: public, max-age=604800\n/admin/*\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/quan-tri/*\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n  X-Frame-Options: SAMEORIGIN\n/_qt/*\n  Cache-Control: no-store\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
 

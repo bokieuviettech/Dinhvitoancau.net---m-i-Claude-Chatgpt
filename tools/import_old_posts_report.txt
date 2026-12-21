@@ -1,0 +1,20 @@
+SKIP	top-6-thiet-bi-dinh-vi-xe-may-tot-nhat-hien-nay	đã có
+SKIP	theo-doi-vo-chong-voi-thiet-bi-dinh-vi-gps-24-24	đã có
+SKIP	top-5-thiet-bi-dinh-vi-o-to-giam-sat-bi-mat-nhat-nen-mua-hien-nay	đã có
+SKIP	8-loi-ich-cua-camera-hanh-trinh-o-to-ban-se-lap-ngay-neu-biet	đã có
+SKIP	cach-kiem-tra-xe-co-gan-dinh-vi-hay-khong-va-cach-xu-li	đã có
+OK	vi-tri-lap-dinh-vi-o-to-xe-may-an-toan-giau-kin	20250117204101	739 chữ	3 ảnh	Vị trí lắp định vị ô tô xe máy an toàn giấu kín
+SKIP	giai-phap-quan-ly-nguoi-gia-va-tre-em-bang-thiet-bi-dinh-vi-ca-nhan	đã có
+SKIP	giai-ma-ve-thiet-bi-dinh-vi-theo-doi-ngoai-tinh	đã có
+SKIP	bao-gia-dinh-vi-o-to-moi-nhat-theo-tung-loai-tai-viet-tech	đã có
+OK	top-5-mau-camera-hanh-trinh-dang-guong-chieu-hau-ban-chay-nhat-hien-nay	20251205231724	1430 chữ	1 ảnh	Top 5 mẫu camera hành trình dạng gương chiếu hậu bán chạy nhất hiện nay
+SKIP	cho-dai-su-dung-phan-mem-theo-doi-ngoai-tinh-tren-dien-thoai	đã có
+SKIP	dia-diem-lap-dat-dinh-vi-xe-may-chinh-hang-gia-re-tai-ha-noi	đã có
+SKIP	gan-thiet-bi-dinh-vi-cho-xe-hoi-theo-doi-vo-chong-ngoai-tinh	đã có
+SKIP	thiet-bi-dinh-vi-mini-loai-nao-tot-danh-cho-xe-may-o-to	đã có
+OK	thiet-bi-dinh-vi-cho-o-to-gia-re-nho-gon-lap-giau-kin	20260123210908	981 chữ	0 ảnh	Thiết bị định vị cho ô tô giá rẻ nhỏ gọn lắp giấu kín
+OK	thiet-bi-dinh-vi-mini-khong-day-theo-doi-giam-sat-bi-mat	20260123192704	1013 chữ	0 ảnh	Thiết bị định vị mini không dây theo dõi giám sát bí mật
+SKIP	thiet-bi-giam-sat-hanh-trinh-la-gi-xe-nao-bat-buoc-phai-gan	đã có
+SKIP	top-7-camera-hanh-trinh-canh-bao-toc-do-canh-bao-giao-thong	đã có
+SKIP	camera-hanh-trinh-o-to-la-gi-loai-nao-tot-nen-mua-nhat-hien-nay	đã có
+SKIP	thiet-bi-dinh-vi-xe-hoi-quan-ly-xe-cho-thue-de-dang	đã có

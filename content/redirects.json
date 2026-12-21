@@ -1,3 +1,1495 @@
 {
-  "items": []
+  "items": [
+    {
+      "from": "/san-pham/thu-tuc-xin-cap-phu-hieu-xe-tai-doi-voi-ca-nhan-va-cong-ty",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-xe-may-vt01-de-lap-dat-giau-kin-bi-mat-tren-xe",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/dinh-vi-khong-day",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/bo-thiet-bi-dinh-vi-o-to-s09a-pro-chip-4g-cong-nghe-moi-nhat",
+      "to": "/bo-thiet-bi-dinh-vi-o-to-s09a-pro-chip-4g-cong-nghe-moi-nhat",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-a9-mini-giam-sat-con-nguoi-xe-co",
+      "to": "/dinh-vi-khong-day-a9-mini-nho-gon",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-s09a-sieu-nho-gon-lap-giau-kin",
+      "to": "/thiet-bi-dinh-vi-xe-may-s09a-pro-chip-4g-moi-nhat",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-gs05-sieu-nho-danh-cho-o-to-xe-may",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-xiaomi-70-mai-pro-ghi-hinh-chat-luong-cao",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thu-tuc-can-lam-phu-hieu-xe-hop-dong-moi-nhat",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/huong-dan-cach-su-dung-thiet-bi-dinh-vi-dien-thoai-chi-tiet-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-a9-dung-pin-khong-can-lap-dat",
+      "to": "/thiet-bi-dinh-vi-khong-day-a9-4g-nho-gon-pin-trau",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tim-dai-ly-ctv-phan-phoi-si-thiet-bi-dinh-vi-o-to-xe-may",
+      "to": "/dai-ly",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/top-phan-mem-dan-duong-sin-xo-nhat-hien-nay",
+      "to": "/thiet-bi-dan-duong-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-vietmap-c62s-ghi-hinh-truoc-sau",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/giam-sat-hanh-trinh-vietmap-at35-quan-ly-xe-va-lai-xe-hieu-qua",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/viettech-dich-vu-dinh-vi-gps-o-to-uy-tin-chat-luong-hang-dau",
+      "to": "/gioi-thieu-viettech",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-o-to-s101-sieu-nho-dinh-vi-cuc-chinh-xac",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-vietmap-kc01-pin-sieu-tu-dien",
+      "to": "/camera-hanh-trinh-kc01pro-vietmap-canh-bao-bang-giong-noi",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/trang-bi-may-dinh-vi-gps-tren-xe-cho-thue",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-cho-o-to-xe-may-s102a-mini-co-tich-hop-pin-du-phong",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-xe-may-vt02s-chip-gps-dinh-vi-cuc-chinh-xac",
+      "to": "/vt02s-pro-dinh-vi-sieu-nho-danh-cho-o-to-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-guong-idvr-p2-dieu-khien-bang-giong-noi",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/lam-phu-hieu-xe-chay-grab",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/giam-sat-hanh-trinh-h7-hop-chuan-quan-ly-xe-va-lai-xe",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/vi-tri-lap-thiet-bi-dinh-vi-cho-xe-o-to-tot-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/camera-hanh-trinh-hong-ngoai-va-nhung-luu-y-khi-su-dung",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-giam-sat-hanh-trinh-o-to-4g-jm-vl03-ben-bi",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/vietmap-g39-camera-hanh-trinh-ket-hop-man-hinh-guong",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-khong-day-at4-xac-dinh-chinh-xac-vi-tri",
+      "to": "/thiet-bi-dinh-vi-khong-day-at4-4g-ll301-cao-cap-cong-nghe-moi",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-xe-may-s102-mini-sieu-nho-da-chuc-nang",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-gps-sieu-nho-sieu-tien-loi-gia-tot-nhat-tai-viettech",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/at4-dinh-vi-khong-day-pin-trau-len-toi-30-ngay-su-dung-lien-tuc",
+      "to": "/thiet-bi-dinh-vi-khong-day-at4-4g-ll301-cao-cap-cong-nghe-moi",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/quy-dinh-lap-camera-hanh-trinh-cho-xe-o-to-tu-72021",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-o-to-sieu-nho-gon-de-lap-dat-giau-kin-2",
+      "to": "/thiet-bi-dinh-vi-cho-o-to-gia-re-nho-gon-lap-giau-kin",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/giam-sat-hanh-trinh-hop-chuan-xt35-quan-ly-xe-24-24",
+      "to": "/mua-thiet-bi-giam-sat-hanh-trinh-xt3-5-tai-viet-tech-nhan-nhieu-uu-dai",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dich-vu-lam-phu-hieu-xe-hop-dong",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/phan-mem-dinh-vi-xe-o-to-tinh-nang-va-nguyen-ly-hoat-dong",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/loi-ich-khi-gan-thiet-bi-dinh-vi-cho-xe-may",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-xe-may-gs05d-gia-re",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-vietmap-c61-ghi-hinh-toan-canh",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/phu-hieu-van-tai-cong-ten-no-dau-keo-so-mi-ro-mooc-sieu-nhanh",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-at2-giam-sat-moi-doi-tuong",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/7-luu-y-vang-can-bo-tui-truoc-khi-mua-thiet-bi-dinh-vi-xe-may",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-vt03d-pin-sieu-khung-15-ngay",
+      "to": "/thiet-vi-dinh-vi-khong-day-vt03d-pin-trau",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/giam-sat-hanh-trinh-t100-theo-doi-lo-trinh-xe-de-dang",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/su-dung-thiet-bi-dinh-vi-gps-giam-sat-xe-cong-trinh",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/gps-xe-may-la-gi-co-nhung-tinh-nang-gi-noi-bat-khien-ban-muon-mua-ngay",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chi-tiet-ve-cach-xem-dinh-vi-o-to-bang-dien-thoai-nhanh-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-c65-ho-tro-lai-xe-an-toan-nhat",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-hvt01-dung-nhu-sac-pin-dien-thoai",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-t1x-nghe-am-thanh-xung-quanh",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/vietmap-g79-camera-hanh-trinh-guong-vua-dan-duong-vua-ghi-hinh",
+      "to": "/camera-hanh-trinh-guong-vietmap-g79-tich-hop-dan-duong",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/co-nen-lap-dinh-vi-xe-may-va-cac-cau-hoi-thuong-gap",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-khong-day-vt03d-pin-sieu-khung-15-ngay-2",
+      "to": "/thiet-vi-dinh-vi-khong-day-vt03d-pin-trau",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/nen-hay-khong-mua-xe-dap-dien-cho-con-tu-den-truong-nam-hoc-moi",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-qbit-su-dung-cho-moi-doi-tuong",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-kiem-dan-duong-a50",
+      "to": "/thiet-bi-camera-hanh-trinh-a50-kiem-chi-duong-giong-noi",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-quan-ly-xe-doanh-nghiep-tren-thi-truong",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lap-dinh-vi-oto-va-dieu-khong-phai-ai-cung-biet",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-o-to-r12l-cong-nghe-4g-moi-gia-tot",
+      "to": "/thiet-bi-dinh-vi-o-to-r12l-cong-nghe-4g-moi-gia-tot-nhat-tai-viettech",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/top-10-phu-kien-o-to-khong-the-thieu-ban-nen-biet",
+      "to": "/phu-kien-do-choi-xe-o-to-gia-tot",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-tai-long-bien-theo-doi-vi-tri-moi-loai-xe",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tien-hanh-lap-thiet-bi-dinh-vi-xe-may-theo-cac-buoc",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/dinh-vi-o-to",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-giam-sat-hanh-trinh-dinh-vi-phuong-tien-cho-doanh-nghiep",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/70mai-dash-cam-pro-plus-a500-2-5k-quoc-te-phien-ban-nang-cap-toan-dien-cho-70mai-pro",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/dinh-vi-xe-may",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-vietmap-c62-xem-video-truc-tuyen",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/mua-thiet-bi-dinh-vi-gps-bao-hanh-chinh-hang-60-thang",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-sieu-nho-gia-re-co-nhung-loai-nao",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-jc200-ghi-hinh-truoc-va-trong-xe",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-jc100-co-2-camera-truoc-va-sau",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-cam-tay-gt03a-dung-pin",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-o-to-sieu-nho-gon-de-lap-dat-giau-kin",
+      "to": "/thiet-bi-dinh-vi-cho-o-to-gia-re-nho-gon-lap-giau-kin",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/camera-hanh-trinh-o-to/camera-hanh-trinh-vietmap",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/5-tieu-chi-tot-nhat-mua-thiet-bi-dinh-vi-o-to-2",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-xe-may-vt08s-nho-gon-de-giau-kin-bi-mat",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tuyen-ctv-ban-thiet-bi-dinh-vi-o-to-xe-may-camera-hanh-trinh-tai-nha",
+      "to": "/dai-ly",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-xiaomi-70-mai-a800-camera-2-mat-truoc-sau",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/phan-mem-dinh-vi-o-to-giam-sat-truc-tiep-tren-dien-thoai",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-khong-day-obd-giam-sat-lo-trinh-de-dang",
+      "to": "/thiet-bi-dinh-vi-khong-day-cam-cong-obd-r56l",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-o-to-xiaomi-70mai-a800s-ban-quoc-te-cao-cap",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-xiaomi-yi-2k-ket-noi-wifi-ngay-tren-dien-thoai",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/top-2-thiet-bi-dinh-vi-khong-day-gia-re-nhung-chat-luong-vuot-gia-tien",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-o-to-vt02s-thiet-ke-sieu-nho-gon",
+      "to": "/vt02s-pro-dinh-vi-sieu-nho-danh-cho-o-to-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/ly-do-ban-nen-chon-ngay-dinh-vi-khong-day-sieu-nho",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-xe-may-bang-dien-thoai-giai-phap-chong-trom-tot-nhat",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/gioi-thieu",
+      "to": "/gioi-thieu-viettech",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/viettechgps-chuyen-cung-cap-thiet-bi-dinh-vi-o-to-xe-may-tai-nha",
+      "to": "/",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tong-hop-cac-loi-thuong-gap-ve-thiet-bi-dinh-vi-o-to",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/giam-sat-hanh-trinh-viview",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/hop-den-o-to-la-gi-va-no-co-tac-dung-nhu-the-nao",
+      "to": "/phu-kien-do-choi-xe-o-to-gia-tot",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-lap-camera-giam-sat-xe-khach-xe-bus-tu-xa-hieu-qua",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-xiaomi-70mai-a500s-2-mat-ghi-hinh-truoc-sau-sieu-net",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tag/cach-theo-doi-chong-ngoai-tinh",
+      "to": "/theo-doi-vo-chong-voi-thiet-bi-dinh-vi-gps-24-24",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-bo-dinh-vi-xe-may-nao-tot-va-duoc-dung-nhieu-nhat-hien-nay",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-cho-xe-o-to-theo-doi-doi-tuong-bi-mat-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-cam-cong-obd-jm-vl04-trang-bi-4g-new",
+      "to": "/thiet-bi-dinh-vi-khong-day-cam-cong-obd-r56l",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chia-se-cach-dinh-vi-xe-may-tren-dien-thoai-don-gian-nhat",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/mua-thiet-bi-dinh-vi-gps-dua-theo-tieu-chuan-nao-de-lua-chon",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-giam-sat-hanh-trinh-o-to-4g-jm-vl03-sieu-chinh-xac",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/top-5-mau-camera-hanh-trinh-guong-chieu-hau-ban-chay-nhat-hien-nay",
+      "to": "/top-5-mau-camera-hanh-trinh-dang-guong-chieu-hau-ban-chay-nhat-hien-nay",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lap-dinh-vi-xe-may-giai-phap-quan-ly-giam-sat-tu-xa-2",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/san-pham",
+      "to": "/san-pham",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-xe-may-o-to-r12l-chip-4g-moi-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to-r12l-cong-nghe-4g-moi-gia-tot-nhat-tai-viettech",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-guong-xiaomi-70mai-rearview-dash-cam-wide",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/kinh-nghiem-chon-mua-camera-hanh-trinh-o-to-tot-nhat",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lap-dinh-vi-xe-may-giai-phap-quan-ly-giam-sat-tu-xa",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-xe-may-a6-pro-thiet-bi-dinh-vi-nho-gon-gia-re",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/gan-thiet-bi-dinh-vi-o-to-cuc-ky-can-thiet-cho-moi-doanh-nghiep",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-tai-hai-ba-trung-theo-doi-chinh-xac-tuyet-doi",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-guong-xiaomi-d07-thiet-ke-hien-dai-de-dung",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-o-to-x7s-cao-cap-xac-dinh-vi-tri-cuc-chinh-xac",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/gps-chong-trom",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thu-thap-thong-tin-chinh-xac-nho-thiet-bi-dinh-vi-xe-cho-tham-tu",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-dinh-vi-xe-giup-tham-tu-dieu-tra-hieu-qua-hon",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tuyen-dung-nhan-vien-ky-thuat-lap-dat-dinh-vi-o-to-xe-may-phu-kien-xe",
+      "to": "/lien-he",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tag/dinhvixe",
+      "to": "/tin-tuc",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-bi-gps-hanh-trinh-xe-co-la-dieu-thiet-yeu",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-o-to-s1-sieu-nho-gon-gia-cuc-soc",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-xe-may-theo-doi-giam-sat-ngay-tren-dien-thoai",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/vt03d-thiet-bi-dinh-vi-sieu-nho-gon-dung-cho-moi-phuong-tien",
+      "to": "/thiet-vi-dinh-vi-khong-day-vt03d-pin-trau",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-vietmap-c61-pro-canh-bao-giao-thong-sieu-net-4k",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-tai-hoan-kiem-lap-dat-tan-noi-trong-20-phut",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/camera-hanh-trinh-xiaomi-70mai-lite-nho-gon-khong-mat-tam-nhin",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-honda-loai-nao-tot-nhat-trong-nam-2021",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/dinh-vi-o-to-gs05a-thiet-bi-dinh-vi-sieu-nho-gon",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-tai-hoang-mai-bao-ve-tai-san-moi-luc",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-may-gia-re",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/cap-nhat-bang-gia-thiet-bi-dinh-vi-o-to-moi-nhat",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-hoi-quan-ly-gio-lam-viec-cua-lai-xe",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/gia-dinh-vi-o-to-cua-tung-loai-thiet-bi-moi-nhat-hien-nay",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dia-chi-ban-dinh-vi-o-to-tai-tay-ho-gia-re",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dia-chi-cung-cap-thiet-bi-dinh-vi-xe-may-gia-re-uy-tin",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/dinh-vi-khong-day-t1x",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-may-nao-tot-nhat-gia-re-chinh-xac",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-xe-may-gia-re-quan-ly-xe-trong-nhay-mat",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-van-chuyen",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tu-van-lap-dat-dinh-vi-o-to-xe-may-tai-chuong-my",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dia-chi-lap-dat-dinh-vi-o-to-uy-tin-tai-thanh-tri-gia-re",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/giam-sat-hanh-trinh-247",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/gps-hanh-trinh-xe",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/gia-camera-hanh-trinh-vietap-c61",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/loat-sieu-trom-sa-luoi-vi-thiet-bi-dinh-vi-xe-may",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-giam-sat-xe-o-to-bang-phan-mem-dinh-vi-gps",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/ung-dung-dinh-vi-gps-o-to-vao-doi-song-se-cho-ta-rat-nhieu-loi-ich",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/san-pham/thiet-bi-dinh-vi-xe-may-s09a-pro-chip-4g-sieu-nhay",
+      "to": "/thiet-bi-dinh-vi-xe-may-s09a-pro-chip-4g-moi-nhat",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lap-thiet-bi-dinh-vi-o-to-quan-ly-xe-ca-nhan-va-noi-bo",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/theo-doi-an-toan-bi-mat-nho-thiet-bi-dinh-vi-gps-sieu-nho",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-may-lap-dat-de-dang-chi-sau-20-phut",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/kinh-nghiem-chon-camera-hanh-trinh-nao-tot",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/camera-hanh-trinh-o-to/camera-hanh-trinh-xiaomi",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giai-phap-bao-ve-tai-san-khi-cho-thue-xe-%E2%80%93-nho-bo-dinh-vi-thong-minh",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/top-5-dong-dinh-vi-xe-may-duoc-danh-gia-tot-nhat-2021",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/camera-vietmap-c65",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/productall",
+      "to": "/san-pham",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/huong-dan-mua-hang",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/tag/vietmap-m1",
+      "to": "/camera-hanh-trinh-vietmap-m1-canh-bao-toc-do-giao-thong-hot-nhat",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-dai-ly",
+      "to": "/dai-ly",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/camera-hanh-trinh-vietmap-g39",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/de-dang-thu-hoi-xe-khi-cho-thue-nho-thiet-bi-dinh-vi-xe-gps",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/compare",
+      "to": "/so-sanh",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/voi-thiet-bi-dinh-vi-x7s-thi-viec-giam-sat-hanh-trinh-xe-o-to-cuc-de-dang",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/kiem-soat-phuong-tien-cua-ban-de-dang-hon-voi-thiet-bi-theo-doi-xe-may",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/giao-hang-va-lap-dat",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/tag/dinh-vi-gps",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-o-to-gia-re-lap-dat-tan-noi-mien-phi",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dia-chi-lap-gan-dinh-vi-o-to-uy-tin-nhat-quan-5",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/tag/phu-hieu-xe",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-bao-hanh",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-xe-may-chong-trom-noi-so-cua-nhieu-ke-gian",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/san-pham-ban-chay",
+      "to": "/san-pham",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/giam-sat-hanh-trinh-hop-chuan",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-toan-cau-cho-oto-xe-may",
+      "to": "/",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/bat-mi-nhung-dieu-chua-biet-ve-dinh-vi-o-to-khong-day-viettech",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lap-dinh-vi-xe-o-to-bao-hanh-chinh-hang-len-toi-60-thang",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-tai-viettech-gia-re-nhat-ha-noi-co-nen-mua",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-khong-day-s16la",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chu-y-dac-biet-khi-mua-dinh-vi-xe-may-khong-ro-nguon-goc",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/lam-phu-hieu-xe-hop-dong-nhanh-re-an-toan",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-dai-ly/chinh-sach-bao-hanh/quy-dinh-chinh-sach",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-gps-tai-bac-tu-niem-tu-van-mien-phi-lap-dat-tan-noi",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tag/phan-mem-quan-ly-van-tai",
+      "to": "/thiet-bi-giam-sat-hanh-trinh-oto",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dich-vu-lam-phu-hieu-xe-tai-nhanh-re",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/quan-con-trong-moi-truong-nhieu-cam-bay",
+      "to": "/tin-tuc",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-xe-may-loai-nao-quan-ly-giam-xac-chinh-xac-tot-nhat",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/bo-tui-mot-vai-thiet-bi-dinh-vi-gia-re-cho-xe-may-o-to-cua-ban",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/danh-muc/camera-hanh-trinh-o-to",
+      "to": "/camera-hanh-trinh-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-tai-dong-da-xac-dinh-chinh-xac-vi-tri-xe",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/tag/dinh-vi-s09a-pro",
+      "to": "/thiet-bi-dinh-vi-xe-may-s09a-pro-chip-4g-moi-nhat",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-xe-gps-tro-thu-dac-luc-cho-vu-dieu-tra-cua-tham-tu",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tu-van-lap-dat-dinh-vi-gps-tai-thuong-tin-ngay-hom-nay",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-bao-mat-tt-ca-nhan",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tag/dinhvikhongday",
+      "to": "/tin-tuc",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-o-to-xe-may-s16l",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dia-chi-lap-dat-dinh-vi-o-to-uy-tin-tai-nam-tu-liem-gia-re",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/thiet-bi-dinh-vi-khong-day-at2-sieu-nho-gon-sieu-tiet-kiem",
+      "to": "/dinh-vi-khong-day",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-cho-thue-xe-bao-ve-xe-quan-ly-de-dang",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product/tag/phu-hieu-xe-hop-dong",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-cho-xe-may-giai-phap-an-toan-bao-ve-xe-cua-ban",
+      "to": "/thiet-bi-dinh-vi-xe-may",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/mua-thiet-bi-dinh-vi-xe-hoi-tiet-kiem-chi-phi-cho-doanh-nghiep",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tuyen-dung-nhan-vien",
+      "to": "/lien-he",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dich-vu-lam-phu-hieu-xe-container-nhanh-re-an-toan",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/chinh-sach-bao-mat-2",
+      "to": "/chinh-sach",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dich-vu-lam-phu-hieu-xe-dau-keo-nhanh-re-an-toan",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/loi-ich-cua-doanh-nghiep-khi-co-thiet-bi-dinh-vi-xe-hoi",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dau-dau-ve-van-de-giam-sat-phuong-tien-tai-quan-9-10-11-12",
+      "to": "/tin-tuc",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dinh-vi-xe-o-to-loai-nao-tot-5-tieu-chi-danh-gia-quan-trong-can-biet.html",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/news/tag/lap-dinh-vi-tai-bac-tu-niem",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/dich-vu-lam-phu-hieu-xe-taxi-nhanh-re-an-toan",
+      "to": "/phu-hieu-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/news/tag/lap-dat-dinh-vi-gps",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/product-tag/camera-hanh-trinh-vietmap-kc01",
+      "to": "/camera-hanh-trinh-kc01pro-vietmap-canh-bao-bang-giong-noi",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    },
+    {
+      "from": "/tag/gps-hanh-trinh-oto",
+      "to": "/thiet-bi-dinh-vi-o-to",
+      "code": 301,
+      "date": "2026-12-21",
+      "note": "web cũ"
+    }
+  ]
 }
