@@ -140,6 +140,7 @@ collections:
           - {name: home_desc, label: "SEO trang chủ: mô tả Google", widget: text}
           - {name: domain, label: "Tên miền chính", widget: string, hint: "Không sửa nếu không cần"}
           - {name: gtm, label: "Mã Google Tag Manager", widget: string, required: false}
+          - {name: ga4, label: "Mã Google Analytics 4 (G-...)", widget: string, required: false}
           - {name: pixel, label: "Mã Facebook Pixel", widget: string, required: false}
       - name: categories
         label: Danh mục sản phẩm
