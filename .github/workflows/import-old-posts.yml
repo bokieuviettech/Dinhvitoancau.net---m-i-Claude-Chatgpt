@@ -1,0 +1,23 @@
+name: Lấy lại bài viết cũ (một lần)
+on:
+  push:
+    branches: [claude/project-thread-kqre2b]
+    paths: [tools/import_old_posts.py, tools/old_posts.txt, .github/workflows/import-old-posts.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install beautifulsoup4 pillow
+      - run: python tools/import_old_posts.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add content tools/import_old_posts_report.txt
+          git commit -m "Lấy lại 20 bài viết cũ từ bản lưu trữ (tự động)" || echo "không có gì mới"
+          git push
