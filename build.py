@@ -160,6 +160,20 @@ def pimg(p):
         return img(p["image"], p["name"], "pimg", 500, 500)
     return '<span class="noimg">Ảnh đang cập nhật</span>'
 
+def ga4_cfg():
+    """Google Analytics 4 (gtag.js): khai báo cấu hình sớm trong <head>; chỉ đo trên tên miền chính."""
+    g = (S.get("ga4") or "").strip()
+    if not g:
+        return ""
+    return f"if(/(^|\\.)dinhvitoancau\\.net$/.test(location.hostname)){{gtag('js',new Date());gtag('config','{g}');}}"
+
+def ga4_load():
+    """Tải thư viện gtag.js cùng lúc với GTM (sau khi trang tải xong) để không làm chậm trang."""
+    g = (S.get("ga4") or "").strip()
+    if not g:
+        return ""
+    return f"if(/(^|\\.)dinhvitoancau\\.net$/.test(location.hostname)){{var ga=document.createElement('script');ga.async=true;ga.src='https://www.googletagmanager.com/gtag/js?id={g}';document.head.appendChild(ga);}}"
+
 def head(title, desc, slug, schema=None, noindex=False, og_img=None):
     can = S["domain"] + ("" if slug == "" else "/" + slug)
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in (schema or []))
@@ -174,7 +188,7 @@ def head(title, desc, slug, schema=None, noindex=False, og_img=None):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {font_link()}
 <link rel="stylesheet" href="{A('style.css')}">{theme_css()}{ld}
-<script>window.dataLayer=window.dataLayer||[];</script></head>'''
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}{ga4_cfg()}</script></head>'''
 
 # Menu chính theo đúng yêu cầu: các danh mục sản phẩm + Tin tức, Liên hệ
 # (Danh mục nào lên menu, kiểu menu, danh mục cha - con: sửa trong Admin > Danh mục, lưu ở content/categories.json)
@@ -259,7 +273,7 @@ def footer(buybar=None):
 {bar}
 <div class="cmp-bar" id="cmpBar"><span>Đã chọn <b data-cmp-count>0</b>/4 sản phẩm để so sánh</span><button class="clr" data-cmp-clear>Xóa</button><a class="btn btn-cta btn-sm" href="{L('so-sanh')}">So sánh ngay</a></div>
 <script src="{A('config.js')}"></script><script src="{A('data.js')}"></script><script src="{A('app.js')}" defer></script>
-<script>window.addEventListener('load',function(){{setTimeout(function(){{if(!/^https?:$/.test(location.protocol)||/claude/.test(location.hostname))return;(function(w,d,s,l,i){{w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{S['gtm']}');!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','{S['pixel']}');fbq('track','PageView');}},2500)}});</script>
+<script>window.addEventListener('load',function(){{setTimeout(function(){{if(!/^https?:$/.test(location.protocol)||/claude/.test(location.hostname))return;(function(w,d,s,l,i){{w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{S['gtm']}');!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','{S['pixel']}');fbq('track','PageView');{ga4_load()}}},2500)}});</script>
 </body></html>'''
 
 def page(slug, title, desc, body, active="", schema=None, noindex=False, extra_body_class="", buybar=None, og_img=None):

@@ -5,7 +5,7 @@ const byId=id=>PR.find(p=>p.id===id);
 const vnd=n=>n.toLocaleString('vi-VN')+'đ';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const track=(ev,data)=>{try{window.dataLayer.push(Object.assign({event:ev},data||{}));if(window.fbq&&ev==='generate_lead')fbq('track','Lead')}catch(e){}};
+const track=(ev,data)=>{try{window.dataLayer.push(Object.assign({event:ev},data||{}));if(window.gtag)gtag('event',ev,data||{});if(window.fbq&&ev==='generate_lead')fbq('track','Lead')}catch(e){}};
 
 /* header + drawer */
 const hdr=$('#hdr');addEventListener('scroll',()=>hdr&&hdr.classList.toggle('scrolled',scrollY>8),{passive:true});
