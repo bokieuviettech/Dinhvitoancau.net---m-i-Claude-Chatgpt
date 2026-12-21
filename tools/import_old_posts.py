@@ -14,13 +14,13 @@ SLUGS = [s.strip().strip("/") for s in open(os.path.join(ROOT, "tools", "old_pos
 REPORT = []
 
 
-def get(url, tries=4):
+def get(url, tries=3):
     for i in range(tries):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45).read()
         except Exception as e:
             print("retry", url, e)
-            time.sleep(5 * (i + 1))
+            time.sleep(3 * (i + 1))
     return None
 
 
@@ -129,15 +129,30 @@ def clean(node, ts, slug):
     return html.strip(), imgs
 
 
+def one(slug):
+    try:
+        return _one(slug)
+    except Exception as e:
+        return f"ERR\t{slug}\t{e}"
+
+
 def main():
-    done = 0
-    for slug in SLUGS:
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        for r in ex.map(one, SLUGS):
+            REPORT.append(r); print(r, flush=True)
+    with open(os.path.join(ROOT, "tools", "import_old_posts_report.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(REPORT) + "\n")
+
+
+def _one(slug):
+    if True:
         out = os.path.join(ROOT, "content", "posts", slug + ".json")
         if os.path.exists(out):
-            REPORT.append(f"SKIP\t{slug}\tđã có"); continue
+            return f"SKIP\t{slug}\tđã có"
         ts, orig, html = snapshot(slug)
         if not html:
-            REPORT.append(f"MISS\t{slug}\tkhông có bản lưu trữ"); continue
+            return f"MISS\t{slug}\tkhông có bản lưu trữ"
         soup = BeautifulSoup(html, "html.parser")
         og = soup.find("meta", property="og:title")
         title = (soup.find("h1").get_text(" ", strip=True) if soup.find("h1") else (og["content"] if og else slug))
@@ -146,7 +161,7 @@ def main():
         pub = soup.find("meta", property="article:published_time") or soup.find("meta", property="article:modified_time")
         node = content_node(soup)
         if node is None:
-            REPORT.append(f"MISS\t{slug}\tkhông tìm thấy nội dung ({ts})"); continue
+            return f"MISS\t{slug}\tkhông tìm thấy nội dung ({ts})"
         body, imgs = clean(node, ts, slug)
         words = len(re.sub(r"<[^>]+>", " ", body).split())
         ex = (desc.get("content") if desc else "") or re.sub(r"<[^>]+>", " ", body)[:200]
@@ -157,13 +172,7 @@ def main():
                 "source": f"web cũ, bản lưu trữ {ts}"}
         with open(out, "w", encoding="utf-8") as f:
             json.dump(post, f, ensure_ascii=False, indent=2); f.write("\n")
-        done += 1
-        REPORT.append(f"OK\t{slug}\t{ts}\t{words} chữ\t{len(imgs)} ảnh\t{title}")
-        print(REPORT[-1])
-    with open(os.path.join(ROOT, "tools", "import_old_posts_report.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(REPORT) + "\n")
-    print("\n".join(REPORT))
-
+        return f"OK\t{slug}\t{ts}\t{words} chữ\t{len(imgs)} ảnh\t{title}"
 
 if __name__ == "__main__":
     main()

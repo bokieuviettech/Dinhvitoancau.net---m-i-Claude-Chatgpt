@@ -8,16 +8,19 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install beautifulsoup4 pillow
       - run: python tools/import_old_posts.py
-      - run: |
+        timeout-minutes: 30
+        continue-on-error: true
+      - if: always()
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add content tools/import_old_posts_report.txt
+          git add -A content tools
           git commit -m "Lấy lại 20 bài viết cũ từ bản lưu trữ (tự động)" || echo "không có gì mới"
           git push
